@@ -1,5 +1,621 @@
 [
   {
+    "NEWSID": "e97099df-9b6a-422e-8317-1f73eb75db75",
+    "SCRIP_CD": 542323,
+    "XML_NAME": "ANN_542323_E97099DF-9B6A-422E-8317-1F73EB75DB75",
+    "NEWSSUB": "KPI Green Energy Ltd - 542323 - Board Meeting Intimation for Board Meeting Intimation For Board Meeting To Be Held On December 05, 2026",
+    "DT_TM": "2026-12-02T20:56:33.377",
+    "NEWS_DT": "2026-12-02T20:56:33.377",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "f4e09f19-20e8-4df6-89bd-fe9367240af7.pdf",
+    "MORE": "KPI Green Energy Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 05/12/2026 ,inter alia, to consider and approve the proposal for raising funds through issuance of equity shares and/or other securities, including warrants.",
+    "HEADLINE": "KPI Green Energy Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 05/12/2026 ,inter alia, to consider and approve the proposal for raising funds ....",
+    "CATEGORYNAME": "Board Meeting",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/kpi-green-energy-ltd/kpigreen/542323/",
+    "SLONGNAME": "KPI Green Energy Ltd",
+    "AGENDA_ID": 9,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-02T20:56:32",
+    "DissemDT": "2026-12-02T20:56:33.377",
+    "TimeDiff": "00:00:01",
+    "Fld_Attachsize": 343982,
+    "SUBCATNAME": "Board Meeting",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Board meeting date & agenda:** KPI Green Energy Ltd will hold a Board of Directors meeting on **Saturday, 5 December 2026** at its registered office to **consider a proposal to raise funds** by issuing equity shares and/or other securities (including warrants) on a preferential or other permissible",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "9e1b3035-fdbf-4829-832d-50f2302d09e4",
+    "SCRIP_CD": 532748,
+    "XML_NAME": "ANN_532748_9E1B3035-FDBF-4829-832D-50F2302D09E4",
+    "NEWSSUB": "Prime Focus Ltd - 532748 - Announcement under Regulation 30 (LODR)-Investor Presentation",
+    "DT_TM": "2026-12-02T20:49:43.873",
+    "NEWS_DT": "2026-12-02T20:49:43.873",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "26281ce8-a743-4114-8682-aada4d5d1867.pdf",
+    "MORE": "",
+    "HEADLINE": "Investor Presentation",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/prime-focus-ltd/pfocus/532748/",
+    "SLONGNAME": "Prime Focus Ltd",
+    "AGENDA_ID": 120,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-02T20:49:43",
+    "DissemDT": "2026-12-02T20:49:43.873",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 21032811,
+    "SUBCATNAME": "Investor Presentation",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Date & filing:** On 2 December 2026, Prime Focus Ltd (Scrip Code BSE: 532748 / NSE: PFOCUS) submitted an Investor Presentation to the NSE and BSE listing departments, with the document also posted on the company’s website (www.primefocus.com).  \n\n- **Financial details:** The announcement contains no specific financial numbers, dates of transactions, or decisions; it merely references the attached Investor Presentation for further information.",
+    "key_metrics": {
+      "revenue": "26",
+      "operating_profit": "253",
+      "total_assets": "8526",
+      "total_debt": "",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 45,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "As at end of": "GROSS DEBT(1)",
+            "Mar’25": "4,093",
+            "Mar’26": "4,941",
+            "Sep’26": "5,173"
+          },
+          {
+            "As at end of": "LESS: CASH & CASH EQUIVALENTS AND LIQUID INVESTMENTS(2)",
+            "Mar’25": "371",
+            "Mar’26": "924",
+            "Sep’26": "172"
+          },
+          {
+            "As at end of": "NET DEBT",
+            "Mar’25": "3,722",
+            "Mar’26": "4,017",
+            "Sep’26": "5,001"
+          }
+        ]
+      },
+      {
+        "page": 46,
+        "table_index": 0,
+        "row_count": 16,
+        "rows": [
+          {
+            "INR Cr.; FYE March": "Total Revenue from operations(1)",
+            "FY24A": "3,951",
+            "FY25A": "3,599",
+            "FY26A": "4,676",
+            "YoY": "30%",
+            "H1’FY26A": "2,084",
+            "H1’FY27A": "2,696",
+            "YoY_1": "29%"
+          },
+          {
+            "INR Cr.; FYE March": "Direct cost(2)",
+            "FY24A": "3,245",
+            "FY25A": "2,370",
+            "FY26A": "2,827",
+            "YoY": "19%",
+            "H1’FY26A": "1,331",
+            "H1’FY27A": "1,761",
+            "YoY_1": "32%"
+          },
+          {
+            "INR Cr.; FYE March": "Employee cost",
+            "FY24A": "2,894",
+            "FY25A": "2,182",
+            "FY26A": "2,524",
+            "YoY": "--",
+            "H1’FY26A": "1,196",
+            "H1’FY27A": "1,533",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "Other direct cost",
+            "FY24A": "351",
+            "FY25A": "188",
+            "FY26A": "303",
+            "YoY": "--",
+            "H1’FY26A": "135",
+            "H1’FY27A": "228",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "Other opex(3)",
+            "FY24A": "453",
+            "FY25A": "443",
+            "FY26A": "425",
+            "YoY": "(4%)",
+            "H1’FY26A": "213",
+            "H1’FY27A": "253",
+            "YoY_1": "19%"
+          },
+          {
+            "INR Cr.; FYE March": "EBITDA",
+            "FY24A": "253",
+            "FY25A": "786",
+            "FY26A": "1,423",
+            "YoY": "81%",
+            "H1’FY26A": "540",
+            "H1’FY27A": "683",
+            "YoY_1": "26%"
+          },
+          {
+            "INR Cr.; FYE March": "% margin",
+            "FY24A": "6.4%",
+            "FY25A": "21.8%",
+            "FY26A": "30.4%",
+            "YoY": "--",
+            "H1’FY26A": "25.9%",
+            "H1’FY27A": "25.3%",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "Other income",
+            "FY24A": "108",
+            "FY25A": "37",
+            "FY26A": "34",
+            "YoY": "--",
+            "H1’FY26A": "19",
+            "H1’FY27A": "19",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "FX gain / (loss)",
+            "FY24A": "109",
+            "FY25A": "190",
+            "FY26A": "74",
+            "YoY": "--",
+            "H1’FY26A": "117",
+            "H1’FY27A": "35",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "D&A",
+            "FY24A": "498",
+            "FY25A": "505",
+            "FY26A": "658",
+            "YoY": "--",
+            "H1’FY26A": "273",
+            "H1’FY27A": "368",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "Interest",
+            "FY24A": "558",
+            "FY25A": "538",
+            "FY26A": "515",
+            "YoY": "--",
+            "H1’FY26A": "234",
+            "H1’FY27A": "246",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "Exceptional items",
+            "FY24A": "0",
+            "FY25A": "380(4)",
+            "FY26A": "25",
+            "YoY": "--",
+            "H1’FY26A": "0",
+            "H1’FY27A": "67(5)",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "Share of profit / (loss) in JV and associates",
+            "FY24A": "0",
+            "FY25A": "0",
+            "FY26A": "0",
+            "YoY": "--",
+            "H1’FY26A": "0",
+            "H1’FY27A": "2(6)",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "Profit before tax",
+            "FY24A": "(587)",
+            "FY25A": "(411)",
+            "FY26A": "334",
+            "YoY": "--",
+            "H1’FY26A": "170",
+            "H1’FY27A": "58",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "Tax / (benefits)",
+            "FY24A": "(98)",
+            "FY25A": "48",
+            "FY26A": "33",
+            "YoY": "--",
+            "H1’FY26A": "55",
+            "H1’FY27A": "46",
+            "YoY_1": "--"
+          },
+          {
+            "INR Cr.; FYE March": "Net profit",
+            "FY24A": "(488)",
+            "FY25A": "(458)",
+            "FY26A": "301",
+            "YoY": "--",
+            "H1’FY26A": "115",
+            "H1’FY27A": "12",
+            "YoY_1": "--"
+          }
+        ]
+      },
+      {
+        "page": 47,
+        "table_index": 0,
+        "row_count": 23,
+        "rows": [
+          {
+            "INR Cr.; As at end of": "Assets",
+            "Mar’25": "",
+            "Mar’26": "",
+            "Sep’26": ""
+          },
+          {
+            "INR Cr.; As at end of": "Current assets",
+            "Mar’25": "",
+            "Mar’26": "",
+            "Sep’26": ""
+          },
+          {
+            "INR Cr.; As at end of": "Cash and cash equivalents(1)",
+            "Mar’25": "214",
+            "Mar’26": "688",
+            "Sep’26": "158"
+          },
+          {
+            "INR Cr.; As at end of": "Trade and other receivables, net",
+            "Mar’25": "419",
+            "Mar’26": "462",
+            "Sep’26": "467"
+          },
+          {
+            "INR Cr.; As at end of": "Other financial assets(2)",
+            "Mar’25": "2,347",
+            "Mar’26": "3,326",
+            "Sep’26": "3,709"
+          },
+          {
+            "INR Cr.; As at end of": "Other current assets(3)",
+            "Mar’25": "363",
+            "Mar’26": "588",
+            "Sep’26": "423"
+          },
+          {
+            "INR Cr.; As at end of": "Total current assets",
+            "Mar’25": "3,343",
+            "Mar’26": "5,065",
+            "Sep’26": "4,757"
+          },
+          {
+            "INR Cr.; As at end of": "Non-current assets",
+            "Mar’25": "",
+            "Mar’26": "",
+            "Sep’26": ""
+          },
+          {
+            "INR Cr.; As at end of": "Property, plant and equipment",
+            "Mar’25": "512",
+            "Mar’26": "652",
+            "Sep’26": "701"
+          },
+          {
+            "INR Cr.; As at end of": "Intangible assets",
+            "Mar’25": "776",
+            "Mar’26": "801",
+            "Sep’26": "822"
+          },
+          {
+            "INR Cr.; As at end of": "Other long-term assets",
+            "Mar’25": "3,894",
+            "Mar’26": "4,133",
+            "Sep’26": "4,436"
+          },
+          {
+            "INR Cr.; As at end of": "Total non-current assets",
+            "Mar’25": "5,183",
+            "Mar’26": "5,585",
+            "Sep’26": "5,959"
+          },
+          {
+            "INR Cr.; As at end of": "Total assets",
+            "Mar’25": "8,526",
+            "Mar’26": "10,649",
+            "Sep’26": "10,716"
+          },
+          {
+            "INR Cr.; As at end of": "Liabilities and shareholders' equity",
+            "Mar’25": "",
+            "Mar’26": "",
+            "Sep’26": ""
+          },
+          {
+            "INR Cr.; As at end of": "Gross debt(4)",
+            "Mar’25": "4,093",
+            "Mar’26": "4,941",
+            "Sep’26": "5,173"
+          },
+          {
+            "INR Cr.; As at end of": "Other current liabilities",
+            "Mar’25": "",
+            "Mar’26": "",
+            "Sep’26": ""
+          },
+          {
+            "INR Cr.; As at end of": "Accounts payable",
+            "Mar’25": "322",
+            "Mar’26": "367",
+            "Sep’26": "410"
+          },
+          {
+            "INR Cr.; As at end of": "Other financial liabilities",
+            "Mar’25": "789",
+            "Mar’26": "1,307",
+            "Sep’26": "1,026"
+          },
+          {
+            "INR Cr.; As at end of": "Other current liabilities",
+            "Mar’25": "492",
+            "Mar’26": "736",
+            "Sep’26": "728"
+          },
+          {
+            "INR Cr.; As at end of": "Total current liabilities",
+            "Mar’25": "1,604",
+            "Mar’26": "2,411",
+            "Sep’26": "2,165"
+          },
+          {
+            "INR Cr.; As at end of": "Total non-current liabilities",
+            "Mar’25": "786",
+            "Mar’26": "752",
+            "Sep’26": "802"
+          },
+          {
+            "INR Cr.; As at end of": "Total shareholders' equity",
+            "Mar’25": "2,043",
+            "Mar’26": "2,546",
+            "Sep’26": "2,577"
+          },
+          {
+            "INR Cr.; As at end of": "Total liabilities and shareholders' equity",
+            "Mar’25": "8,526",
+            "Mar’26": "10,649",
+            "Sep’26": "10,716"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "d0b20745-89f7-413a-ac9c-db66d7e6188d",
+    "SCRIP_CD": 506879,
+    "XML_NAME": "ANN_506879_D0B20745-89F7-413A-AC9C-DB66D7E6188D",
+    "NEWSSUB": "Gujarat Themis Biosyn Ltd - 506879 - Announcement under Regulation 30 (LODR)-Allotment",
+    "DT_TM": "2026-12-02T20:45:36.32",
+    "NEWS_DT": "2026-12-02T20:45:36.32",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "d6375cfa-4748-4d63-8bbf-9591960c66be.pdf",
+    "MORE": "",
+    "HEADLINE": "Outcome of Fund Raising Committee held on 02.12.2026 for approval of allotment of 80,44,554 equity shares by way of a preferential issue on a private placement basis (the Preferential Issue).",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/gujarat-themis-biosyn-ltd/gujthem/506879/",
+    "SLONGNAME": "Gujarat Themis Biosyn Ltd",
+    "AGENDA_ID": 5,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-02T20:45:36",
+    "DissemDT": "2026-12-02T20:45:36.32",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 551207,
+    "SUBCATNAME": "Allotment of Equity Shares",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "Sr.": "1",
+            "Particulars": "Type of securities proposed to be issued (viz. equity shares, convertibles, etc.",
+            "Details": "Fully paid-up equity Shares of the Company having face value of Rs. 1 each at an issue price of Rs. 404/- per share."
+          },
+          {
+            "Sr.": "2",
+            "Particulars": "Type of issuance (further public offering, rights issue, depository receipts (ADR/GDR), qualified institutions placement, preferential allotment etc.)",
+            "Details": "Preferential allotment"
+          },
+          {
+            "Sr.": "3",
+            "Particulars": "Total number of securities proposed to be issued or the total amount for which the securities will be issued (approximately)",
+            "Details": "80,44,554 Equity Shares of the Company of face value of Rs. 1 each allotted as detailed in Annexure A by way of a preferential issue on a private placement basis at the issue price of Rs. 404/- per equity share including a Securities Premium of Rs. 403 per share, aggregating aprox Rs. 325 Crores in accordance with Chapter V of the SEBI ICDR Regulations, and subject to necessary approvals."
+          },
+          {
+            "Sr.": "4",
+            "Particulars": "In case of preferential issue, the listed entity shall disclose the following additional details to the stock exchange(s):",
+            "Details": ""
+          },
+          {
+            "Sr.": "a)",
+            "Particulars": "Name of the investors",
+            "Details": "The list of Allottees is given as Annexure A."
+          },
+          {
+            "Sr.": "b)",
+            "Particulars": "Post allotment of securities - outcome of the subscription",
+            "Details": "As per Annexure A. The proposal was for issue of up to 82,92,081 equity shares. However, now the issue size is 80,44,554 equity shares, due to slightly reduced number of shares applied. The difference is not significant as compared to overall size of the Issue."
+          },
+          {
+            "Sr.": "c)",
+            "Particulars": "Issue price",
+            "Details": "Equity Share of face value of Rs. 1 each at Issue Price of Rs. 404 per Equity Share."
+          },
+          {
+            "Sr.": "d)",
+            "Particulars": "Number of investors",
+            "Details": "5"
+          },
+          {
+            "Sr.": "e)",
+            "Particulars": "In case of convertibles - intimation on conversion of securities or on lapse of the tenure of the instrument",
+            "Details": "Not Applicable"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "table_index": 1,
+        "row_count": 5,
+        "rows": [
+          {
+            "No.": "1",
+            "Name of Investors / propose allottees": "Pharmaceutical Business Group (India) Limited (Promoter group)",
+            "No. of equity shares proposed to be allotted": "59,40,594",
+            "Amount to be paid, in Rs.": "239,99,99,976"
+          },
+          {
+            "No.": "2",
+            "Name of Investors / propose allottees": "Yusuf Khwaja Hamied",
+            "No. of equity shares proposed to be allotted": "2,47,526",
+            "Amount to be paid, in Rs.": "10,00,00,504"
+          },
+          {
+            "No.": "3",
+            "Name of Investors / propose allottees": "Special Situation India Fund",
+            "No. of equity shares proposed to be allotted": "4,64,108",
+            "Amount to be paid, in Rs.": "18,74,99,632"
+          },
+          {
+            "No.": "4",
+            "Name of Investors / propose allottees": "India Special Assets Fund III",
+            "No. of equity shares proposed to be allotted": "6,90,594",
+            "Amount to be paid, in Rs.": "27,89,99,976"
+          },
+          {
+            "No.": "5",
+            "Name of Investors / propose allottees": "ISAF III Onshore Fund",
+            "No. of equity shares proposed to be allotted": "7,01,732",
+            "Amount to be paid, in Rs.": "28,34,99,728"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "61c9fc62-2555-43ed-80ce-61e3dac30b5c",
+    "SCRIP_CD": 544367,
+    "XML_NAME": "ANN_544367_61C9FC62-2555-43ED-80CE-61E3DAC30B5C",
+    "NEWSSUB": "Quality Power Electrical Equipments Ltd - 544367 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+    "DT_TM": "2026-12-02T20:41:00.237",
+    "NEWS_DT": "2026-12-02T20:41:00.237",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "8d9262d9-62ef-4d7e-bb4e-647ca39df0a4.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation of participation in Investor/Analysts meet to be held on 7th December 2026 arranged by Share India Securities Ltd",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/quality-power-electrical-equipments-ltd/qpower/544367/",
+    "SLONGNAME": "Quality Power Electrical Equipments Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-02T20:41:00",
+    "DissemDT": "2026-12-02T20:41:00.237",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 685182,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "61c9fc62-2555-43ed-80ce-61e3dac30b5c",
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": 15041874,
+    "DataInsDate": "2026-12-02T20:41:00.177",
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Investor conference participation:** Quality Power Electrical Equipments Ltd will hold a virtual “Alpha Connect” investor conference on **Monday, 7 December 2026**, from **05:00 pm to 06:00 pm**, featuring both group and one‑to‑one interactions.  \n- **Regulatory disclosure:** The announcement complies with SEBI Regulation 30; no unpublished price‑sensitive information will be shared, and the schedule may be adjusted if needed.  \n\n*The announcement contains no financial figures, dates of financial events, or decisions affecting the company’s finances.*",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "1ccc4343-da14-4565-b2f5-a16bf4da5cf5",
+    "SCRIP_CD": 543320,
+    "XML_NAME": "ANN_543320_1CCC4343-DA14-4565-B2F5-A16BF4DA5CF5",
+    "NEWSSUB": "Eternal Ltd - 543320 - General Update",
+    "DT_TM": "2026-12-02T20:34:45.643",
+    "NEWS_DT": "2026-12-02T20:34:45.643",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "75ecfa98-9e1a-4931-8fee-1d98bdc96bd4.pdf",
+    "MORE": "",
+    "HEADLINE": "General update",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/eternal-ltd/eternal/543320/",
+    "SLONGNAME": "Eternal Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-02T20:34:45",
+    "DissemDT": "2026-12-02T20:34:45.643",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 448170,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "e8d41b5f-17c6-4001-a2a5-2af377979af0",
     "SCRIP_CD": 500470,
     "XML_NAME": "ANN_500470_E8D41B5F-17C6-4001-A2A5-2AF377979AF0",
@@ -8561,191 +9177,6 @@
     "TimeDiff": "00:00:02",
     "Fld_Attachsize": 267248,
     "SUBCATNAME": "Outcome without intimation",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "da1dd050-e454-47e2-b197-65086f83e190",
-    "SCRIP_CD": 533282,
-    "XML_NAME": "ANN_533282_DA1DD050-E454-47E2-B197-65086F83E190",
-    "NEWSSUB": "Gravita India Ltd - 533282 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-    "DT_TM": "2026-12-02T18:19:18.783",
-    "NEWS_DT": "2026-12-02T18:19:18.783",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "ae9b8258-9804-44f0-bcc1-6d221d26c89f.pdf",
-    "MORE": "Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby disclose the schedule of Analyst/ Institutional Investor meeting with the Company.",
-    "HEADLINE": "Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby disclose the schedule of Analyst/ Institutional ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/gravita-india-ltd/gravita/533282/",
-    "SLONGNAME": "Gravita India Ltd",
-    "AGENDA_ID": 80,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-02T18:19:18",
-    "DissemDT": "2026-12-02T18:19:18.783",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 396327,
-    "SUBCATNAME": "Analyst / Investor Meet",
-    "BSENEWSID": "da1dd050-e454-47e2-b197-65086f83e190",
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": 15041288,
-    "DataInsDate": "2026-12-02T18:19:18.703",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "fe2b9e31-e0a5-432d-b733-ae54b423f617",
-    "SCRIP_CD": 531335,
-    "XML_NAME": "ANN_531335_FE2B9E31-E0A5-432D-B733-AE54B423F617",
-    "NEWSSUB": "Zydus Wellness Ltd-$ - 531335 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
-    "DT_TM": "2026-12-02T18:16:18.233",
-    "NEWS_DT": "2026-12-02T18:16:18.233",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "1d63c58e-a0ab-47f6-a57b-f015d8ea560e.pdf",
-    "MORE": "",
-    "HEADLINE": "Newspaper publication",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/zydus-wellness-ltd/zyduswell/531335/",
-    "SLONGNAME": "Zydus Wellness Ltd-$",
-    "AGENDA_ID": 144,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-02T18:16:18",
-    "DissemDT": "2026-12-02T18:16:18.233",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1471670,
-    "SUBCATNAME": "Newspaper Publication",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "225a7855-286d-4914-99be-4ca670cd6123",
-    "SCRIP_CD": 544983,
-    "XML_NAME": "ANN_544983_225A7855-286D-4914-99BE-4CA670CD6123",
-    "NEWSSUB": "TNA Solutions Ltd - 544983 - Submission Of Revised Financial Results For The Half Year Ended 30.09.2026 (As Per BSE Communication On Communication Module Dated 01.12.2026)",
-    "DT_TM": "2026-12-02T18:15:37.883",
-    "NEWS_DT": "2026-12-02T18:15:37.883",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "a4430d2f-d340-48cb-909f-9632a7b2bccd.pdf",
-    "MORE": "",
-    "HEADLINE": "Submission of Revised Integrated Financial Results for the Half Year Ended 30.09.2026.",
-    "CATEGORYNAME": "Result",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/tna-solutions-ltd/tna/544983/",
-    "SLONGNAME": "TNA Solutions Ltd",
-    "AGENDA_ID": 30,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-02T18:15:37",
-    "DissemDT": "2026-12-02T18:15:37.883",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 3646986,
-    "SUBCATNAME": "Financial Results",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "5111.75",
-      "total_equity": "4067.45",
-      "total_debt": "439.06",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "66bb2ac9-0cbd-456a-8770-a9c10ba968d3",
-    "SCRIP_CD": 544001,
-    "XML_NAME": "ANN_544001_66BB2AC9-0CBD-456A-8770-A9C10BA968D3",
-    "NEWSSUB": "Sunita Tools Ltd - 544001 - Cancellation Of Conference Call With Analysts And Investors Scheduled To Be Held On Friday, December 04, 2026 To Discuss The Financial And Operational Performance For The Half Year Ended September 30, 2026.",
-    "DT_TM": "2026-12-02T18:14:44.543",
-    "NEWS_DT": "2026-12-02T18:14:44.543",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "b7d51594-ae48-4f31-b6fb-99bd548b9e83.pdf",
-    "MORE": "Cancellation of conference call with analysts and investors scheduled to be held on Friday, December 04, 2026 to discuss the financial and operational performance for the half year ended September 30, 2026, due to unforeseen circumstances.",
-    "HEADLINE": "Cancellation of conference call with analysts and investors scheduled to be held on Friday, December 04, 2026 to discuss the financial and operational performance for the half year ended ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/sunita-tools-ltd/sunitatool/544001/",
-    "SLONGNAME": "Sunita Tools Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-02T18:14:44",
-    "DissemDT": "2026-12-02T18:14:44.543",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 622247,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "d0a0540e-c296-470a-b833-89e8bd943363",
-    "SCRIP_CD": 544944,
-    "XML_NAME": "ANN_544944_D0A0540E-C296-470A-B833-89E8BD943363",
-    "NEWSSUB": "Anand Seamless Ltd - 544944 - Announcement under Regulation 30 (LODR)-Change in Management",
-    "DT_TM": "2026-12-02T18:14:24.817",
-    "NEWS_DT": "2026-12-02T18:14:24.817",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "4e228a00-06bf-4ecb-bd10-7e93c8daf1ff.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation for Resignation of Mr. Jitendra Nandlal Donga, Chief Financial Officer (KMP) of Company with effect from closing of business hours on December, 31, 2026.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/anand-seamless-ltd/anand/544944/",
-    "SLONGNAME": "Anand Seamless Ltd",
-    "AGENDA_ID": 124,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-02T18:14:24",
-    "DissemDT": "2026-12-02T18:14:24.817",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1587425,
-    "SUBCATNAME": "Change in Management",
     "BSENEWSID": null,
     "INVESTOR_PRESENTATION": null,
     "RECORDID": null,
