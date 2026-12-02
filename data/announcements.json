@@ -1,5 +1,437 @@
 [
   {
+    "NEWSID": "5233dc0d-3954-4496-9eb3-ec22ab7e075e",
+    "SCRIP_CD": 533982,
+    "XML_NAME": "ANN_533982_5233DC0D-3954-4496-9EB3-EC22AB7E075E",
+    "NEWSSUB": "Tera Software Ltd - 533982 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+    "DT_TM": "2026-12-02T22:58:23.253",
+    "NEWS_DT": "2026-12-02T22:58:23.253",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "e3ad1a3f-bb7d-4233-b026-d63d2f8874fa.pdf",
+    "MORE": "",
+    "HEADLINE": "update on investor meet to be held on 03-12-2026",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/tera-software-ltd/terasoft/533982/",
+    "SLONGNAME": "Tera Software Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-02T22:58:23",
+    "DissemDT": "2026-12-02T22:58:23.253",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 3883419,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "5233dc0d-3954-4496-9eb3-ec22ab7e075e",
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": 15042143,
+    "DataInsDate": "2026-12-02T22:58:23.203",
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "9185.39",
+      "net_profit": "803.93",
+      "operating_profit": "1302.63",
+      "total_assets": "39270.40",
+      "total_equity": "15922.65",
+      "total_debt": "1591.64",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 15,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "Particulars": "Opening Order Book",
+            "As on 31.03.2026": "3,141.96",
+            "As on 30.09.2026": "-"
+          },
+          {
+            "Particulars": "Orders Executed during H1 FY27",
+            "As on 31.03.2026": "-",
+            "As on 30.09.2026": "140.66"
+          },
+          {
+            "Particulars": "Closing Order Book",
+            "As on 31.03.2026": "3,141.96",
+            "As on 30.09.2026": "3,001.30"
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 0,
+        "row_count": 12,
+        "rows": [
+          {
+            "Particulars": "Revenue from Operations",
+            "Q2FY27": "9,185.39",
+            "Q1FY27": "4,987.11",
+            "QoQ%": "84.18%",
+            "Q2FY26": "7,143.25",
+            "YoY%": "28.59%",
+            "H1FY27": "14,172.50",
+            "H2FY26": "10,417.29"
+          },
+          {
+            "Particulars": "Other Income",
+            "Q2FY27": "107.58",
+            "Q1FY27": "118.80",
+            "QoQ%": "-",
+            "Q2FY26": "95.24",
+            "YoY%": "-",
+            "H1FY27": "226.25",
+            "H2FY26": "189.39"
+          },
+          {
+            "Particulars": "Total Income",
+            "Q2FY27": "9,292.97",
+            "Q1FY27": "5,105.91",
+            "QoQ%": "82.00%",
+            "Q2FY26": "7,238.49",
+            "YoY%": "28.38%",
+            "H1FY27": "14,398.75",
+            "H2FY26": "10,606.68"
+          },
+          {
+            "Particulars": "Total Expenses other than Depriciation and Finance costs",
+            "Q2FY27": "7,990.34",
+            "Q1FY27": "4,271.95",
+            "QoQ%": "-",
+            "Q2FY26": "6,177.24",
+            "YoY%": "-",
+            "H1FY27": "12,262.15",
+            "H2FY26": "8,700.49"
+          },
+          {
+            "Particulars": "EBITDA",
+            "Q2FY27": "1,302.63",
+            "Q1FY27": "833.96",
+            "QoQ%": "56.19%",
+            "Q2FY26": "1,061.25",
+            "YoY%": "22.74%",
+            "H1FY27": "2,136.60",
+            "H2FY26": "1,906.19"
+          },
+          {
+            "Particulars": "EBITDA Margin (%)",
+            "Q2FY27": "14.18%",
+            "Q1FY27": "16.72%",
+            "QoQ%": "-15.19%",
+            "Q2FY26": "14.86%",
+            "YoY%": "-4.58%",
+            "H1FY27": "15.08%",
+            "H2FY26": "18.30%"
+          },
+          {
+            "Particulars": "Finance Costs",
+            "Q2FY27": "239.88",
+            "Q1FY27": "216.73",
+            "QoQ%": "-",
+            "Q2FY26": "160.29",
+            "YoY%": "-",
+            "H1FY27": "456.61",
+            "H2FY26": "359.82"
+          },
+          {
+            "Particulars": "Depriciation and Amortisation",
+            "Q2FY27": "23.09",
+            "Q1FY27": "21.82",
+            "QoQ%": "-",
+            "Q2FY26": "17.40",
+            "YoY%": "-",
+            "H1FY27": "44.92",
+            "H2FY26": "28.68"
+          },
+          {
+            "Particulars": "Total Tax Expense",
+            "Q2FY27": "235.73",
+            "Q1FY27": "130.55",
+            "QoQ%": "-",
+            "Q2FY26": "227.28",
+            "YoY%": "-",
+            "H1FY27": "366.28",
+            "H2FY26": "395.82"
+          },
+          {
+            "Particulars": "Profit After Tax",
+            "Q2FY27": "803.93",
+            "Q1FY27": "464.86",
+            "QoQ%": "72.94%",
+            "Q2FY26": "656.28",
+            "YoY%": "22.50%",
+            "H1FY27": "1,268.79",
+            "H2FY26": "1,121.79"
+          },
+          {
+            "Particulars": "PAT Margin (%)",
+            "Q2FY27": "8.75%",
+            "Q1FY27": "9.32%",
+            "QoQ%": "-6.12%",
+            "Q2FY26": "9.19%",
+            "YoY%": "-4.79%",
+            "H1FY27": "8.95%",
+            "H2FY26": "10.77%"
+          },
+          {
+            "Particulars": "Earnings Per Share(₹)",
+            "Q2FY27": "6.43",
+            "Q1FY27": "3.72",
+            "QoQ%": "72.85%",
+            "Q2FY26": "5.25",
+            "YoY%": "22.48%",
+            "H1FY27": "10.14",
+            "H2FY26": "8.96"
+          }
+        ]
+      },
+      {
+        "page": 17,
+        "table_index": 0,
+        "row_count": 18,
+        "rows": [
+          {
+            "col_1": "Particulars",
+            "col_2": "H1FY27",
+            "FY26": "FY26",
+            "col_4": ""
+          },
+          {
+            "col_1": "Equity & Liabilities",
+            "col_2": "",
+            "FY26": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "Equity",
+            "col_2": "",
+            "FY26": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "Share Capital",
+            "col_2": "1,251.19",
+            "FY26": "1,251.1",
+            "col_4": "9"
+          },
+          {
+            "col_1": "Other equity",
+            "col_2": "14,671.46",
+            "FY26": "13,346.3",
+            "col_4": "7"
+          },
+          {
+            "col_1": "Total Equity",
+            "col_2": "15,922.65",
+            "FY26": "14,597.5",
+            "col_4": "6"
+          },
+          {
+            "col_1": "Non-Current Liabilities",
+            "col_2": "",
+            "FY26": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "Long-Term Borrowings",
+            "col_2": "1,591.64",
+            "FY26": "831.4",
+            "col_4": "7"
+          },
+          {
+            "col_1": "Long-Term Provisions",
+            "col_2": "110.69",
+            "FY26": "161.9",
+            "col_4": "7"
+          },
+          {
+            "col_1": "Total Non-Current Liabilities",
+            "col_2": "1,702.33",
+            "FY26": "993.4",
+            "col_4": "4"
+          },
+          {
+            "col_1": "Current Liabilities",
+            "col_2": "",
+            "FY26": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "Short-Term Borrowings",
+            "col_2": "3,099.69",
+            "FY26": "3,108.6",
+            "col_4": "2"
+          },
+          {
+            "col_1": "Trade Payables",
+            "col_2": "11,266.29",
+            "FY26": "10,708.8",
+            "col_4": "1"
+          },
+          {
+            "col_1": "Other Financial Liabilities",
+            "col_2": "4,554.55",
+            "FY26": "1,440.8",
+            "col_4": "6"
+          },
+          {
+            "col_1": "Other Current Liabilities",
+            "col_2": "1,505.86",
+            "FY26": "828.7",
+            "col_4": "6"
+          },
+          {
+            "col_1": "Provisions",
+            "col_2": "1,219.03",
+            "FY26": "830.1",
+            "col_4": "8"
+          },
+          {
+            "col_1": "Total Current Liabilities",
+            "col_2": "21,645.42",
+            "FY26": "16,917.2",
+            "col_4": "3"
+          },
+          {
+            "col_1": "Total Equity & Liabilities",
+            "col_2": "39,270.40",
+            "FY26": "32,508.2",
+            "col_4": ""
+          }
+        ]
+      },
+      {
+        "page": 17,
+        "table_index": 1,
+        "row_count": 15,
+        "rows": [
+          {
+            "Particulars": "Assets",
+            "H1FY27": "",
+            "FY26": ""
+          },
+          {
+            "Particulars": "Non-Current Assets",
+            "H1FY27": "",
+            "FY26": ""
+          },
+          {
+            "Particulars": "Property, Plant and Equipments",
+            "H1FY27": "2,824.75",
+            "FY26": "2,850.45"
+          },
+          {
+            "Particulars": "Investments",
+            "H1FY27": "1.00",
+            "FY26": "1.00"
+          },
+          {
+            "Particulars": "Financial Assets",
+            "H1FY27": "238.20",
+            "FY26": "284.70"
+          },
+          {
+            "Particulars": "Other Non-Current Assets",
+            "H1FY27": "581.56",
+            "FY26": "538.82"
+          },
+          {
+            "Particulars": "Deferred Tax Assets (Net)",
+            "H1FY27": "218.32",
+            "FY26": "219.60"
+          },
+          {
+            "Particulars": "Total Non-Current Assets",
+            "H1FY27": "3,863.83",
+            "FY26": "3,894.57"
+          },
+          {
+            "Particulars": "Current Assets",
+            "H1FY27": "",
+            "FY26": ""
+          },
+          {
+            "Particulars": "Trade Receivables",
+            "H1FY27": "15,523.13",
+            "FY26": "15,831.99"
+          },
+          {
+            "Particulars": "Cash and Cash Equivalents",
+            "H1FY27": "1,559.60",
+            "FY26": "530.26"
+          },
+          {
+            "Particulars": "Other Financials Assets",
+            "H1FY27": "15,647.35",
+            "FY26": "9,990.03"
+          },
+          {
+            "Particulars": "Other Current Assets",
+            "H1FY27": "2,676.49",
+            "FY26": "2,261.38"
+          },
+          {
+            "Particulars": "Total Current Assets",
+            "H1FY27": "35,406.57",
+            "FY26": "28,613.66"
+          },
+          {
+            "Particulars": "Total Assets",
+            "H1FY27": "39,270.40",
+            "FY26": "32,508.23"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "8d6c0f17-c763-4231-92da-8f43aac6e3f7",
+    "SCRIP_CD": 545004,
+    "XML_NAME": "ANN_545004_8D6C0F17-C763-4231-92DA-8F43AAC6E3F7",
+    "NEWSSUB": "Jio Platforms Ltd - 545004 - Announcement under Regulation 30 (LODR)-Acquisition",
+    "DT_TM": "2026-12-02T22:39:22.69",
+    "NEWS_DT": "2026-12-02T22:39:22.69",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "c1696bef-7df6-43b8-8b54-62983afb19ea.pdf",
+    "MORE": "",
+    "HEADLINE": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/jio-platforms-ltd/jpl/545004/",
+    "SLONGNAME": "Jio Platforms Ltd",
+    "AGENDA_ID": 2,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-02T22:39:22",
+    "DissemDT": "2026-12-02T22:39:22.69",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 658083,
+    "SUBCATNAME": "Acquisition",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Agreement & Timeline:** On 2 December 2026, Jio Platforms Ltd and Accenture signed an agreement to create a new 50‑50 joint‑venture (incorporation to be decided, likely in the USA) that will deliver autonomous‑business solutions; the company is expected to become operational by mid‑to‑late 2027, subject to antitrust and other regulatory approvals.  \n\n- **Financial Commitment",
+    "key_metrics": {
+      "revenue": "146885 crore",
+      "net_profit": "30049 crore",
+      "operating_profit": "76255 crore",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
     "NEWSID": "d9ba61b9-c189-4a99-af3c-a6c66334ed82",
     "SCRIP_CD": 542323,
     "XML_NAME": "ANN_542323_D9BA61B9-C189-4A99-AF3C-A6C66334ED82",
@@ -7594,78 +8026,6 @@
     "INVESTOR_PRESENTATION": null,
     "RECORDID": 15041322,
     "DataInsDate": "2026-12-02T18:35:51.91",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "b1e547eb-4a74-4935-b126-1aa203389534",
-    "SCRIP_CD": 500247,
-    "XML_NAME": "ANN_500247_B1E547EB-4A74-4935-B126-1AA203389534",
-    "NEWSSUB": "Kotak Mahindra Bank Ltd - 500247 - Change In Senior Management Personnel",
-    "DT_TM": "2026-12-02T18:35:38.247",
-    "NEWS_DT": "2026-12-02T18:35:38.247",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "cdac51f5-6d7a-44ac-95e4-7d198735a12e.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation attached",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/kotak-mahindra-bank-ltd/kotakbank/500247/",
-    "SLONGNAME": "Kotak Mahindra Bank Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-02T18:35:38",
-    "DissemDT": "2026-12-02T18:35:38.247",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 331480,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "eab4852b-0588-4524-9f16-f07c1084dc1f",
-    "SCRIP_CD": 514414,
-    "XML_NAME": "ANN_514414_EAB4852B-0588-4524-9F16-F07C1084DC1F",
-    "NEWSSUB": "Oxford Industries Ltd - 514414 - Board Meeting Intimation for BOARD MEETING DATED 07/12/2026.",
-    "DT_TM": "2026-12-02T18:34:50.05",
-    "NEWS_DT": "2026-12-02T18:34:50.05",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "1de104ac-448b-4894-bae2-1899a51a1927.pdf",
-    "MORE": "Oxford Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 07/12/2026 ,inter alia, to consider and approve 1) Withdrawal of application for shifting of registered office of the Company from one State to Another.\r\n2) Any other item.\r\n",
-    "HEADLINE": "Oxford Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 07/12/2026 ,inter alia, to consider and approve 1) Withdrawal of application ....",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/oxford-industries-ltd/oxfordin/514414/",
-    "SLONGNAME": "Oxford Industries Ltd",
-    "AGENDA_ID": 9,
-    "TotalPageCnt": 10,
-    "News_submission_dt": "2026-12-02T18:34:48",
-    "DissemDT": "2026-12-02T18:34:50.05",
-    "TimeDiff": "00:00:02",
-    "Fld_Attachsize": 234833,
-    "SUBCATNAME": "Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
     "AUDIO_VIDEO_FILE": null,
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
