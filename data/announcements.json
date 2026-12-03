@@ -1,5 +1,249 @@
 [
   {
+    "NEWSID": "828fbdd8-580e-4e2e-9cdf-8265e621304e",
+    "SCRIP_CD": 505255,
+    "XML_NAME": "ANN_505255_828FBDD8-580E-4E2E-9CDF-8265E621304E",
+    "NEWSSUB": "GMM Pfaudler Ltd - 505255 - Clarification On Price Movement Of Shares",
+    "DT_TM": "2026-12-03T22:42:34.353",
+    "NEWS_DT": "2026-12-03T22:42:34.353",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "84c2fc10-bad9-44c0-a0a1-477451730313.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find enclosed herewith reply to the clarification sought by exchange on significant movement in price.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/gmm-pfaudler-ltd/gmmpfaudlr/505255/",
+    "SLONGNAME": "GMM Pfaudler Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 12,
+    "News_submission_dt": "2026-12-03T22:42:34",
+    "DissemDT": "2026-12-03T22:42:34.353",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 388616,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Date & Context:** On December 3 2026, GMM Pfaudler Ltd (Scrip Code 505255) responded to BSE and NSE inquiries regarding a recent “significant movement” in its share price and volume.  \n\n- **Key Disclosure:** The company confirmed that it has already disclosed all price‑sensitive information required under SEBI Listing Regulation 30, has not withheld any material events, and attributes the observed price/volume swing to normal market dynamics, not to any undisclosed corporate or financial developments.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "30107086-c34d-4988-ab97-0636a9062bb8",
+    "SCRIP_CD": 500135,
+    "XML_NAME": "ANN_500135_30107086-C34D-4988-AB97-0636A9062BB8",
+    "NEWSSUB": "EPL Ltd - 500135 - Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
+    "DT_TM": "2026-12-03T22:36:22.133",
+    "NEWS_DT": "2026-12-03T22:36:22.133",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "92ba88f5-86ac-4962-af22-066312a5c970.pdf",
+    "MORE": "Intimation w.r.t. receipt of order from Hon''ble National Company Law Tribunal, Mumbai Bench, in relation to Scheme of Amalgamation of Indovida India Private Limited with the Company and their respective shareholders, thereby inter alia directing the Company to convene meetings of the Equity Shareholders and Unsecured Creditors of the Company for the purpose of considering and, if thought fit, approving the proposed Scheme, is enclosed herewith.",
+    "HEADLINE": "Intimation w.r.t. receipt of order from Hon''ble National Company Law Tribunal, Mumbai Bench, in relation to Scheme of Amalgamation of Indovida India Private Limited with the Company and ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/epl-ltd/epl/500135/",
+    "SLONGNAME": "EPL Ltd",
+    "AGENDA_ID": 149,
+    "TotalPageCnt": 12,
+    "News_submission_dt": "2026-12-03T22:36:22",
+    "DissemDT": "2026-12-03T22:36:22.133",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1456885,
+    "SUBCATNAME": "Scheme of Arrangement",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Court approval:** On 1 December 2026, the National Company Law Tribunal (Mumbai Bench) issued an order confirming the Scheme of Amalgamation that will merge Indovida India Private Limited into EPL Limited. The order directs that meetings of EPL’s equity shareholders and unsecured creditors be held via video‑conference, while waiving the need for a meeting of Indovida’s equity shareholders and",
+    "key_metrics": {
+      "face_value": "7",
+      "currency_unit": "₹ in Lakhs"
+    },
+    "financial_tables": [
+      {
+        "page": 6,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "col_1": "Authorised share capital",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "7,65,00,00,000 equity shares of INR 10 each",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "76,50,00,00,000",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "Total",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "76,50,00,00,000",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "Issued, Subscribed and Paid-Up Share Capital",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "6,45,90,10,000 equity shares of INR 10 each",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "64,59,01,00,000",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "Total",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "64,59,01,00,000",
+            "Rs.": "",
+            "col_6": ""
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "col_1": "Authorised share capital",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "36,57,50,000 equity shares of INR 2 each",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "73,15,00,000",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "Total",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "73,15,00,000",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "Issued Share Capital",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "32,08,78,293 equity shares of INR 2 each",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "64,17,56,586",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "Total",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "64,17,56,586",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "Paid-Up Share Capital",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "32,08,21,173 equity shares of INR 2 each",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "64,16,42,346",
+            "Rs.": "",
+            "col_6": ""
+          },
+          {
+            "col_1": "Total",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "64,16,42,346",
+            "Rs.": "",
+            "col_6": ""
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "Compani es": "",
+            "Class of Shareholders": "Equity Shareholders",
+            "col_3": "Consent",
+            "Class of Creditors": "Secured Creditors",
+            "col_5": "Consen t",
+            "col_6": "Unsecured",
+            "col_7": "Consent"
+          },
+          {
+            "Compani es": "First Applicant Company",
+            "Class of Shareholders": "2",
+            "col_3": "100%",
+            "Class of Creditors": "NIL",
+            "col_5": "NA",
+            "col_6": "NIL",
+            "col_7": "NA"
+          },
+          {
+            "Compani es": "Second Applicant Company",
+            "Class of Shareholders": "93,227 (Listed Company)",
+            "col_3": "0",
+            "Class of Creditors": "4 of INR 895,056, 799",
+            "col_5": "100%",
+            "col_6": "618 (Rs. 5,922,146, 875)",
+            "col_7": "0"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "8d31803e-368d-41b8-81a1-38c06a269870",
     "SCRIP_CD": 500825,
     "XML_NAME": "ANN_500825_8D31803E-368D-41B8-81A1-38C06A269870",
@@ -7700,123 +7944,5 @@
         ]
       }
     ]
-  },
-  {
-    "NEWSID": "0cab54db-f66e-42c7-94d4-66c728b84bb3",
-    "SCRIP_CD": 532307,
-    "XML_NAME": "ANN_532307_0CAB54DB-F66E-42C7-94D4-66C728B84BB3",
-    "NEWSSUB": "Melstar Information Technologies Ltd - 532307 - Announcement under Regulation 30 (LODR)-Acquisition",
-    "DT_TM": "2026-12-03T18:43:33.78",
-    "NEWS_DT": "2026-12-03T18:43:33.78",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "be9f928f-31fb-4633-844e-e21ca262efe5.pdf",
-    "MORE": "",
-    "HEADLINE": "Approved the investment to acquire up to 100% of the total paid-up equity share capital of Rotana Jet Aviation (India) Private Limited (hereinafter referred to as the 'Target Company')",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/melstar-information-technologies-ltd/melstar/532307/",
-    "SLONGNAME": "Melstar Information Technologies Ltd",
-    "AGENDA_ID": 2,
-    "TotalPageCnt": 10,
-    "News_submission_dt": "2026-12-03T18:43:33",
-    "DissemDT": "2026-12-03T18:43:33.78",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 721517,
-    "SUBCATNAME": "Acquisition",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "",
-      "face_value": "10",
-      "book_value": "10000",
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": [
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 6,
-        "rows": [
-          {
-            "S. No.": "1",
-            "Particulars": "Type of securities proposed to be issued (viz. equity shares, convertibles etc.);",
-            "Details": "Fully paid-up equity shares of the Company"
-          },
-          {
-            "S. No.": "2",
-            "Particulars": "Type of issuance (further public offering, rights issue, depository receipts (ADR/GDR), qualified institutions placement, preferential allotment etc.);",
-            "Details": "Rights Issue to eligible Public Shareholders of the Company"
-          },
-          {
-            "S. No.": "3",
-            "Particulars": "Total number of securities proposed to be issued or the total amount for which the securities will be issued (approximately);",
-            "Details": "Not Exceeding INR 500 Lakhs"
-          },
-          {
-            "S. No.": "4",
-            "Particulars": "In case of preferential issue the listed entity shall disclose the following additional details to the stock exchange(s): i. names of the investors; ii. post allotment of securities - outcome of the subscription, issue price / allotted price (in case of convertibles), number of investors; iii. in case of convertibles - intimation on conversion of securities or on lapse of the tenure of the instrument;",
-            "Details": "Not Applicable"
-          },
-          {
-            "S. No.": "5",
-            "Particulars": "In case of bonus issue the listed entity shall disclose the following additional details to the stock exchange(s): i. whether bonus is out of free reserves created out of profits or share premium account; ii. bonus ratio; iii. details of share capital - pre and post bonus issue; iv. free reserves and/ or share premium required for implementing the bonus issue; v. free reserves and/ or share premium available for capitalization and the date as on which such balance is available; vi. whether the aforesaid figures are audited; vii. estimated date by which such bonus shares would be credited/dispatched;",
-            "Details": "Not Applicable"
-          },
-          {
-            "S. No.": "6",
-            "Particulars": "In case of issuance of depository receipts (ADR/GDR) or FCCB the listed entity shall disclose following additional details to the stock exchange(s): i. name of the stock exchange(s) where ADR/GDR/FCCBs are listed (opening – closing status) / proposed to be listed; ii. proposed no. of equity shares underlying the ADR/GDR or on conversion of FCCBs; iii. proposed date of allotment, tenure, date of maturity and coupon offered, if any of FCCB’s; iv. issue price of ADR/GDR/FCCBs (in terms of USD and in INR after considering conversion rate); v. change in terms of FCCBs, if any; vi. details of defaults, if any, by the listed entity in payment of coupon on FCCBs & subsequent updates in relation to the default, including the details of the corrective measures undertaken (if any);",
-            "Details": "Not Applicable"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "58ea888a-eba7-4cdf-a078-974d7d4d7f6d",
-    "SCRIP_CD": 544890,
-    "XML_NAME": "ANN_544890_58EA888A-EBA7-4CDF-A078-974D7D4D7F6D",
-    "NEWSSUB": "Skyways Air Services Ltd - 544890 - Disclosure Under Regulation 7(2)(B) Of The Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015 Received From Mr. Himanshu Chhabra",
-    "DT_TM": "2026-12-03T18:43:23.957",
-    "NEWS_DT": "2026-12-03T18:43:23.957",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "7196d338-1c80-4ed6-95eb-746b475f6f30.pdf",
-    "MORE": "",
-    "HEADLINE": "Disclosure under Regulation 7(2)(b) of SEBI PIT Regulations, 2015",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/skyways-air-services-ltd/skyways/544890/",
-    "SLONGNAME": "Skyways Air Services Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 10,
-    "News_submission_dt": "2026-12-03T18:43:23",
-    "DissemDT": "2026-12-03T18:43:23.957",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 4130252,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "face_value": "10",
-      "currency_unit": "in Billions"
-    },
-    "financial_tables": []
   }
 ]
