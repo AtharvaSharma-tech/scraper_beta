@@ -1,5 +1,112 @@
 [
   {
+    "NEWSID": "a508c770-b1b1-49b1-9937-81115f6cae60",
+    "SCRIP_CD": 512115,
+    "XML_NAME": "ANN_512115_A508C770-B1B1-49B1-9937-81115F6CAE60",
+    "NEWSSUB": "Rose Merc Ltd - 512115 - Fine Levied By BSE Limited.",
+    "DT_TM": "2026-12-04T23:19:51.197",
+    "NEWS_DT": "2026-12-04T23:19:51.197",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "4d757974-0556-4f25-9918-a1eb13d240c7.pdf",
+    "MORE": "",
+    "HEADLINE": "As per the Annexure enclosed herewith.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/rose-merc-ltd/rosemer/512115/",
+    "SLONGNAME": "Rose Merc Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 14,
+    "News_submission_dt": "2026-12-04T23:19:51",
+    "DissemDT": "2026-12-04T23:19:51.197",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 511391,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Fine imposed:** BSE Limited levied a fine of **₹2,07,680 (including GST)** on Rose Merc Ltd for non‑compliance with SEBI LODR Regulations 19(1)/19(2) concerning the constitution of the Nomination and Remuneration Committee for the quarter ended **30 September 2026**.  \n- **Timeline & impact:** The company received the BSE notice on **27 November 2026**, will pay the fine within the prescribed period, and states that the amount **will not have a material impact** on its financial, operational or other activities.",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Particulars": "Name of the Authority",
+            "Information / Remarks": "BSE Limited (“BSE”)"
+          },
+          {
+            "Sr. No.": "2",
+            "Particulars": "Nature and details of the action(s) taken or order(s) passed.",
+            "Information / Remarks": "BSE Limited (“BSE”), vide its email dated November 27, 2026, has imposed a fine of Rs. 2,07,680/- (basic fine plus GST) on the Company for non- compliance with the requirements pertaining to the constitution of the Nomination and Remuneration Committee under Regulations 19(1) and 19(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for the quarter ended September 30, 2026."
+          },
+          {
+            "Sr. No.": "3",
+            "Particulars": "Date of receipt of direction or order, including any ad-interim or interim orders, or any other communication from the authority",
+            "Information / Remarks": "The Company received the aforesaid communication from BSE Limited through email dated November 27, 2026."
+          },
+          {
+            "Sr. No.": "4",
+            "Particulars": "Details of the contravention(s)/ violation(s) committed or alleged to be committed",
+            "Information / Remarks": "A fine of Rs. 2,07,680/- (including GST) has been levied by BSE Limited for non-compliance with the requirements relating to the constitution of the Nomination and Remuneration Committee under Regulations 19(1) and 19(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for the quarter ended September 30, 2026."
+          },
+          {
+            "Sr. No.": "5",
+            "Particulars": "Impact on financial, operation or other activities of the listed entity, quantifiable in monetary terms to the extent possible",
+            "Information / Remarks": "The aforesaid fine of Rs. 2,07,680/- (including GST) is not expected to have any material impact on the financial, operational or other activities of the Company. The Company shall make payment of the fine within the timeline prescribed by BSE Limited and shall take necessary steps to ensure compliance with the applicable provisions of the SEBI Listing Regulations."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "1de60cc0-0ff2-457c-9cf2-fe87acd35fc3",
+    "SCRIP_CD": 538772,
+    "XML_NAME": "ANN_538772_1DE60CC0-0FF2-457C-9CF2-FE87ACD35FC3",
+    "NEWSSUB": "Niyogin Fintech Ltd - 538772 - Intimation Under Regulation 30 And 50(1) - Revised",
+    "DT_TM": "2026-12-04T23:01:07.57",
+    "NEWS_DT": "2026-12-04T23:01:07.57",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "b710eb09-0ea3-440a-818e-0d71accf89b8.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find enclosed",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/niyogin-fintech-ltd/niyogin/538772/",
+    "SLONGNAME": "Niyogin Fintech Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 14,
+    "News_submission_dt": "2026-12-04T23:01:07",
+    "DissemDT": "2026-12-04T23:01:07.57",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 188437,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Cyber‑fraud loss:** An unauthorized transfer of approximately **INR 5.23 crore** was made from Niyogin Fintech’s account with AU Small Finance Bank. The fraudulent transactions occurred on **9‑12 Nov 2026**, were detected after business hours on **25 Nov 2026**, and involve 21 unidentified transfers.\n\n- **Regulatory actions & impact:** The incident has been reported to the RBI (DAKSH portal), CERT‑In, and the National Cyber Crime Reporting Portal (complaint filed on **28 Nov",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
     "NEWSID": "bacc6e9a-ae05-4fe6-bd66-c8d041500d33",
     "SCRIP_CD": 533096,
     "XML_NAME": "ANN_533096_BACC6E9A-AE05-4FE6-BD66-C8D041500D33",
@@ -19749,520 +19856,6 @@
     "key_metrics": {
       "currency_unit": "in Millions"
     },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "36a313ec-ed9c-44fb-bdbf-ef3cb7e71ace",
-    "SCRIP_CD": 504341,
-    "XML_NAME": "ANN_504341_36A313EC-ED9C-44FB-BDBF-EF3CB7E71ACE",
-    "NEWSSUB": "Ravindra Energy Ltd - 504341 - Announcement under Regulation 30 (LODR)-Issue of Securities",
-    "DT_TM": "2026-12-04T18:55:01.71",
-    "NEWS_DT": "2026-12-04T18:55:01.71",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "c879b56a-4766-4d22-ac42-6274004eec1d.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation of grant of ESOP under the Ravindra Energy Employee stock option scheme 2022.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/ravindra-energy-ltd/reltd/504341/",
-    "SLONGNAME": "Ravindra Energy Ltd",
-    "AGENDA_ID": 132,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-04T18:55:01",
-    "DissemDT": "2026-12-04T18:55:01.713",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 815568,
-    "SUBCATNAME": "Issue of Securities",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": [
-      {
-        "page": 2,
-        "table_index": 0,
-        "row_count": 35,
-        "rows": [
-          {
-            "col_1": "",
-            "Sr": "No",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "1",
-            "Sr": "1",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "Type of securities proposed to be",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "Employee Stock Options exercisable into the equity",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "issued",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "shares of the Company",
-            "col_9": ""
-          },
-          {
-            "col_1": "2",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "type of issuance",
-            "col_5": "type of issuance",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "Grant of options under Ravindra Energy Employees",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "Stock Option Scheme 2022",
-            "col_9": ""
-          },
-          {
-            "col_1": "3",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "total number of securities proposed to be issued or the total amount for which the securities will be issued",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "15,000 options have been granted exercisable into not",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "more than 15,000 equity shares of the Company upon",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "payment of the exercise price of Rs. 101/- per share and",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "subject to the completion of the vesting period as",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "follows:",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "* 25% of the Options shall Vest on the First Anniversary",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "from the Grant Date; and",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "*Next 75% of the Options shall vest on the Second",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "Anniversary from the Grant Date.",
-            "col_9": ""
-          },
-          {
-            "col_1": "4",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "in case of preferential issue the listed",
-            "col_6": "",
-            "Disclosure details": "Not applicable",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "entity shall disclose the following",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "additional details to the stock",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "exchange",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "5",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "in case of bonus issue the listed entity",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "shall disclose the following additional",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "details to the stock exchange(s):",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "6",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "in case of issuance of depository",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "receipts (ADR/GDR) or FCCB the listed",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "entity shall disclose following",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "Not applicable",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "additional details to the stock",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "exchange(s):",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "7",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "in case of issuance of debt securities",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "or other non-convertible securities",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "the listed entity shall disclose",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "following additional details to the",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "stock exchange(s):",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "8",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "any cancellation or termination of",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "proposal for issuance of securities",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "",
-            "col_5": "including reasons thereof.",
-            "col_6": "",
-            "Disclosure details": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "9",
-            "Sr": "",
-            "col_3": "",
-            "Particulars": "Brief details of options granted",
-            "col_5": "",
-            "col_6": "",
-            "Disclosure details": "The Nomina(cid:415)on and Remunera(cid:415)on Commi(cid:425)ee has approved the grant of balance/available 15,000 (Fi(cid:332)een Thousand) Employee Stock Op(cid:415)ons (Grant-III) to the eligible employees/Directors under the ‘Ravindra Energy",
-            "col_8": "",
-            "col_9": ""
-          }
-        ]
-      },
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 8,
-        "rows": [
-          {
-            "4": "5",
-            "Pricing formula": "Options vested",
-            "Pursuant to the applicable provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, as per provisions of ‘REL ESOP Scheme 2022, and as per the applicable accounting standards, the Nomination and Remuneration Committee as per its discussion in their meeting, has decided each ESOP to be exercised at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share, the vested options to be exercised by employees as per REL ESOP Scheme 2022. i.e. Each vested ESOP results into at 1 equity share at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share.": "In accordance with the provisions under the REL ESOP Scheme 2022: *25% of the Options shall Vest on the First Anniversary from the Grant Date; and *Next 75% of the Options shall vest on the Second Anniversary from the Grant Date."
-          },
-          {
-            "4": "6",
-            "Pricing formula": "Time within which option may be exercised",
-            "Pursuant to the applicable provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, as per provisions of ‘REL ESOP Scheme 2022, and as per the applicable accounting standards, the Nomination and Remuneration Committee as per its discussion in their meeting, has decided each ESOP to be exercised at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share, the vested options to be exercised by employees as per REL ESOP Scheme 2022. i.e. Each vested ESOP results into at 1 equity share at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share.": "The Option Holder may exercise the Vested Options within the Exercise Period of 10 (ten) years from the Vesting Date subject to complying with REL ESOP Scheme 2022."
-          },
-          {
-            "4": "7",
-            "Pricing formula": "Options exercised",
-            "Pursuant to the applicable provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, as per provisions of ‘REL ESOP Scheme 2022, and as per the applicable accounting standards, the Nomination and Remuneration Committee as per its discussion in their meeting, has decided each ESOP to be exercised at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share, the vested options to be exercised by employees as per REL ESOP Scheme 2022. i.e. Each vested ESOP results into at 1 equity share at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share.": "Till date 1,53,000 options have been exercised in accordance with the provisions under the REL ESOP Scheme 2022"
-          },
-          {
-            "4": "8",
-            "Pricing formula": "Money realized by exercise of options",
-            "Pursuant to the applicable provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, as per provisions of ‘REL ESOP Scheme 2022, and as per the applicable accounting standards, the Nomination and Remuneration Committee as per its discussion in their meeting, has decided each ESOP to be exercised at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share, the vested options to be exercised by employees as per REL ESOP Scheme 2022. i.e. Each vested ESOP results into at 1 equity share at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share.": "Not Applicable in case of present grant. However, the Company has realized the exercise price of Rs. 100 per option exercised till date."
-          },
-          {
-            "4": "9",
-            "Pricing formula": "The total number of shares arising as a result of exercise of option",
-            "Pursuant to the applicable provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, as per provisions of ‘REL ESOP Scheme 2022, and as per the applicable accounting standards, the Nomination and Remuneration Committee as per its discussion in their meeting, has decided each ESOP to be exercised at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share, the vested options to be exercised by employees as per REL ESOP Scheme 2022. i.e. Each vested ESOP results into at 1 equity share at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share.": "Total of 15,000 (Fifteen Thousand) stock options, each convertible into one equity share of face value of Rs. 10/- (Rupees Ten Only) each of Ravindra Energy Limited, are granted under the Scheme. Upon vesting and exercise of the options, the same shall be converted into an equivalent number of equity shares of the Company, which shall rank pari passu in all respects with the existing equity shares of the Company from the date of allotment."
-          },
-          {
-            "4": "10",
-            "Pricing formula": "options lapsed",
-            "Pursuant to the applicable provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, as per provisions of ‘REL ESOP Scheme 2022, and as per the applicable accounting standards, the Nomination and Remuneration Committee as per its discussion in their meeting, has decided each ESOP to be exercised at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share, the vested options to be exercised by employees as per REL ESOP Scheme 2022. i.e. Each vested ESOP results into at 1 equity share at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share.": "Not Applicable"
-          },
-          {
-            "4": "11",
-            "Pricing formula": "variation of terms of options",
-            "Pursuant to the applicable provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, as per provisions of ‘REL ESOP Scheme 2022, and as per the applicable accounting standards, the Nomination and Remuneration Committee as per its discussion in their meeting, has decided each ESOP to be exercised at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share, the vested options to be exercised by employees as per REL ESOP Scheme 2022. i.e. Each vested ESOP results into at 1 equity share at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share.": "Not Applicable"
-          },
-          {
-            "4": "12",
-            "Pricing formula": "Brief details of significant terms",
-            "Pursuant to the applicable provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, as per provisions of ‘REL ESOP Scheme 2022, and as per the applicable accounting standards, the Nomination and Remuneration Committee as per its discussion in their meeting, has decided each ESOP to be exercised at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share, the vested options to be exercised by employees as per REL ESOP Scheme 2022. i.e. Each vested ESOP results into at 1 equity share at fixed price of Rs. 101/- (Rupees One Hundred One Only) per equity share.": "The Company strongly believes that an equity component in the compensation goes a long way in aligning the objectives of an individual with those of the"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "309b0b85-29a6-4025-9651-5980d978c95f",
-    "SCRIP_CD": 539910,
-    "XML_NAME": "ANN_539910_309B0B85-29A6-4025-9651-5980D978C95F",
-    "NEWSSUB": "Kome-On Communication Ltd - 539910 - Announcement under Regulation 30 (LODR)-Change in Management",
-    "DT_TM": "2026-12-04T18:54:59.8",
-    "NEWS_DT": "2026-12-04T18:54:59.8",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "24fde025-d9b2-4b18-a693-7d653d312926.pdf",
-    "MORE": "Pursuant to the provisions of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015, the Board of Directors of the Company at its meeting held on Friday, the 04th day of December, 2026, which commenced at 05:00 P. M. and concluded at 06:30 P.M., to consider and approve the agendas mentioned in the outcome of the board meeting.",
-    "HEADLINE": "Pursuant to the provisions of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015, the Board of Directors of the Company at its meeting held on ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/kome-on-communication-ltd/kocl/539910/",
-    "SLONGNAME": "Kome-On Communication Ltd",
-    "AGENDA_ID": 124,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-04T18:54:59",
-    "DissemDT": "2026-12-04T18:54:59.8",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1099181,
-    "SUBCATNAME": "Change in Management",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
     "financial_tables": []
   }
 ]
