@@ -1,5 +1,1831 @@
 [
   {
+    "NEWSID": "c20caa6b-8f26-4e7d-accd-1a99097a8f55",
+    "SCRIP_CD": 534618,
+    "XML_NAME": "ANN_534618_C20CAA6B-8F26-4E7D-ACCD-1A99097A8F55",
+    "NEWSSUB": "Waaree Renewable Technologies Ltd - 534618 - Intimation Under Regulation 30 Of The SEBI (Listing Obligation And Disclosure Requirements) Regulations, 2015 - Press Release Of Credit Rating",
+    "DT_TM": "2026-12-04T11:59:59.413",
+    "NEWS_DT": "2026-12-04T11:59:59.413",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "db42782e-8323-48bd-bfa5-a20ff02856f0.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find attached herewith Press Release of the Credit Rating submitted on 25th November 2026",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/waaree-renewable-technologies-ltd/waareertl/534618/",
+    "SLONGNAME": "Waaree Renewable Technologies Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:59:59",
+    "DissemDT": "2026-12-04T11:59:59.413",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1201089,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "Here is the summary of the corporate announcement:\n\n* **Credit Rating Actions:** CareEdge Ratings reaffirmed its rating of 'CARE A+; Stable / CARE A1+' on WRTL’s enhanced long-term/short-term bank facilities of ₹2,243.72 crore (raised from ₹2,200.00 crore), assigned a 'CARE A+; Stable' rating to new long-term bank facilities of ₹875.03 crore, and withdrew the rating for a previous term loan facility following receipt of a no-dues certificate.\n* **Financial Performance & Strategic Capital Decisions:** WRTL's total operating income increased to ₹3,331 crore in FY26 (EBITDA margin: 19.2%) and reached ₹1,982 crore in H1FY27; additionally, the company acquired a 55% stake in APSPL in Q1FY27 for ₹1,225 crore (funded with ₹875.03 crore in debt and balance internal accruals), bringing its aggregate unexecuted order book to over ₹5,500 crore as of September 2026.",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 1,
+        "row_count": 5,
+        "rows": [
+          {
+            "col_1": "",
+            "Brief Financials (₹ crore)": "Total operating income",
+            "col_3": "",
+            "col_4": "",
+            "March 31, 2025 (A)": "1,598",
+            "col_6": "",
+            "col_7": "",
+            "March 31, 2026 (A)": "3,331",
+            "col_9": "",
+            "col_10": "",
+            "September 30, 2026 (UA)": "1,982",
+            "col_12": ""
+          },
+          {
+            "col_1": "",
+            "Brief Financials (₹ crore)": "PBILDT*",
+            "col_3": "",
+            "col_4": "",
+            "March 31, 2025 (A)": "311",
+            "col_6": "",
+            "col_7": "",
+            "March 31, 2026 (A)": "641",
+            "col_9": "",
+            "col_10": "",
+            "September 30, 2026 (UA)": "333",
+            "col_12": ""
+          },
+          {
+            "col_1": "",
+            "Brief Financials (₹ crore)": "Profit after tax (PAT)",
+            "col_3": "",
+            "col_4": "",
+            "March 31, 2025 (A)": "229",
+            "col_6": "",
+            "col_7": "",
+            "March 31, 2026 (A)": "479",
+            "col_9": "",
+            "col_10": "",
+            "September 30, 2026 (UA)": "200",
+            "col_12": ""
+          },
+          {
+            "col_1": "",
+            "Brief Financials (₹ crore)": "Overall gearing (x)",
+            "col_3": "",
+            "col_4": "",
+            "March 31, 2025 (A)": "0.4",
+            "col_6": "",
+            "col_7": "",
+            "March 31, 2026 (A)": "0.4",
+            "col_9": "",
+            "col_10": "",
+            "September 30, 2026 (UA)": "0.9",
+            "col_12": ""
+          },
+          {
+            "col_1": "",
+            "Brief Financials (₹ crore)": "Interest coverage (x)",
+            "col_3": "",
+            "col_4": "",
+            "March 31, 2025 (A)": "21.0",
+            "col_6": "",
+            "col_7": "",
+            "March 31, 2026 (A)": "48.2",
+            "col_9": "",
+            "col_10": "",
+            "September 30, 2026 (UA)": "7.2",
+            "col_12": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "fd7250d0-2e09-4954-b157-9b490f654105",
+    "SCRIP_CD": 544276,
+    "XML_NAME": "ANN_544276_FD7250D0-2E09-4954-B157-9B490F654105",
+    "NEWSSUB": "Deepak Builders and Engineers India Ltd - 544276 -  Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+    "DT_TM": "2026-12-04T11:59:56.623",
+    "NEWS_DT": "2026-12-04T11:59:56.623",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "528af3f3-d302-4195-a60a-0b208c226863.pdf",
+    "MORE": "",
+    "HEADLINE": "Secruitinizer Report and Voting Results",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/deepak-builders-and-engineers-india-ltd/dbeil/544276/",
+    "SLONGNAME": "Deepak Builders and Engineers India Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:59:56",
+    "DissemDT": "2026-12-04T11:59:56.623",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 3425007,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "3c3135a1-12f1-4d26-8f37-783e74b6cf12",
+    "SCRIP_CD": 532178,
+    "XML_NAME": "ANN_532178_3C3135A1-12F1-4D26-8F37-783E74B6CF12",
+    "NEWSSUB": "Engineers India Ltd - 532178 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
+    "DT_TM": "2026-12-04T11:59:44.253",
+    "NEWS_DT": "2026-12-04T11:59:44.253",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "fa4a1f8b-4bb4-4d7f-97e6-c07339a41cee.pdf",
+    "MORE": "",
+    "HEADLINE": "Newspaper Advertisement-Notice for compulsory Transfer of equity shares to IEPF Authority",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/engineers-india-ltd/enginersin/532178/",
+    "SLONGNAME": "Engineers India Ltd",
+    "AGENDA_ID": 144,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:59:44",
+    "DissemDT": "2026-12-04T11:59:44.253",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 10445498,
+    "SUBCATNAME": "Newspaper Publication",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "dividend": "2019",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "70581c1f-d2f3-42c9-ae1f-218eea92e71c",
+    "SCRIP_CD": 544200,
+    "XML_NAME": "ANN_544200_70581C1F-D2F3-42C9-AE1F-218EEA92E71C",
+    "NEWSSUB": "Akme Fintrade (India) Ltd - 544200 - Announcement under Regulation 30 (LODR)-Allotment",
+    "DT_TM": "2026-12-04T11:59:41.46",
+    "NEWS_DT": "2026-12-04T11:59:41.46",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "3d572094-fcb5-4504-bcb6-110913187018.pdf",
+    "MORE": "",
+    "HEADLINE": "Akme Fintrade (India) Limited has informed the exchange regarding the allotment of 25,000 Non-Convertible Debentures (NCDs) at its meeting held on December 04, 2026.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/akme-fintrade-(india)-ltd/afil/544200/",
+    "SLONGNAME": "Akme Fintrade (India) Ltd",
+    "AGENDA_ID": 5,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:59:41",
+    "DissemDT": "2026-12-04T11:59:41.46",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 643209,
+    "SUBCATNAME": "Allotment of Equity Shares",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Issue size and allocation:** On December 4 2026, Akme Fintrade (India) Ltd approved the private‑placement allotment of **25,000 non‑convertible debentures** at **₹10,000 each**, raising a total of **₹25",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "7f7ba2df-0764-4aab-bebc-278de7c7c3e0",
+    "SCRIP_CD": 545000,
+    "XML_NAME": "ANN_545000_7F7BA2DF-0764-4AAB-BEBC-278DE7C7C3E0",
+    "NEWSSUB": "Zetwerk Manufacturing Businesses Ltd - 545000 - Announcement under Regulation 30 (LODR)-Acquisition",
+    "DT_TM": "2026-12-04T11:57:57.627",
+    "NEWS_DT": "2026-12-04T11:57:57.627",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "0d7927c1-9a0f-4c9d-98eb-81f9b3047323.pdf",
+    "MORE": "",
+    "HEADLINE": "Acquisition of 100% stake in OGOEnergy India Private Limited.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/zetwerk-manufacturing-businesses-ltd/zetwerk/545000/",
+    "SLONGNAME": "Zetwerk Manufacturing Businesses Ltd",
+    "AGENDA_ID": 2,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:57:57",
+    "DissemDT": "2026-12-04T11:57:57.627",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 486401,
+    "SUBCATNAME": "Acquisition",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "4fa30439-725b-4334-b536-dab3f344a3b3",
+    "SCRIP_CD": 524542,
+    "XML_NAME": "ANN_524542_4FA30439-725B-4334-B536-DAB3F344A3B3",
+    "NEWSSUB": "Sukhjit Starch & Chemicals Ltd-$ - 524542 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
+    "DT_TM": "2026-12-04T11:57:33.393",
+    "NEWS_DT": "2026-12-04T11:57:33.393",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "5a562696-86e2-4e04-9a4f-add94047eacc.pdf",
+    "MORE": "",
+    "HEADLINE": "Newspaper Publication - Public Announcement for Buyabck of Shares.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/sukhjit-starch--chemicals-ltd/sukhjits/524542/",
+    "SLONGNAME": "Sukhjit Starch & Chemicals Ltd-$",
+    "AGENDA_ID": 144,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:57:33",
+    "DissemDT": "2026-12-04T11:57:33.393",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 10720032,
+    "SUBCATNAME": "Newspaper Publication",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "total_equity": "7",
+      "face_value": "5",
+      "book_value": "1",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "d96125f7-fae7-4428-bec9-1917dea756e0",
+    "SCRIP_CD": 543533,
+    "XML_NAME": "ANN_543533_D96125F7-FAE7-4428-BEC9-1917DEA756E0",
+    "NEWSSUB": "eMudhra Ltd - 543533 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+    "DT_TM": "2026-12-04T11:56:58.887",
+    "NEWS_DT": "2026-12-04T11:56:58.887",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "f1de9551-ca44-4d1c-b654-6007752df48b.pdf",
+    "MORE": "",
+    "HEADLINE": "Schedule of Analyst/Investor Meet",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/emudhra-ltd/emudhra/543533/",
+    "SLONGNAME": "eMudhra Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:56:58",
+    "DissemDT": "2026-12-04T11:56:58.887",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 281835,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "d96125f7-fae7-4428-bec9-1917dea756e0",
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": 15060437,
+    "DataInsDate": "2026-12-04T11:56:58.833",
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "b1931ab3-c093-4989-8baf-0bf60e7e0b00",
+    "SCRIP_CD": 526159,
+    "XML_NAME": "ANN_526159_B1931AB3-C093-4989-8BAF-0BF60E7E0B00",
+    "NEWSSUB": "Nikhil Adhesives Ltd-$ - 526159 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
+    "DT_TM": "2026-12-04T11:56:49.563",
+    "NEWS_DT": "2026-12-04T11:56:49.563",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "f0d69690-bd77-4472-a46e-14a9a34b72ca.pdf",
+    "MORE": "",
+    "HEADLINE": "Newspaper Publication",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/nikhil-adhesives-ltd/nikhilad/526159/",
+    "SLONGNAME": "Nikhil Adhesives Ltd-$",
+    "AGENDA_ID": 144,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:56:49",
+    "DissemDT": "2026-12-04T11:56:49.563",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 4538718,
+    "SUBCATNAME": "Newspaper Publication",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "55582.26",
+      "net_profit": "1735.99",
+      "total_debt": "974.86",
+      "currency_unit": "₹ in Lakhs"
+    },
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 5,
+        "row_count": 15,
+        "rows": [
+          {
+            "2023-24 ASSETS ed*) (Restated*)": "Property, Plant, EquipmentandROU .43 459.43",
+            "2025-26": "9,149.81",
+            "2024-25 (Restate d*)": "9,554.76"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".14 10,894.57 Ca pital Work in Progress",
+            "2025-26": "96.83",
+            "2024-25 (Restate d*)": "-"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".01 2,522.95 Intangible Asset",
+            "2025-26": "43.00",
+            "2024-25 (Restate d*)": "-"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".14 515.41 Intangible asse ts under development",
+            "2025-26": "-",
+            "2024-25 (Restate d*)": "64.50"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".61 247.69 Non-Current Investments",
+            "2025-26": "1.10",
+            "2024-25 (Restate d*)": "0 .86"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".78 155.03 Other Non-Current Financial Assets",
+            "2025-26": "69.58",
+            "2024-25 (Restate d*)": "43.49"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".97 146.24 Oth er Non-Current Assets",
+            "2025-26": "7.16",
+            "2024-25 (Restate d*)": "22 .98"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".11 74.55 Inventories",
+            "2025-26": "5,428.27",
+            "2024-25 (Restate d*)": "8,721.52"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".85 2479.21 Trade Receivables",
+            "2025-26": "15,913.01",
+            "2024-25 (Restate d*)": "11,326.51"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".58 9,274.17 Cash and Cash equivalents",
+            "2025-26": "244.82",
+            "2024-25 (Restate d*)": "431.87"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".57 1,390.39 Bank Balance",
+            "2025-26": "82.19",
+            "2024-25 (Restate d*)": "1 43.81"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".03 580.75 Other Current Financial Assets",
+            "2025-26": "292.82",
+            "2024-25 (Restate d*)": "85.03"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".33 11.40 Othe r Current Assets",
+            "2025-26": "641.00",
+            "2024-25 (Restate d*)": "5 69.06"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": ".99 736.99 Current Tax Assets (Net)",
+            "2025-26": "1,737.18",
+            "2024-25 (Restate d*)": "1,245.14"
+          },
+          {
+            "2023-24 ASSETS ed*) (Restated*)": "4 29,488.78 Total",
+            "2025-26": "33,663.77",
+            "2024-25 (Restate d*)": "32,209.54"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "table_index": 3,
+        "row_count": 21,
+        "rows": [
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "idends declared by the Company in respect of the said three financial years; interest coverage ratio for last three years (Cash profit after tax plus interest paid /interest id).",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "NANCIAL HIGHLIGHTS (Rs. In La khs) Particulars 2025-26 2024-25(Restated*) 2023-24(Restated*) Total Income 55,582.26 59,274.17 56,454.20 Profit Before Tax 2,390.46 2,213.42 1,792.71 Profit After Tax 1,735.99 1,664.19 1,325.07 Property, Plant and Equipment and ROU 9,149.81 9554.76 9,373.18 Capi tal Work in Progress 96.83 - 1.44 Intangible Asset 43.00 - - Intangible assets under development - 64.50 - Shareholder's Fund 14,563.05 12911.57 11,354.00 Dividend on Equity shares 100.88 92.05 91.89 Interest Coverage Ratio 4.71 3.76 2.90",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Particulars",
+            "col_2": "2025-26",
+            "col_3": "2024-25(Restated*)",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "2023-24(Restated*)",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Total Income",
+            "col_2": "55,582.26",
+            "col_3": "59,274.17",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "56,454.20",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Profit Before Tax",
+            "col_2": "2,390.46",
+            "col_3": "2,213.42",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "1,792.71",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Profit After Tax",
+            "col_2": "1,735.99",
+            "col_3": "1,664.19",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "1,325.07",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Property, Plant and Equipment and ROU",
+            "col_2": "9,149.81",
+            "col_3": "9554.76",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "9,373.18",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Capital Work in Progress",
+            "col_2": "96.83",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "1.44",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Intangible Asset",
+            "col_2": "43.00",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "-",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Intangible assets under development",
+            "col_2": "-",
+            "col_3": "64.50",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "-",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Shareholder's Fund",
+            "col_2": "14,563.05",
+            "col_3": "12911.57",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "11,354.00",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Dividend on Equity shares",
+            "col_2": "100.88",
+            "col_3": "92.05",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "91.89",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Interest Coverage Ratio",
+            "col_2": "4.71",
+            "col_3": "3.76",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "2.90",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "ummary of the financial position of the company as in the three audited balance sheets immediately preceding the date of issue of circular or advertisement : (Represent ancials as per IND AS) (Rs. in Lakhs) EQUITY AND LIABILITIES 2025-26 2024-25 2023-24 ASSETS 2025-26 2024-25 2023-24 (Restated*) (Restated*) (Restate d*)(Restated*) Share Capital 459.43 Property, Plant, EquipmentandROU 9,149.81 9,554.76 9,373.18 459.43 459.43 Reserves and Surplus 14,103.62 12,452.14 10,894.57 Ca pital Work in Progress 96.83 - 1.44 Long-term borrowings 974.86 2,481.01 2,522.95 Intangible Asset 43.00 - - Deferred Tax Liabilities (Net) 605.91 544.14 515.41 Intangible asse ts under development - 64 .50 - Lease Liabilities (Non-Current 61.12 174.61 247.69 1.10 0 .86 1.10 Non-Current Investments Liabilities) Other Non-Current Financial 99.65 150.78 155.03 Other Non-Current Financial Assets 69.58 43.49 51.72 Liabilities Long-term provi sions 203.14 191.97 146.24 Oth er Non-Current Assets 7.16 22 .98 127.3 8 Lease Liabilities (Current 121.77 106.11 74.55 5,428.27 8,721.52 7,536.27 Inventories Liabil ities) Short-term borrowings 5610.81 3092.85 2479.21 Trade Receivables 15,913.01 11,326.51 10,072.25 Trade payables 6,798.51 8,456.58 9,274.17 Cash and Cash equivalents 244.82 431.87 1,102.90 Other Current Financial Lia bility 2,589.90 2,671.57 1,390.39 Bank Balance 82.19 1 43.81 108.4 8 Other Current Liab ilities 205.83 166.03 580.75 Other Current Financial Assets 292.82 85.03 - Short-term provi sions 12.23 10.33 11.40 Othe r Current Assets 641.00 5 69.06 363.3 2 Current Tax Liabilities (Net) 1,816.99 1,251.99 736.99 Current Tax Assets (Net) 1,737.18 1,245.14 750.74 Total 33,663.77 32,209.54 29,488.78 Total 33,663.77 32,209.54 29,488.78 dited Cash Flow Statement for the three years immediately preceding the date of issue of circular oradvertisement : (Represent financials as per IND AS)(Rs. in Lakhs)",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Particulars",
+            "col_2": "Year ended 31 st March, 2026",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "Year ended 31st March, 2025 (Restat ed*)",
+            "col_6": "",
+            "col_7": "Year ende d 31st March, 202 4"
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Cash flow from operating activities",
+            "col_2": "(48.23)",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "690.43",
+            "col_6": "",
+            "col_7": "1423.97"
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Cash flow from investing activities",
+            "col_2": "(310.51)",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "(987.60)",
+            "col_6": "",
+            "col_7": "(1704.74)"
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Cash flow from financing activities",
+            "col_2": "171.70",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "(373.87)",
+            "col_6": "",
+            "col_7": "1024.41"
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "Net increase/(decrease) in cash and cash equivale",
+            "col_2": "nts (187.04)",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "(671.03)",
+            "col_6": "",
+            "col_7": "743.6 5"
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "es: The Cash Flow Statement has been prepared under the indirect method as set out in Indian Accounting Sta ndard –7 on Cash Flow Statements notified unde r Companies ounting Standard) Rules, 2015.(Figures in the brackets represent cash outflow.)",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "ofits of the company, before and after making provision for ta x , for the three financial years immediately preceding the date of issue of circular or advertisement: present financials as per IND AS)": "y change in accounting policies during the last three years and their effect on the ofits and the reserves of the Company.",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "The Company has not changed its accounting policies during the last three years.",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "table_index": 4,
+        "row_count": 15,
+        "rows": [
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Share Capital 459.43",
+            "2024-25 2023-24 (Restated*) (Restated*)": "459.43 459.43",
+            "ASSETS": "Property, Plant, EquipmentandROU",
+            "2025-26": "9,149.81",
+            "2024-25 (Restate d*)": "9,554.76"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Reserves and Surplus 14,103.62",
+            "2024-25 2023-24 (Restated*) (Restated*)": "12,452.14 10,894.57",
+            "ASSETS": "Ca pital Work in Progress",
+            "2025-26": "96.83",
+            "2024-25 (Restate d*)": "-"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Long-term borrowings 974.86",
+            "2024-25 2023-24 (Restated*) (Restated*)": "2,481.01 2,522.95",
+            "ASSETS": "Intangible Asset",
+            "2025-26": "43.00",
+            "2024-25 (Restate d*)": "-"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Deferred Tax Liabilities (Net) 605.91",
+            "2024-25 2023-24 (Restated*) (Restated*)": "544.14 515.41",
+            "ASSETS": "Intangible asse ts under development",
+            "2025-26": "-",
+            "2024-25 (Restate d*)": "64.50"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Lease Liabilities (Non-Current 61.12 Liabilities)",
+            "2024-25 2023-24 (Restated*) (Restated*)": "174.61 247.69",
+            "ASSETS": "Non-Current Investments",
+            "2025-26": "1.10",
+            "2024-25 (Restate d*)": "0 .86"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Other Non-Current Financial 99.65 Liabilities",
+            "2024-25 2023-24 (Restated*) (Restated*)": "150.78 155.03",
+            "ASSETS": "Other Non-Current Financial Assets",
+            "2025-26": "69.58",
+            "2024-25 (Restate d*)": "43.49"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Long-term provi sions 203.14",
+            "2024-25 2023-24 (Restated*) (Restated*)": "191.97 146.24",
+            "ASSETS": "Oth er Non-Current Assets",
+            "2025-26": "7.16",
+            "2024-25 (Restate d*)": "22 .98"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Lease Liabilities (Current 121.77 Liabil ities)",
+            "2024-25 2023-24 (Restated*) (Restated*)": "106.11 74.55",
+            "ASSETS": "Inventories",
+            "2025-26": "5,428.27",
+            "2024-25 (Restate d*)": "8,721.52"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Short-term borrowings 5610.81",
+            "2024-25 2023-24 (Restated*) (Restated*)": "3092.85 2479.21",
+            "ASSETS": "Trade Receivables",
+            "2025-26": "15,913.01",
+            "2024-25 (Restate d*)": "11,326.51"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Trade payables 6,798.51",
+            "2024-25 2023-24 (Restated*) (Restated*)": "8,456.58 9,274.17",
+            "ASSETS": "Cash and Cash equivalents",
+            "2025-26": "244.82",
+            "2024-25 (Restate d*)": "431.87"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Other Current Financial Lia bility 2,589.90",
+            "2024-25 2023-24 (Restated*) (Restated*)": "2,671.57 1,390.39",
+            "ASSETS": "Bank Balance",
+            "2025-26": "82.19",
+            "2024-25 (Restate d*)": "1 43.81"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Other Current Liab ilities 205.83",
+            "2024-25 2023-24 (Restated*) (Restated*)": "166.03 580.75",
+            "ASSETS": "Other Current Financial Assets",
+            "2025-26": "292.82",
+            "2024-25 (Restate d*)": "85.03"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Short-term provi sions 12.23",
+            "2024-25 2023-24 (Restated*) (Restated*)": "10.33 11.40",
+            "ASSETS": "Othe r Current Assets",
+            "2025-26": "641.00",
+            "2024-25 (Restate d*)": "5 69.06"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Current Tax Liabilities (Net) 1,816.99",
+            "2024-25 2023-24 (Restated*) (Restated*)": "1,251.99 736.99",
+            "ASSETS": "Current Tax Assets (Net)",
+            "2025-26": "1,737.18",
+            "2024-25 (Restate d*)": "1,245.14"
+          },
+          {
+            "EQUITY AND LIABILITIES 2025-26": "Total 33,663.77",
+            "2024-25 2023-24 (Restated*) (Restated*)": "32,209.54 29,488.78",
+            "ASSETS": "Total",
+            "2025-26": "33,663.77",
+            "2024-25 (Restate d*)": "32,209.54"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "5300f0d7-7d1e-4b99-a468-b063423e6bb4",
+    "SCRIP_CD": 530405,
+    "XML_NAME": "ANN_530405_5300F0D7-7D1E-4B99-A468-B063423E6BB4",
+    "NEWSSUB": "Jindal Capital Ltd - 530405 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
+    "DT_TM": "2026-12-04T11:56:33.73",
+    "NEWS_DT": "2026-12-04T11:56:33.73",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "99ccee5f-5817-4253-adbc-f412bfac20c9.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation for publication of Newspaper Advertisement (Post-Issue Advertisement on Basis of Allotement) in realtion to the Right Issue of Equity Shares of the Company.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/jindal-capital-ltd/jindcap/530405/",
+    "SLONGNAME": "Jindal Capital Ltd",
+    "AGENDA_ID": 144,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:56:33",
+    "DissemDT": "2026-12-04T11:56:33.73",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 7952841,
+    "SUBCATNAME": "Newspaper Publication",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "face_value": "10"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "07bde16e-2df2-40e4-b618-9743b5d62d56",
+    "SCRIP_CD": 532356,
+    "XML_NAME": "ANN_532356_07BDE16E-2DF2-40E4-B618-9743B5D62D56",
+    "NEWSSUB": "Triveni Engineering & Industries Ltd - 532356 - Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Communication To Shareholders Regarding Change In Correspondence Address Of Registrar And Share Transfer Agent (RTA)",
+    "DT_TM": "2026-12-04T11:56:20.117",
+    "NEWS_DT": "2026-12-04T11:56:20.117",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "d1a62b8d-3474-4156-afdd-3011b5a0939b.pdf",
+    "MORE": "Please find enclosed herewith a copy of email communication sent to shareholders of the Company intimating about the changw in the address of Correspondance / Operations Centre of the Company''s RTA Kfin Technologies Limited effective December 1, 2026.",
+    "HEADLINE": "Please find enclosed herewith a copy of email communication sent to shareholders of the Company intimating about the changw in the address of Correspondance / Operations Centre of the Company''s ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/triveni-engineering--industries-ltd/triveni/532356/",
+    "SLONGNAME": "Triveni Engineering & Industries Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:56:20",
+    "DissemDT": "2026-12-04T11:56:20.117",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1034276,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "dividend": ""
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "7521df94-6f21-4492-873d-e9c7e23622eb",
+    "SCRIP_CD": 543066,
+    "XML_NAME": "ANN_543066_7521DF94-6F21-4492-873D-E9C7E23622EB",
+    "NEWSSUB": "SBI Cards and Payment Services Ltd - 543066 - Announcement under Regulation 30 (LODR)-Change in Directorate",
+    "DT_TM": "2026-12-04T11:55:44.17",
+    "NEWS_DT": "2026-12-04T11:55:44.17",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "7096e02d-22a4-4cca-aec8-d1fef59c79ad.pdf",
+    "MORE": "Disclosure under Regulation 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Appointment of Shri Kamlesh Shivji Vikamsey (DIN: 00059620) as an Additional Independent Director on the Board of the Company and cessation of Shri Shriniwas Yeshwant Joshi (DIN: 05189697) pursuant to completion of his second term.",
+    "HEADLINE": "Disclosure under Regulation 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Appointment of Shri Kamlesh Shivji Vikamsey (DIN: 00059620) as an ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/sbi-cards-and-payment-services-ltd/sbicard/543066/",
+    "SLONGNAME": "SBI Cards and Payment Services Ltd",
+    "AGENDA_ID": 15,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:55:44",
+    "DissemDT": "2026-12-04T11:55:44.17",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1142681,
+    "SUBCATNAME": "Change in Directorate",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "9732b595-f57b-462c-9ca5-961109073501",
+    "SCRIP_CD": 532541,
+    "XML_NAME": "ANN_532541_9732B595-F57B-462C-9CA5-961109073501",
+    "NEWSSUB": "Coforge Ltd - 532541 - Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+    "DT_TM": "2026-12-04T11:55:33.357",
+    "NEWS_DT": "2026-12-04T11:55:33.357",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "99a93889-338c-4313-86ec-f76a6d47ed8c.pdf",
+    "MORE": "",
+    "HEADLINE": "\"Coforge wins ''Excellence Exports Growth- Services'' Award at Dun & Bradstreet India''s Top 500 Value Creators 2026 Summit\"",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/coforge-ltd/coforge/532541/",
+    "SLONGNAME": "Coforge Ltd",
+    "AGENDA_ID": 35,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:55:33",
+    "DissemDT": "2026-12-04T11:55:33.357",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 384469,
+    "SUBCATNAME": "Press Release / Media Release",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "036fd933-9431-48a0-b334-6d3dd535f3f0",
+    "SCRIP_CD": 544200,
+    "XML_NAME": "ANN_544200_036FD933-9431-48A0-B334-6D3DD535F3F0",
+    "NEWSSUB": "Akme Fintrade (India) Ltd - 544200 - Board Meeting Outcome for The Meeting Held On December 04, 2026",
+    "DT_TM": "2026-12-04T11:55:22.037",
+    "NEWS_DT": "2026-12-04T11:55:22.037",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "79cfac70-95b8-44e3-8d84-ee719722d0d2.pdf",
+    "MORE": "",
+    "HEADLINE": "Akme Fintrade (India) Limited has informed the exchange regarding the outcome of Board Meeting held on December 04, 2026",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/akme-fintrade-(india)-ltd/afil/544200/",
+    "SLONGNAME": "Akme Fintrade (India) Ltd",
+    "AGENDA_ID": 223,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:55:20",
+    "DissemDT": "2026-12-04T11:55:22.037",
+    "TimeDiff": "00:00:02",
+    "Fld_Attachsize": 643209,
+    "SUBCATNAME": "Outcome without intimation",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "0f3dbcbc-b93c-427f-873d-f55fa492ce64",
+    "SCRIP_CD": 544987,
+    "XML_NAME": "ANN_544987_0F3DBCBC-B93C-427F-873D-F55FA492CE64",
+    "NEWSSUB": "Tembo Global Industries Ltd - 544987 - Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.",
+    "DT_TM": "2026-12-04T11:54:36.73",
+    "NEWS_DT": "2026-12-04T11:54:36.73",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "0F3DBCBC_B93C_427F_873D_F55FA492CE64_115432.pdf",
+    "MORE": "",
+    "HEADLINE": "The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 03, 2026 for Sanjay Patel",
+    "CATEGORYNAME": "Insider Trading / SAST",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/tembo-global-industries-ltd/tembo/544987/",
+    "SLONGNAME": "Tembo Global Industries Ltd",
+    "AGENDA_ID": 51,
+    "TotalPageCnt": 3,
+    "News_submission_dt": null,
+    "DissemDT": "2026-12-04T11:54:36.73",
+    "TimeDiff": null,
+    "Fld_Attachsize": 470326,
+    "SUBCATNAME": "Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Attachment contains no selectable text or is a scanned image.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "801d193e-b189-42fc-bf05-d1145319d079",
+    "SCRIP_CD": 543258,
+    "XML_NAME": "ANN_543258_801D193E-B189-42FC-BF05-D1145319D079",
+    "NEWSSUB": "Indigo Paints Ltd - 543258 - Outcome Of Board Meeting",
+    "DT_TM": "2026-12-04T11:53:41.3",
+    "NEWS_DT": "2026-12-04T11:53:41.3",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "a9345339-b656-4022-ace4-ff007b3edf4b.pdf",
+    "MORE": "",
+    "HEADLINE": "Outcome of Board Meeting - Buyback",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/indigo-paints-ltd/indigopnts/543258/",
+    "SLONGNAME": "Indigo Paints Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:53:41",
+    "DissemDT": "2026-12-04T11:53:41.3",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 444532,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "face_value": "10",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 3,
+        "table_index": 0,
+        "row_count": 7,
+        "rows": [
+          {
+            "col_1": "",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "",
+            "Pre-Buyback**": "Number of",
+            "col_6": "",
+            "col_7": "Number of Equity Shares",
+            "col_8": "",
+            "col_9": "% to the existing equity",
+            "col_10": ""
+          },
+          {
+            "col_1": "",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "",
+            "Pre-Buyback**": "Shareholders",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "share capital",
+            "col_10": ""
+          },
+          {
+            "col_1": "Promoters & Promoter Group along with persons acting in concert, (collectively “the Promoters”)",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "4",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "2,56,86,615",
+            "col_8": "53.81",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Foreign Investors (including Non-Resident Indians FIIs and Foreign Mutual Funds)",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "3,050",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "31,02,984",
+            "col_8": "6.50",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Financial Institutions / Banks & Mutual Funds promoted by Banks / Institutions",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "66",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "1,21,03,823",
+            "col_8": "25.36",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Others (Public, Public Bodies Corporate etc.)",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "1,32,318",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "68,39,215",
+            "col_8": "14.33",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Total",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "1,35,438",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "4,77,32,637",
+            "col_8": "100.00",
+            "col_9": "",
+            "col_10": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "71890535-86de-43f2-afd0-726bc57d5521",
+    "SCRIP_CD": 500800,
+    "XML_NAME": "ANN_500800_71890535-86DE-43F2-AFD0-726BC57D5521",
+    "NEWSSUB": "Tata Consumer Products Ltd - 500800 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
+    "DT_TM": "2026-12-04T11:52:55.303",
+    "NEWS_DT": "2026-12-04T11:52:55.303",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "bd100090-03e9-464c-bd37-1a48670ee80f.pdf",
+    "MORE": "",
+    "HEADLINE": "Enclosed",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/tata-consumer-products-ltd/tataconsum/500800/",
+    "SLONGNAME": "Tata Consumer Products Ltd",
+    "AGENDA_ID": 144,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:52:55",
+    "DissemDT": "2026-12-04T11:52:55.303",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1010966,
+    "SUBCATNAME": "Newspaper Publication",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "c71ad18e-82fd-4716-b82a-08a73c812a1b",
+    "SCRIP_CD": 531179,
+    "XML_NAME": "ANN_531179_C71AD18E-82FD-4716-B82A-08A73C812A1B",
+    "NEWSSUB": "Arman Financial Services Ltd - 531179 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+    "DT_TM": "2026-12-04T11:52:46.06",
+    "NEWS_DT": "2026-12-04T11:52:46.06",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "C71AD18E_82FD_4716_B82A_08A73C812A1B_115235.pdf",
+    "MORE": "",
+    "HEADLINE": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Amit Manakiwala",
+    "CATEGORYNAME": "Insider Trading / SAST",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/arman-financial-services-ltd/armanfin/531179/",
+    "SLONGNAME": "Arman Financial Services Ltd",
+    "AGENDA_ID": 57,
+    "TotalPageCnt": 3,
+    "News_submission_dt": null,
+    "DissemDT": "2026-12-04T11:52:46.06",
+    "TimeDiff": null,
+    "Fld_Attachsize": 2570239,
+    "SUBCATNAME": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Attachment contains no selectable text or is a scanned image.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "776c71f0-d569-4b6e-b034-fc039815542d",
+    "SCRIP_CD": 543258,
+    "XML_NAME": "ANN_543258_776C71F0-D569-4B6E-B034-FC039815542D",
+    "NEWSSUB": "Indigo Paints Ltd - 543258 - Corporate Action-Intimation of Buy back",
+    "DT_TM": "2026-12-04T11:51:48.593",
+    "NEWS_DT": "2026-12-04T11:51:48.593",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "198c54c6-155f-4ed9-8d68-c28f395faf3e.pdf",
+    "MORE": "",
+    "HEADLINE": "Outcome of Board Meeting - Buyback",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/indigo-paints-ltd/indigopnts/543258/",
+    "SLONGNAME": "Indigo Paints Ltd",
+    "AGENDA_ID": 12,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:51:48",
+    "DissemDT": "2026-12-04T11:51:48.593",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 444532,
+    "SUBCATNAME": "Buy back",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "face_value": "10",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 3,
+        "table_index": 0,
+        "row_count": 7,
+        "rows": [
+          {
+            "col_1": "",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "",
+            "Pre-Buyback**": "Number of",
+            "col_6": "",
+            "col_7": "Number of Equity Shares",
+            "col_8": "",
+            "col_9": "% to the existing equity",
+            "col_10": ""
+          },
+          {
+            "col_1": "",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "",
+            "Pre-Buyback**": "Shareholders",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "share capital",
+            "col_10": ""
+          },
+          {
+            "col_1": "Promoters & Promoter Group along with persons acting in concert, (collectively “the Promoters”)",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "4",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "2,56,86,615",
+            "col_8": "53.81",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Foreign Investors (including Non-Resident Indians FIIs and Foreign Mutual Funds)",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "3,050",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "31,02,984",
+            "col_8": "6.50",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Financial Institutions / Banks & Mutual Funds promoted by Banks / Institutions",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "66",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "1,21,03,823",
+            "col_8": "25.36",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Others (Public, Public Bodies Corporate etc.)",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "1,32,318",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "68,39,215",
+            "col_8": "14.33",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Total",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "1,35,438",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "4,77,32,637",
+            "col_8": "100.00",
+            "col_9": "",
+            "col_10": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "8d010afe-591d-41ca-87af-41af76fabc38",
+    "SCRIP_CD": 543782,
+    "XML_NAME": "ANN_543782_8D010AFE-591D-41CA-87AF-41AF76FABC38",
+    "NEWSSUB": "Sealmatic India Ltd - 543782 - Announcement under Regulation 30 (LODR)-Allotment",
+    "DT_TM": "2026-12-04T11:50:06.55",
+    "NEWS_DT": "2026-12-04T11:50:06.55",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "7e2d48b5-d2b9-49ec-967c-e34c20af678d.pdf",
+    "MORE": "",
+    "HEADLINE": "Disclosure under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015 pursuant to Allotment of Equity Shares on Preferential Basis is attached herewith",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/sealmatic-india-ltd/sealmatic/543782/",
+    "SLONGNAME": "Sealmatic India Ltd",
+    "AGENDA_ID": 5,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:50:06",
+    "DissemDT": "2026-12-04T11:50:06.55",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 271621,
+    "SUBCATNAME": "Allotment of Equity Shares",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 3,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Name of the Allottee": "Aniruddha Narayan Malpani",
+            "No. of Equity Shares allotted": "2,41,020",
+            "Category": "Non- Promoter",
+            "Pre- preferentia l Issue Shareholdi ng": "13,860",
+            "% of Pre- Issue Holdin g": "0.13%",
+            "Post- preferenti al Issue Sharehol ding": "2,54,880",
+            "% of Post- Issue Holdin g": "2.27%",
+            "Amount received (Rs.)": "10,00,23,300"
+          },
+          {
+            "Sr. No.": "2",
+            "Name of the Allottee": "Solidarity Micro Cap Emerging Leader AIF",
+            "No. of Equity Shares allotted": "1,20,600",
+            "Category": "Non- Promoter",
+            "Pre- preferentia l Issue Shareholdi ng": "2,85,840",
+            "% of Pre- Issue Holdin g": "2.63%",
+            "Post- preferenti al Issue Sharehol ding": "4,06,440",
+            "% of Post- Issue Holdin g": "3.62%",
+            "Amount received (Rs.)": "5,00,49,000"
+          },
+          {
+            "Sr. No.": "",
+            "Name of the Allottee": "Total",
+            "No. of Equity Shares allotted": "3,61,620",
+            "Category": "",
+            "Pre- preferentia l Issue Shareholdi ng": "2,99,700",
+            "% of Pre- Issue Holdin g": "2.76%",
+            "Post- preferenti al Issue Sharehol ding": "6,61,320",
+            "% of Post- Issue Holdin g": "5.89%",
+            "Amount received (Rs.)": "15,00,72,300"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "ed7fdb35-bb51-43d2-8c13-116316f1f50d",
+    "SCRIP_CD": 532349,
+    "XML_NAME": "ANN_532349_ED7FDB35-BB51-43D2-8C13-116316F1F50D",
+    "NEWSSUB": "Transport Corporation of India Ltd - 532349 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+    "DT_TM": "2026-12-04T11:49:56.2",
+    "NEWS_DT": "2026-12-04T11:49:56.2",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "ED7FDB35_BB51_43D2_8C13_116316F1F50D_114951.pdf",
+    "MORE": "",
+    "HEADLINE": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Bhoruka Supply Chain Solutions Holdings Ltd",
+    "CATEGORYNAME": "Insider Trading / SAST",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/transport-corporation-of-india-ltd/tci/532349/",
+    "SLONGNAME": "Transport Corporation of India Ltd",
+    "AGENDA_ID": 57,
+    "TotalPageCnt": 3,
+    "News_submission_dt": null,
+    "DissemDT": "2026-12-04T11:49:56.2",
+    "TimeDiff": null,
+    "Fld_Attachsize": 1441211,
+    "SUBCATNAME": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "93d21925-197b-40a0-9ee5-85a9377ff461",
+    "SCRIP_CD": 543258,
+    "XML_NAME": "ANN_543258_93D21925-197B-40A0-9EE5-85A9377FF461",
+    "NEWSSUB": "Indigo Paints Ltd - 543258 - Board Meeting Outcome for Outcome Of Board Meeting",
+    "DT_TM": "2026-12-04T11:49:36.62",
+    "NEWS_DT": "2026-12-04T11:49:36.62",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "d79dadd8-e872-4c50-bda4-9067f7247890.pdf",
+    "MORE": "",
+    "HEADLINE": "Outcome of Board Meeting - Buyback",
+    "CATEGORYNAME": "Board Meeting",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/indigo-paints-ltd/indigopnts/543258/",
+    "SLONGNAME": "Indigo Paints Ltd",
+    "AGENDA_ID": 198,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:49:35",
+    "DissemDT": "2026-12-04T11:49:36.62",
+    "TimeDiff": "00:00:01",
+    "Fld_Attachsize": 444532,
+    "SUBCATNAME": "Outcome of Board Meeting",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "face_value": "10",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 3,
+        "table_index": 0,
+        "row_count": 7,
+        "rows": [
+          {
+            "col_1": "",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "",
+            "Pre-Buyback**": "Number of",
+            "col_6": "",
+            "col_7": "Number of Equity Shares",
+            "col_8": "",
+            "col_9": "% to the existing equity",
+            "col_10": ""
+          },
+          {
+            "col_1": "",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "",
+            "Pre-Buyback**": "Shareholders",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "share capital",
+            "col_10": ""
+          },
+          {
+            "col_1": "Promoters & Promoter Group along with persons acting in concert, (collectively “the Promoters”)",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "4",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "2,56,86,615",
+            "col_8": "53.81",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Foreign Investors (including Non-Resident Indians FIIs and Foreign Mutual Funds)",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "3,050",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "31,02,984",
+            "col_8": "6.50",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Financial Institutions / Banks & Mutual Funds promoted by Banks / Institutions",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "66",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "1,21,03,823",
+            "col_8": "25.36",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Others (Public, Public Bodies Corporate etc.)",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "1,32,318",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "68,39,215",
+            "col_8": "14.33",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "col_1": "Total",
+            "Category of Shareholder": "",
+            "col_3": "",
+            "col_4": "1,35,438",
+            "Pre-Buyback**": "",
+            "col_6": "",
+            "col_7": "4,77,32,637",
+            "col_8": "100.00",
+            "col_9": "",
+            "col_10": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "3def39e1-b9cb-4bce-89cc-1ae1020a09db",
+    "SCRIP_CD": 500483,
+    "XML_NAME": "ANN_500483_3DEF39E1-B9CB-4BCE-89CC-1AE1020A09DB",
+    "NEWSSUB": "Tata Communications Ltd - 500483 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+    "DT_TM": "2026-12-04T11:49:32.87",
+    "NEWS_DT": "2026-12-04T11:49:32.87",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "cdb04eec-daca-4a39-acae-13d8c19eb421.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation of Schedule of Analyst / Institutional Investor Meetings.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/tata-communications-ltd/tatacomm/500483/",
+    "SLONGNAME": "Tata Communications Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:49:32",
+    "DissemDT": "2026-12-04T11:49:32.87",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 241162,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "3def39e1-b9cb-4bce-89cc-1ae1020a09db",
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": 15060417,
+    "DataInsDate": "2026-12-04T11:49:32.783",
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- Tata Communications Ltd will hold an Analyst/Institutional Investor meeting on **December 8 2026** as part of the **Centrum Broking Orion V Investor Conference** in Mumbai (in‑person).  \n- The announcement contains **no financial figures, dates of financial actions, or monetary decisions**—it solely informs about the upcoming investor event.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "a1e6751b-0202-4bb3-b357-26b302420817",
+    "SCRIP_CD": 538891,
+    "XML_NAME": "ANN_538891_A1E6751B-0202-4BB3-B357-26B302420817",
+    "NEWSSUB": "Magellanic Cloud Ltd - 538891 - Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+    "DT_TM": "2026-12-04T11:47:51.86",
+    "NEWS_DT": "2026-12-04T11:47:51.86",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "A1E6751B_0202_4BB3_B357_26B302420817_114745.pdf",
+    "MORE": "",
+    "HEADLINE": "The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Innamma Thumma",
+    "CATEGORYNAME": "Insider Trading / SAST",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/magellanic-cloud-ltd/mcloud/538891/",
+    "SLONGNAME": "Magellanic Cloud Ltd",
+    "AGENDA_ID": 57,
+    "TotalPageCnt": 3,
+    "News_submission_dt": null,
+    "DissemDT": "2026-12-04T11:47:51.86",
+    "TimeDiff": null,
+    "Fld_Attachsize": 199326,
+    "SUBCATNAME": "Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 3,
+        "table_index": 0,
+        "row_count": 8,
+        "rows": [
+          {
+            "Details of acquisition/sale a) Shares carrying voting rights acquired/disposed b) Shares in the nature of encumbrance (pledge/ lien/ non-disposal undertaking/ others) c) VRs acquired otherwise than by equity shares d) Warrants/convertible securities/any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) acquired/sold": "e) Total (a+b+c+/-d)",
+            "24,84,771 N.A. N.A. N.A.": "24,84,771",
+            "0.42 N.A. N.A. N.A.": "0.42%",
+            "0.42 N.A. N.A. N.A._1": "0.42%"
+          },
+          {
+            "Details of acquisition/sale a) Shares carrying voting rights acquired/disposed b) Shares in the nature of encumbrance (pledge/ lien/ non-disposal undertaking/ others) c) VRs acquired otherwise than by equity shares d) Warrants/convertible securities/any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) acquired/sold": "After the acquisition/sale, holding of: a) Shares carrying voting rights b) Shares in the nature of encumbrance (pledge/ lien/ non-disposal undertaking/ others) c) VRs otherwise than by equity shares d) Warrants/convertible securities/any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) after acquisition",
+            "24,84,771 N.A. N.A. N.A.": "2,52,77,751 N.A. N.A. N.A.",
+            "0.42 N.A. N.A. N.A.": "4.29% N.A. N.A. N.A.",
+            "0.42 N.A. N.A. N.A._1": "4.29% N.A. N.A. N.A."
+          },
+          {
+            "Details of acquisition/sale a) Shares carrying voting rights acquired/disposed b) Shares in the nature of encumbrance (pledge/ lien/ non-disposal undertaking/ others) c) VRs acquired otherwise than by equity shares d) Warrants/convertible securities/any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) acquired/sold": "e) Total (a+b+c+/-d)",
+            "24,84,771 N.A. N.A. N.A.": "2,52,77,751",
+            "0.42 N.A. N.A. N.A.": "4.29%",
+            "0.42 N.A. N.A. N.A._1": "4.29%"
+          },
+          {
+            "Details of acquisition/sale a) Shares carrying voting rights acquired/disposed b) Shares in the nature of encumbrance (pledge/ lien/ non-disposal undertaking/ others) c) VRs acquired otherwise than by equity shares d) Warrants/convertible securities/any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) acquired/sold": "Mode of acquisition/sale (e.g. open market / off-market / public issue / rights issue /preferential allotment / inter-se transfer etc.)",
+            "24,84,771 N.A. N.A. N.A.": "Open Market",
+            "0.42 N.A. N.A. N.A.": "",
+            "0.42 N.A. N.A. N.A._1": ""
+          },
+          {
+            "Details of acquisition/sale a) Shares carrying voting rights acquired/disposed b) Shares in the nature of encumbrance (pledge/ lien/ non-disposal undertaking/ others) c) VRs acquired otherwise than by equity shares d) Warrants/convertible securities/any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) acquired/sold": "Salient features of the securities acquired including time till redemption, ratio at which it can be converted into equity shares, etc.",
+            "24,84,771 N.A. N.A. N.A.": "Equity shares carrying voting rights",
+            "0.42 N.A. N.A. N.A.": "",
+            "0.42 N.A. N.A. N.A._1": ""
+          },
+          {
+            "Details of acquisition/sale a) Shares carrying voting rights acquired/disposed b) Shares in the nature of encumbrance (pledge/ lien/ non-disposal undertaking/ others) c) VRs acquired otherwise than by equity shares d) Warrants/convertible securities/any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) acquired/sold": "Date of acquisition / sale of shares / VR or date of receipt of intimation of allotment of shares, whichever is applicable",
+            "24,84,771 N.A. N.A. N.A.": "December 3,2026",
+            "0.42 N.A. N.A. N.A.": "",
+            "0.42 N.A. N.A. N.A._1": ""
+          },
+          {
+            "Details of acquisition/sale a) Shares carrying voting rights acquired/disposed b) Shares in the nature of encumbrance (pledge/ lien/ non-disposal undertaking/ others) c) VRs acquired otherwise than by equity shares d) Warrants/convertible securities/any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) acquired/sold": "Equity share capital / total voting capital of the TC before the said acquisition/sale",
+            "24,84,771 N.A. N.A. N.A.": "Rs. 1,17,81,34,240/- divided into 58,90,67,120 equity shares of Rs. 2/- each",
+            "0.42 N.A. N.A. N.A.": "",
+            "0.42 N.A. N.A. N.A._1": ""
+          },
+          {
+            "Details of acquisition/sale a) Shares carrying voting rights acquired/disposed b) Shares in the nature of encumbrance (pledge/ lien/ non-disposal undertaking/ others) c) VRs acquired otherwise than by equity shares d) Warrants/convertible securities/any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) acquired/sold": "Equity share capital/ total voting capital of the TC after the said acquisition/sale",
+            "24,84,771 N.A. N.A. N.A.": "Rs. 1,17,81,34,240/- divided into 58,90,67,120 equity shares of Rs. 2/- each",
+            "0.42 N.A. N.A. N.A.": "",
+            "0.42 N.A. N.A. N.A._1": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "143d98b3-03d6-47b5-a7fc-5e5d41997973",
+    "SCRIP_CD": 543782,
+    "XML_NAME": "ANN_543782_143D98B3-03D6-47B5-A7FC-5E5D41997973",
+    "NEWSSUB": "Sealmatic India Ltd - 543782 - Board Meeting Outcome for Outcome Of Board Meeting Held On 04Th December, 2026 For The Allotment Of Equity Shares Pursuant To Preferential Issue",
+    "DT_TM": "2026-12-04T11:47:30.51",
+    "NEWS_DT": "2026-12-04T11:47:30.51",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "4e6d2e37-73e9-4cb1-8dbc-1936d54030c3.pdf",
+    "MORE": "",
+    "HEADLINE": "Outcome of Board Meeting held on 04th December, 2026 for the Allotment of Equity Shares Pursuant to Preferential Issue is attached herewith",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/sealmatic-india-ltd/sealmatic/543782/",
+    "SLONGNAME": "Sealmatic India Ltd",
+    "AGENDA_ID": 223,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:47:29",
+    "DissemDT": "2026-12-04T11:47:30.51",
+    "TimeDiff": "00:00:01",
+    "Fld_Attachsize": 271621,
+    "SUBCATNAME": "Outcome without intimation",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 3,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Name of the Allottee": "Aniruddha Narayan Malpani",
+            "No. of Equity Shares allotted": "2,41,020",
+            "Category": "Non- Promoter",
+            "Pre- preferentia l Issue Shareholdi ng": "13,860",
+            "% of Pre- Issue Holdin g": "0.13%",
+            "Post- preferenti al Issue Sharehol ding": "2,54,880",
+            "% of Post- Issue Holdin g": "2.27%",
+            "Amount received (Rs.)": "10,00,23,300"
+          },
+          {
+            "Sr. No.": "2",
+            "Name of the Allottee": "Solidarity Micro Cap Emerging Leader AIF",
+            "No. of Equity Shares allotted": "1,20,600",
+            "Category": "Non- Promoter",
+            "Pre- preferentia l Issue Shareholdi ng": "2,85,840",
+            "% of Pre- Issue Holdin g": "2.63%",
+            "Post- preferenti al Issue Sharehol ding": "4,06,440",
+            "% of Post- Issue Holdin g": "3.62%",
+            "Amount received (Rs.)": "5,00,49,000"
+          },
+          {
+            "Sr. No.": "",
+            "Name of the Allottee": "Total",
+            "No. of Equity Shares allotted": "3,61,620",
+            "Category": "",
+            "Pre- preferentia l Issue Shareholdi ng": "2,99,700",
+            "% of Pre- Issue Holdin g": "2.76%",
+            "Post- preferenti al Issue Sharehol ding": "6,61,320",
+            "% of Post- Issue Holdin g": "5.89%",
+            "Amount received (Rs.)": "15,00,72,300"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "5a6c6c56-b2ac-41f6-84c5-265197373ad0",
+    "SCRIP_CD": 500271,
+    "XML_NAME": "ANN_500271_5A6C6C56-B2AC-41F6-84C5-265197373AD0",
+    "NEWSSUB": "Max Financial Services Ltd - 500271 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
+    "DT_TM": "2026-12-04T11:46:54.483",
+    "NEWS_DT": "2026-12-04T11:46:54.483",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "7c3cffdf-29ce-4d37-bb29-3f3b7713e31b.pdf",
+    "MORE": "",
+    "HEADLINE": "As per the disclosure attached",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/max-financial-services-ltd/mfsl/500271/",
+    "SLONGNAME": "Max Financial Services Ltd",
+    "AGENDA_ID": 144,
+    "TotalPageCnt": 3,
+    "News_submission_dt": "2026-12-04T11:46:54",
+    "DissemDT": "2026-12-04T11:46:54.483",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 2523843,
+    "SUBCATNAME": "Newspaper Publication",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "in Millions"
+    },
+    "financial_tables": []
+  },
+  {
     "NEWSID": "3f5df111-a196-492a-9e32-e0a4afa54eb3",
     "SCRIP_CD": 523754,
     "XML_NAME": "ANN_523754_3F5DF111-A196-492A-9E32-E0A4AFA54EB3",
@@ -8947,2806 +10773,6 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {
       "revenue": "1248",
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "e2e31903-c4a9-4fc5-9d81-b3fad495de32",
-    "SCRIP_CD": 530095,
-    "XML_NAME": "ANN_530095_E2E31903-C4A9-4FC5-9D81-B3FAD495DE32",
-    "NEWSSUB": "Pradhin Ltd - 530095 - Results Of The Financial Statements For The Year Ended 2025-26",
-    "DT_TM": "2026-12-04T01:35:32.83",
-    "NEWS_DT": "2026-12-04T01:35:32.83",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "4c57c658-7b1a-42a2-9680-7257948e41d8.pdf",
-    "MORE": "",
-    "HEADLINE": "Pursuant to regulation 33 of SEBI LODR,2015, please find attached the financial results of Pradhin Limited (Under CIRP), along with applicable audit report for your information and record.",
-    "CATEGORYNAME": "Result",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/pradhin-ltd/pradhin/530095/",
-    "SLONGNAME": "Pradhin Ltd",
-    "AGENDA_ID": 30,
-    "TotalPageCnt": 1,
-    "News_submission_dt": "2026-12-04T01:35:32",
-    "DissemDT": "2026-12-04T01:35:32.83",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 24762541,
-    "SUBCATNAME": "Financial Results",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "31",
-      "total_assets": "4060.60",
-      "total_equity": "7",
-      "total_debt": "40",
-      "eps": "-33",
-      "dividend": "11",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "6197b5c1-6a29-4a33-8f44-8fe96b01bdad",
-    "SCRIP_CD": 530095,
-    "XML_NAME": "ANN_530095_6197B5C1-6A29-4A33-8F44-8FE96B01BDAD",
-    "NEWSSUB": "Pradhin Ltd - 530095 - Results- FY 2025-26 Q4 Results",
-    "DT_TM": "2026-12-04T01:12:21.48",
-    "NEWS_DT": "2026-12-04T01:12:21.48",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "0eb05a1f-68d2-44cc-b79c-2fad19df5054.pdf",
-    "MORE": "Pursuant to regulation 33 of the SEBI LODR regulation, 2015, please find enclosed the financial results of Pradhin Limited for along with the applicable audit report for your information and your record.",
-    "HEADLINE": "Pursuant to regulation 33 of the SEBI LODR regulation, 2015, please find enclosed the financial results of Pradhin Limited for along with the applicable audit report for your information ....",
-    "CATEGORYNAME": "Result",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/pradhin-ltd/pradhin/530095/",
-    "SLONGNAME": "Pradhin Ltd",
-    "AGENDA_ID": 30,
-    "TotalPageCnt": 1,
-    "News_submission_dt": "2026-12-04T01:12:21",
-    "DissemDT": "2026-12-04T01:12:21.48",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 4974533,
-    "SUBCATNAME": "Financial Results",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "total_assets": "14738.17",
-      "total_equity": "14738.20",
-      "total_debt": "10",
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "1ecdcabf-a2b9-4e37-bc6d-68531359c460",
-    "SCRIP_CD": 544606,
-    "XML_NAME": "ANN_544606_1ECDCABF-A2B9-4E37-BC6D-68531359C460",
-    "NEWSSUB": "Pine Labs Ltd - 544606 - Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-    "DT_TM": "2026-12-04T00:24:36.123",
-    "NEWS_DT": "2026-12-04T00:24:36.123",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "aa0e0d83-c9a0-480e-b014-10d102a998a4.pdf",
-    "MORE": "",
-    "HEADLINE": "As per the enclosed file",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/pine-labs-ltd/pinelabs/544606/",
-    "SLONGNAME": "Pine Labs Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 1,
-    "News_submission_dt": "2026-12-04T00:24:36",
-    "DissemDT": "2026-12-04T00:24:36.123",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 340575,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- **Assessment notice received:** On December 3 2026, Pine Labs Ltd was served with an Income‑Tax assessment order (Section 143(3) & 144B) for Assessment Year 2023‑24, demanding a total tax liability of **₹73,30,76,811** (tax ₹64,68,68,062 + interest ₹8,62,08,749).  \n\n- **Company’s response:** Pine Labs will file a rectification application to contest the computational aspects of the demand and subsequently appeal the order before the Income Tax Appellate Tribunal, stating that the matter is not expected to have a material adverse impact on its financial or operational performance.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "cb5d6224-418a-45bb-bed6-64b767a78609",
-    "SCRIP_CD": 544342,
-    "XML_NAME": "ANN_544342_CB5D6224-418A-45BB-BED6-64B767A78609",
-    "NEWSSUB": "Stallion India Fluorochemicals Ltd - 544342 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-    "DT_TM": "2026-12-03T23:15:29.74",
-    "NEWS_DT": "2026-12-03T23:15:29.74",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "2f78b8fe-7771-4446-b8a9-c8dc89c9c4a1.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation of Schedule of Analyst/Investor Meeting.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/stallion-india-fluorochemicals-ltd/stallion/544342/",
-    "SLONGNAME": "Stallion India Fluorochemicals Ltd",
-    "AGENDA_ID": 80,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T23:15:29",
-    "DissemDT": "2026-12-03T23:15:29.74",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 479822,
-    "SUBCATNAME": "Analyst / Investor Meet",
-    "BSENEWSID": "cb5d6224-418a-45bb-bed6-64b767a78609",
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": 15054449,
-    "DataInsDate": "2026-12-03T23:15:29.683",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- Stallion India Fluorochemicals Ltd will hold an analyst/investor meeting on **Monday, 7 December 2026** at **3:30 PM IST**, conducted **virtually** by **Mr. Ajay Upadhyaya**.  \n- The company states that **no unpublished price‑sensitive information (UPSI) will be discussed**; the announcement contains no financial figures, dates of financial events, or other monetary decisions.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "85235fb5-07d8-4390-9629-1fb461b4dfff",
-    "SCRIP_CD": 541233,
-    "XML_NAME": "ANN_541233_85235FB5-07D8-4390-9629-1FB461B4DFFF",
-    "NEWSSUB": "Lemon Tree Hotels Ltd - 541233 - Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-    "DT_TM": "2026-12-03T23:09:00.403",
-    "NEWS_DT": "2026-12-03T23:09:00.403",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "a7eaefe7-a3d2-490b-a74f-5bf3b49e08bb.pdf",
-    "MORE": "",
-    "HEADLINE": "Press release for opening of Lemon Tree Hotel, Ayodhya Dham in Uttar Pradesh.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/lemon-tree-hotels-ltd/lemontree/541233/",
-    "SLONGNAME": "Lemon Tree Hotels Ltd",
-    "AGENDA_ID": 35,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T23:09:00",
-    "DissemDT": "2026-12-03T23:09:00.403",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 760124,
-    "SUBCATNAME": "Press Release / Media Release",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- **Opening of Lemon Tree Hotel, Ayodhya Dham (3 Dec 2026)** – The new property, managed by wholly‑owned subsidiary Carnation Hotels Private Ltd., features 72 rooms and suites, a restaurant, two banquet halls, a swimming pool, rooftop lounge and fitness centre. It is located ~3 km from Shri Ram Janmabhoomi Mandir and ~2.2 km from Hanuman Garhi.\n\n- **Uttar Pradesh footprint** – With this launch, Lemon Tree Hotels now operates **9 hotels in Uttar Pradesh** and has **17 additional hotels** in the pipeline in the state. No monetary or other financial details were disclosed in the announcement.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "828fbdd8-580e-4e2e-9cdf-8265e621304e",
-    "SCRIP_CD": 505255,
-    "XML_NAME": "ANN_505255_828FBDD8-580E-4E2E-9CDF-8265E621304E",
-    "NEWSSUB": "GMM Pfaudler Ltd - 505255 - Clarification On Price Movement Of Shares",
-    "DT_TM": "2026-12-03T22:42:34.353",
-    "NEWS_DT": "2026-12-03T22:42:34.353",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "84c2fc10-bad9-44c0-a0a1-477451730313.pdf",
-    "MORE": "",
-    "HEADLINE": "Please find enclosed herewith reply to the clarification sought by exchange on significant movement in price.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/gmm-pfaudler-ltd/gmmpfaudlr/505255/",
-    "SLONGNAME": "GMM Pfaudler Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:42:34",
-    "DissemDT": "2026-12-03T22:42:34.353",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 388616,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- **Date & Context:** On December 3 2026, GMM Pfaudler Ltd (Scrip Code 505255) responded to BSE and NSE inquiries regarding a recent “significant movement” in its share price and volume.  \n\n- **Key Disclosure:** The company confirmed that it has already disclosed all price‑sensitive information required under SEBI Listing Regulation 30, has not withheld any material events, and attributes the observed price/volume swing to normal market dynamics, not to any undisclosed corporate or financial developments.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "30107086-c34d-4988-ab97-0636a9062bb8",
-    "SCRIP_CD": 500135,
-    "XML_NAME": "ANN_500135_30107086-C34D-4988-AB97-0636A9062BB8",
-    "NEWSSUB": "EPL Ltd - 500135 - Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
-    "DT_TM": "2026-12-03T22:36:22.133",
-    "NEWS_DT": "2026-12-03T22:36:22.133",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "92ba88f5-86ac-4962-af22-066312a5c970.pdf",
-    "MORE": "Intimation w.r.t. receipt of order from Hon''ble National Company Law Tribunal, Mumbai Bench, in relation to Scheme of Amalgamation of Indovida India Private Limited with the Company and their respective shareholders, thereby inter alia directing the Company to convene meetings of the Equity Shareholders and Unsecured Creditors of the Company for the purpose of considering and, if thought fit, approving the proposed Scheme, is enclosed herewith.",
-    "HEADLINE": "Intimation w.r.t. receipt of order from Hon''ble National Company Law Tribunal, Mumbai Bench, in relation to Scheme of Amalgamation of Indovida India Private Limited with the Company and ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/epl-ltd/epl/500135/",
-    "SLONGNAME": "EPL Ltd",
-    "AGENDA_ID": 149,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:36:22",
-    "DissemDT": "2026-12-03T22:36:22.133",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1456885,
-    "SUBCATNAME": "Scheme of Arrangement",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- **Court approval:** On 1 December 2026, the National Company Law Tribunal (Mumbai Bench) issued an order confirming the Scheme of Amalgamation that will merge Indovida India Private Limited into EPL Limited. The order directs that meetings of EPL’s equity shareholders and unsecured creditors be held via video‑conference, while waiving the need for a meeting of Indovida’s equity shareholders and",
-    "key_metrics": {
-      "face_value": "7",
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": [
-      {
-        "page": 6,
-        "table_index": 0,
-        "row_count": 6,
-        "rows": [
-          {
-            "col_1": "Authorised share capital",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "7,65,00,00,000 equity shares of INR 10 each",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "76,50,00,00,000",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "Total",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "76,50,00,00,000",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "Issued, Subscribed and Paid-Up Share Capital",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "6,45,90,10,000 equity shares of INR 10 each",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "64,59,01,00,000",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "Total",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "64,59,01,00,000",
-            "Rs.": "",
-            "col_6": ""
-          }
-        ]
-      },
-      {
-        "page": 7,
-        "table_index": 0,
-        "row_count": 9,
-        "rows": [
-          {
-            "col_1": "Authorised share capital",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "36,57,50,000 equity shares of INR 2 each",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "73,15,00,000",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "Total",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "73,15,00,000",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "Issued Share Capital",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "32,08,78,293 equity shares of INR 2 each",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "64,17,56,586",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "Total",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "64,17,56,586",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "Paid-Up Share Capital",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "32,08,21,173 equity shares of INR 2 each",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "64,16,42,346",
-            "Rs.": "",
-            "col_6": ""
-          },
-          {
-            "col_1": "Total",
-            "Particulars": "",
-            "col_3": "",
-            "col_4": "64,16,42,346",
-            "Rs.": "",
-            "col_6": ""
-          }
-        ]
-      },
-      {
-        "page": 11,
-        "table_index": 0,
-        "row_count": 3,
-        "rows": [
-          {
-            "Compani es": "",
-            "Class of Shareholders": "Equity Shareholders",
-            "col_3": "Consent",
-            "Class of Creditors": "Secured Creditors",
-            "col_5": "Consen t",
-            "col_6": "Unsecured",
-            "col_7": "Consent"
-          },
-          {
-            "Compani es": "First Applicant Company",
-            "Class of Shareholders": "2",
-            "col_3": "100%",
-            "Class of Creditors": "NIL",
-            "col_5": "NA",
-            "col_6": "NIL",
-            "col_7": "NA"
-          },
-          {
-            "Compani es": "Second Applicant Company",
-            "Class of Shareholders": "93,227 (Listed Company)",
-            "col_3": "0",
-            "Class of Creditors": "4 of INR 895,056, 799",
-            "col_5": "100%",
-            "col_6": "618 (Rs. 5,922,146, 875)",
-            "col_7": "0"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "8d31803e-368d-41b8-81a1-38c06a269870",
-    "SCRIP_CD": 500825,
-    "XML_NAME": "ANN_500825_8D31803E-368D-41B8-81A1-38C06A269870",
-    "NEWSSUB": "Britannia Industries Ltd - 500825 - Disclosure Of Environmental, Social And Governance (''ESG'') Rating Under Regulation 30 Of The Securities And Exchange Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-    "DT_TM": "2026-12-03T22:19:10.87",
-    "NEWS_DT": "2026-12-03T22:19:10.87",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "be529f04-0eb9-43ee-a3e0-c6e7042dbe68.pdf",
-    "MORE": "With reference to the above cited subject and further to our intimation dated 16 October 2026, this is to inform you that the Company has received a revised ESG Rating Report dated 30 November 2026 from the ESG Rating Provider, wherein the ESG Rating for FY 2025-26 remained unchanged at ''67'', while the ESG Rating for FY 2024-25 was revised upwards from ''66'' to ''67''.",
-    "HEADLINE": "With reference to the above cited subject and further to our intimation dated 16 October 2026, this is to inform you that the Company has received a revised ESG Rating Report dated 30 November ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/britannia-industries-ltd/britannia/500825/",
-    "SLONGNAME": "Britannia Industries Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:19:10",
-    "DissemDT": "2026-12-03T22:19:10.87",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 559758,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "def743a7-b487-4e6d-ab8f-991dd350fe25",
-    "SCRIP_CD": 540097,
-    "XML_NAME": "ANN_540097_DEF743A7-B487-4E6D-AB8F-991DD350FE25",
-    "NEWSSUB": "Gamco Ltd - 540097 - Disclosures Under Reg. 29(2) Of SEBI (SAST) Regulations, 2011\r\n",
-    "DT_TM": "2026-12-03T22:17:14.843",
-    "NEWS_DT": "2026-12-03T22:17:14.843",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "4a2c82ae-af34-4c81-88dd-357d895280f3.pdf",
-    "MORE": "",
-    "HEADLINE": "The Company has received the disclosure under regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 from Mrs. Raj Goenka.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/gamco-ltd/gamco/540097/",
-    "SLONGNAME": "Gamco Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:17:14",
-    "DissemDT": "2026-12-03T22:17:14.843",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 656638,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- On 25 Nov 2026, promoter‑group member Raj Goenka bought 5,000 equity shares (face value ₹2 each) of Gamco Ltd in the open market, raising his total holding to 1,403,235 shares, which represents 2.41 % of the company’s issued and paid‑up equity capital.  \n\n- The acquisition was disclosed to BSE on 30 Nov 2026 under SEBI Regulation 29(2); Gamco’s total equity/share capital (including diluted shares) is ₹11,62,46,920 comprising 5,81,23,460 shares of ₹2 each.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "cbebffb4-8600-448f-bdd8-ef3680d8b493",
-    "SCRIP_CD": 544995,
-    "XML_NAME": "ANN_544995_CBEBFFB4-8600-448F-BDD8-EF3680D8B493",
-    "NEWSSUB": "Fusion CX Ltd - 544995 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-    "DT_TM": "2026-12-03T22:15:43.487",
-    "NEWS_DT": "2026-12-03T22:15:43.487",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "d310c369-3204-4493-aa81-97bff0f59f87.pdf",
-    "MORE": "Pursuant to Regulation 30 of Listing Regulations and circulars issued in this regard, we hereby disclose that the management of the Company i.e. Mr. Pankaj Dhanuka, Chairman and Managing Director, CEO and Mr. Amit Soni, Chief Financial Officer will be participating in an Investor Conference organised by Centrum Broking Limited on December 09, 2026 at 09:00 hours IST at Mumbai through Physical mode.",
-    "HEADLINE": "Pursuant to Regulation 30 of Listing Regulations and circulars issued in this regard, we hereby disclose that the management of the Company i.e. Mr. Pankaj Dhanuka, Chairman and Managing ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/fusion-cx-ltd/fusioncx/544995/",
-    "SLONGNAME": "Fusion CX Ltd",
-    "AGENDA_ID": 80,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:15:43",
-    "DissemDT": "2026-12-03T22:15:43.487",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 308192,
-    "SUBCATNAME": "Analyst / Investor Meet",
-    "BSENEWSID": "cbebffb4-8600-448f-bdd8-ef3680d8b493",
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": 15053471,
-    "DataInsDate": "2026-12-03T22:15:43.42",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- Fusion CX Ltd’s Chairman & MD (Pankaj Dhanuka) and CFO (Amit Soni) will attend an investor conference organized by Centrum Broking on **9 December 2026** (09:00 IST) at the ORION V venue in Mumbai; the meeting is a physical “one‑on‑one/group” session.  \n- The company confirms that **no unpublished price‑sensitive information (UPSI) will be disclosed** at the event, and no financial figures or decisions are mentioned in the announcement.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "47fc4176-d7f3-455d-be61-978e098f6bd5",
-    "SCRIP_CD": 540097,
-    "XML_NAME": "ANN_540097_47FC4176-D7F3-455D-BE61-978E098F6BD5",
-    "NEWSSUB": "Gamco Ltd - 540097 -  Disclosures Under Reg. 29(2) Of SEBI (SAST) Regulations, 2011\r\n",
-    "DT_TM": "2026-12-03T22:11:28.703",
-    "NEWS_DT": "2026-12-03T22:11:28.703",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "d29d8731-43f3-4f35-a26b-8156ff5ad9e7.pdf",
-    "MORE": "",
-    "HEADLINE": "The Company has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 from Mrs. Rashi Goenka.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/gamco-ltd/gamco/540097/",
-    "SLONGNAME": "Gamco Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:11:28",
-    "DissemDT": "2026-12-03T22:11:28.703",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 307645,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "090e6cc6-3623-4d91-9d30-0b6efa3db0c6",
-    "SCRIP_CD": 540097,
-    "XML_NAME": "ANN_540097_090E6CC6-3623-4D91-9D30-0B6EFA3DB0C6",
-    "NEWSSUB": "Gamco Ltd - 540097 - Update Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015\r\n",
-    "DT_TM": "2026-12-03T22:07:00.897",
-    "NEWS_DT": "2026-12-03T22:07:00.897",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "a13e8b5c-9ffd-442e-8c14-06e3c88a3f37.pdf",
-    "MORE": "The company has acquired 33% stake of Equity shares in Shalimar Gamco Glasses India Private Limited (Formerly Known as Shalimar Glasses Private Limited)(Target Company). Accordingly, the Target Company will become an Associate Company of Gamco Limited.",
-    "HEADLINE": "The company has acquired 33% stake of Equity shares in Shalimar Gamco Glasses India Private Limited (Formerly Known as Shalimar Glasses Private Limited)(Target Company). Accordingly, the ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/gamco-ltd/gamco/540097/",
-    "SLONGNAME": "Gamco Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:07:00",
-    "DissemDT": "2026-12-03T22:07:00.897",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 508422,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": ""
-    },
-    "financial_tables": [
-      {
-        "page": 2,
-        "table_index": 0,
-        "row_count": 10,
-        "rows": [
-          {
-            "Sl. No.": "1",
-            "Particulars": "Name of the target entity, details in brief such as size, turnover etc",
-            "Details": "Shalimar Gamco Glasses India Private Limited (CIN: U23109DL2026PTC469548) The Target company is engaged in the business of business of manufacturers, importers, exporters and dealers in glass, including Container glass products, sheets and float glass, solar glass, optical glass, glass wool, laboratory ware, bottles, etc. Turnover: NA as the company was incorporated on 13-08-2026"
-          },
-          {
-            "Sl. No.": "2",
-            "Particulars": "Whether the acquisition would fall within related party transaction and whether the promoter/ promoter group have any interest in the entity being acquired? If yes, nature of interest and details thereof and whether the same is done at “arm’s length”",
-            "Details": "No None of the promoters or members of the promoter group of the Company has any interest in the Target Company. Yes, transaction is done at arm’s length."
-          },
-          {
-            "Sl. No.": "3",
-            "Particulars": "Industry to which entity being acquired belongs",
-            "Details": "Manufacturers, importers, exporters and dealers in glass, including Container glass products, sheets and float glass, solar glass, optical glass, glass wool, laboratory ware, bottles etc."
-          },
-          {
-            "Sl. No.": "4",
-            "Particulars": "Objects and effect of acquisition (including but not limited to, disclosure of reasons for acquisition of target entity, if the business is outside the main line of business of the listed entity).",
-            "Details": "The investment in Shalimar Gamco Glasses India Private Limited is aligned with the company’s strategy to diversify its investment portfolio, strengthen long-term growth opportunities."
-          },
-          {
-            "Sl. No.": "5",
-            "Particulars": "Brief details of any government and regulatory approvals required for the acquisition.",
-            "Details": "As applicable."
-          },
-          {
-            "Sl. No.": "6",
-            "Particulars": "Indicative time-period Date of completion of the acquisition",
-            "Details": "1st December, 2026"
-          },
-          {
-            "Sl. No.": "7",
-            "Particulars": "Nature of consideration whether cash consideration or share swap and details of the same",
-            "Details": "Cash Consideration"
-          },
-          {
-            "Sl. No.": "8",
-            "Particulars": "Cost of acquisition or the price at which shares being acquired",
-            "Details": "Rs. 33,000 (Three Thousand only)"
-          },
-          {
-            "Sl. No.": "9",
-            "Particulars": "Percentage of shareholding/ control acquired and/ or number of shares acquired.",
-            "Details": "33% of equity shares."
-          },
-          {
-            "Sl. No.": "10",
-            "Particulars": "Brief background about the entity acquired in terms of product/ line of business acquired,",
-            "Details": "Brief background & other relevant details are as mentioned above in Sl. No. 1"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "6d541dcd-f57d-4729-8790-f2763f49d8f0",
-    "SCRIP_CD": 532070,
-    "XML_NAME": "ANN_532070_6D541DCD-F57D-4729-8790-F2763F49D8F0",
-    "NEWSSUB": "Gujjubhai Industries Ltd - 532070 - Board Meeting Intimation for Prior Intimation Of Board Meeting Schedule To Be Held On Tuesday, 15Th December, 2026.",
-    "DT_TM": "2026-12-03T22:05:25.733",
-    "NEWS_DT": "2026-12-03T22:05:25.733",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "361e3e23-63dd-45ef-a480-ac5192c93c64.pdf",
-    "MORE": "Gujjubhai Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 15/12/2026 ,inter alia, to consider and approve Pursuant to Regulation 29 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, this is to inform you that the meeting of the Board of Directors of the Company is scheduled to be held on Tuesday, 15th December, 2026., inter-alia, to\r\n1. The proposal for raising of funds by way of issue of equity shares on a preferential basis to eligible investor(s), in accordance with the Companies Act, 2013, the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, and other applicable laws, subject to the approval of shareholders and such regulatory or statutory approvals as may be required.\r\n2. The allotment of equity shares to eligible employees upon exercise of stock options granted under the Gujjubhai Industries Limited Employee Stock Option Scheme, in accordance with the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021.\r\n3. Any other business with the permission of the Chair.\r\n",
-    "HEADLINE": "Gujjubhai Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 15/12/2026 ,inter alia, to consider and approve Pursuant to Regulation ....",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/gujjubhai-industries-ltd/gujjubhai/532070/",
-    "SLONGNAME": "Gujjubhai Industries Ltd",
-    "AGENDA_ID": 9,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:05:24",
-    "DissemDT": "2026-12-03T22:05:25.733",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 388437,
-    "SUBCATNAME": "Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "b14d4797-b5cf-4324-b6d1-a7e4e399d1b5",
-    "SCRIP_CD": 531537,
-    "XML_NAME": "ANN_531537_B14D4797-B5CF-4324-B6D1-A7E4E399D1B5",
-    "NEWSSUB": "Mizzen Ventures Ltd - 531537 - Announcement under Regulation 30 (LODR)-Preferential Issue",
-    "DT_TM": "2026-12-03T22:03:38.55",
-    "NEWS_DT": "2026-12-03T22:03:38.55",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "068acae9-93de-4be2-a67c-5d3cf96984cd.pdf",
-    "MORE": "In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and other applicable provisions, we wish to inform you that the Board of Directors of the Company, at their meeting held on Thursday 03rd December 2026 at the corporate office of the company, have inter alia considered and approved the Preferential Issue of equity shares and Convertible Warrants.",
-    "HEADLINE": "In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and other applicable provisions, we wish to inform you that the Board of Directors ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/mizzen-ventures-ltd/mizven/531537/",
-    "SLONGNAME": "Mizzen Ventures Ltd",
-    "AGENDA_ID": 140,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:03:38",
-    "DissemDT": "2026-12-03T22:03:38.55",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 379467,
-    "SUBCATNAME": "Preferential Issue",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "",
-      "net_profit": "85652741",
-      "total_equity": "1018267039",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 5,
-        "table_index": 1,
-        "row_count": 9,
-        "rows": [
-          {
-            "Name of the Proposed Allottee": "",
-            "Category": "",
-            "Pre-Pref Holding": "No. of Equity Shares",
-            "col_4": "% of Holding",
-            "Maximum Number of Proposed to be issued and allotted": "",
-            "Post-Pref Holding*": "No. of Equity Shares",
-            "col_7": "% of Holding"
-          },
-          {
-            "Name of the Proposed Allottee": "Ankit Jalan",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "6,01,186",
-            "Post-Pref Holding*": "6,01,186",
-            "col_7": "0.67"
-          },
-          {
-            "Name of the Proposed Allottee": "Anuj Jalan",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "65,14,793",
-            "Post-Pref Holding*": "65,14,793",
-            "col_7": "7.24"
-          },
-          {
-            "Name of the Proposed Allottee": "Tandhan Power Technologies Private limited",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "64,78,665",
-            "Post-Pref Holding*": "64,78,665",
-            "col_7": "7.20"
-          },
-          {
-            "Name of the Proposed Allottee": "Tandhan Exim Private Limited",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "1,63,99,718",
-            "Post-Pref Holding*": "1,63,99,718",
-            "col_7": "18.22"
-          },
-          {
-            "Name of the Proposed Allottee": "Ersa Pharma LLP",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "42,80,607",
-            "Post-Pref Holding*": "42,80,607",
-            "col_7": "4.76"
-          },
-          {
-            "Name of the Proposed Allottee": "Scorn Trade Link LLP",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "40,72,428",
-            "Post-Pref Holding*": "40,72,428",
-            "col_7": "4.52"
-          },
-          {
-            "Name of the Proposed Allottee": "Maa Tarini Dealtrade LLP",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "3,66,642",
-            "Post-Pref Holding*": "3,66,642",
-            "col_7": "0.41"
-          },
-          {
-            "Name of the Proposed Allottee": "Ankit Prahladka",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "34,29,922",
-            "Post-Pref Holding*": "34,29,922",
-            "col_7": "3.81"
-          }
-        ]
-      },
-      {
-        "page": 6,
-        "table_index": 1,
-        "row_count": 3,
-        "rows": [
-          {
-            "Name of the Proposed Allottee": "",
-            "Category": "",
-            "Pre-Pref Holding": "No. of Equity Shares",
-            "col_4": "% of Holding",
-            "Maximum Number of Proposed to be issued and allotted": "",
-            "Post-Pref Holding*": "No. of Equity Shares",
-            "col_7": "% of Holding"
-          },
-          {
-            "Name of the Proposed Allottee": "Saint Capital Fund",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "22,50,000",
-            "Post-Pref Holding*": "22,50,000",
-            "col_7": "02.50"
-          },
-          {
-            "Name of the Proposed Allottee": "Uni Growth Fund",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "22,50,000",
-            "Post-Pref Holding*": "22,50,000",
-            "col_7": "02.50"
-          }
-        ]
-      },
-      {
-        "page": 7,
-        "table_index": 1,
-        "row_count": 4,
-        "rows": [
-          {
-            "Name of the Proposed Allottee": "",
-            "Category": "",
-            "Pre-Pref Holding": "No. of Equity Shares",
-            "col_4": "% of Holding",
-            "Maximum Number of Proposed to be issued and allotted": "",
-            "Post-Pref Holding*": "No. of Equity Shares",
-            "col_7": "% of Holding"
-          },
-          {
-            "Name of the Proposed Allottee": "Ankit Jalan",
-            "Category": "Non- Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "14,05,294",
-            "Post-Pref Holding*": "14,05,294",
-            "col_7": "01.56"
-          },
-          {
-            "Name of the Proposed Allottee": "Tandhan Power Technologies Private limited",
-            "Category": "Non- Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "81,16,291",
-            "Post-Pref Holding*": "81,16,291",
-            "col_7": "09.02"
-          },
-          {
-            "Name of the Proposed Allottee": "Anuj Jalan",
-            "Category": "Non- Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "13,03,415",
-            "Post-Pref Holding*": "13,03,415",
-            "col_7": "01.45"
-          }
-        ]
-      },
-      {
-        "page": 8,
-        "table_index": 0,
-        "row_count": 9,
-        "rows": [
-          {
-            "Daivik Jalan": "Krunal Rohitkumar Shah",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "23,63,039",
-            "10,00,000_1": "23,63,039",
-            "01.11": "2.63"
-          },
-          {
-            "Daivik Jalan": "Pramesh Wealth Private Limited",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "20,93,000",
-            "10,00,000_1": "20,93,000",
-            "01.11": "2.33"
-          },
-          {
-            "Daivik Jalan": "Bhavesh Rajnikant Shah",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "9,40,000",
-            "10,00,000_1": "9,40,000",
-            "01.11": "1.04"
-          },
-          {
-            "Daivik Jalan": "Hiten Chandrakant Parikh",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "9,40,000",
-            "10,00,000_1": "9,40,000",
-            "01.11": "1.04"
-          },
-          {
-            "Daivik Jalan": "Ramchandra Ramanlal Patel",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "7,52,000",
-            "10,00,000_1": "7,52,000",
-            "01.11": "0.84"
-          },
-          {
-            "Daivik Jalan": "Ronak Navinchandra Bhatt",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "7,52,000",
-            "10,00,000_1": "7,52,000",
-            "01.11": "0.84"
-          },
-          {
-            "Daivik Jalan": "Vanlilabahen Kanubhai Patel",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "7,52,000",
-            "10,00,000_1": "7,52,000",
-            "01.11": "0.84"
-          },
-          {
-            "Daivik Jalan": "Vimala Ramchandra Patel Ramchandra R. Patel",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "5,68,000",
-            "10,00,000_1": "5,68,000",
-            "01.11": "0.63"
-          },
-          {
-            "Daivik Jalan": "Unnati Krunal Shah",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "3,76,000",
-            "10,00,000_1": "3,76,000",
-            "01.11": "0.42"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "ecc05a59-0989-4c0a-b316-2b7123822ddf",
-    "SCRIP_CD": 531537,
-    "XML_NAME": "ANN_531537_ECC05A59-0989-4C0A-B316-2B7123822DDF",
-    "NEWSSUB": "Mizzen Ventures Ltd - 531537 - Announcement under Regulation 30 (LODR)-Acquisition",
-    "DT_TM": "2026-12-03T22:01:36.26",
-    "NEWS_DT": "2026-12-03T22:01:36.26",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "d3ba3664-6212-4cb1-bc22-ca48bfdf8015.pdf",
-    "MORE": "In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and other applicable provisions, we wish to inform you that the Board of Directors of the Company, at their meeting held on Thursday 03rd December 2026 at the corporate office of the company, have inter alia considered and approved the following matters:\r\n\r\n1.  The Acquisition of 99.63% of the Equity Share Capital of Tandhan Cotton Mills Private Limited (\"Selling Company\"). The Board has approved the execution of a Share Purchase and Share Subscription Agreement (\"SPSSA\") and other necessary documents regarding the Proposed Transaction between the Company, Selling Company and the shareholders of Selling Company, whereby the Company agrees to acquire 99.63% of the equity share capital of the Selling Company.\r\n",
-    "HEADLINE": "In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and other applicable provisions, we wish to inform you that the Board of Directors ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/mizzen-ventures-ltd/mizven/531537/",
-    "SLONGNAME": "Mizzen Ventures Ltd",
-    "AGENDA_ID": 2,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T22:01:36",
-    "DissemDT": "2026-12-03T22:01:36.26",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 379467,
-    "SUBCATNAME": "Acquisition",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "",
-      "net_profit": "85652741",
-      "total_equity": "1018267039",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 5,
-        "table_index": 1,
-        "row_count": 9,
-        "rows": [
-          {
-            "Name of the Proposed Allottee": "",
-            "Category": "",
-            "Pre-Pref Holding": "No. of Equity Shares",
-            "col_4": "% of Holding",
-            "Maximum Number of Proposed to be issued and allotted": "",
-            "Post-Pref Holding*": "No. of Equity Shares",
-            "col_7": "% of Holding"
-          },
-          {
-            "Name of the Proposed Allottee": "Ankit Jalan",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "6,01,186",
-            "Post-Pref Holding*": "6,01,186",
-            "col_7": "0.67"
-          },
-          {
-            "Name of the Proposed Allottee": "Anuj Jalan",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "65,14,793",
-            "Post-Pref Holding*": "65,14,793",
-            "col_7": "7.24"
-          },
-          {
-            "Name of the Proposed Allottee": "Tandhan Power Technologies Private limited",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "64,78,665",
-            "Post-Pref Holding*": "64,78,665",
-            "col_7": "7.20"
-          },
-          {
-            "Name of the Proposed Allottee": "Tandhan Exim Private Limited",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "1,63,99,718",
-            "Post-Pref Holding*": "1,63,99,718",
-            "col_7": "18.22"
-          },
-          {
-            "Name of the Proposed Allottee": "Ersa Pharma LLP",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "42,80,607",
-            "Post-Pref Holding*": "42,80,607",
-            "col_7": "4.76"
-          },
-          {
-            "Name of the Proposed Allottee": "Scorn Trade Link LLP",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "40,72,428",
-            "Post-Pref Holding*": "40,72,428",
-            "col_7": "4.52"
-          },
-          {
-            "Name of the Proposed Allottee": "Maa Tarini Dealtrade LLP",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "3,66,642",
-            "Post-Pref Holding*": "3,66,642",
-            "col_7": "0.41"
-          },
-          {
-            "Name of the Proposed Allottee": "Ankit Prahladka",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "34,29,922",
-            "Post-Pref Holding*": "34,29,922",
-            "col_7": "3.81"
-          }
-        ]
-      },
-      {
-        "page": 6,
-        "table_index": 1,
-        "row_count": 3,
-        "rows": [
-          {
-            "Name of the Proposed Allottee": "",
-            "Category": "",
-            "Pre-Pref Holding": "No. of Equity Shares",
-            "col_4": "% of Holding",
-            "Maximum Number of Proposed to be issued and allotted": "",
-            "Post-Pref Holding*": "No. of Equity Shares",
-            "col_7": "% of Holding"
-          },
-          {
-            "Name of the Proposed Allottee": "Saint Capital Fund",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "22,50,000",
-            "Post-Pref Holding*": "22,50,000",
-            "col_7": "02.50"
-          },
-          {
-            "Name of the Proposed Allottee": "Uni Growth Fund",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "22,50,000",
-            "Post-Pref Holding*": "22,50,000",
-            "col_7": "02.50"
-          }
-        ]
-      },
-      {
-        "page": 7,
-        "table_index": 1,
-        "row_count": 4,
-        "rows": [
-          {
-            "Name of the Proposed Allottee": "",
-            "Category": "",
-            "Pre-Pref Holding": "No. of Equity Shares",
-            "col_4": "% of Holding",
-            "Maximum Number of Proposed to be issued and allotted": "",
-            "Post-Pref Holding*": "No. of Equity Shares",
-            "col_7": "% of Holding"
-          },
-          {
-            "Name of the Proposed Allottee": "Ankit Jalan",
-            "Category": "Non- Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "14,05,294",
-            "Post-Pref Holding*": "14,05,294",
-            "col_7": "01.56"
-          },
-          {
-            "Name of the Proposed Allottee": "Tandhan Power Technologies Private limited",
-            "Category": "Non- Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "81,16,291",
-            "Post-Pref Holding*": "81,16,291",
-            "col_7": "09.02"
-          },
-          {
-            "Name of the Proposed Allottee": "Anuj Jalan",
-            "Category": "Non- Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "13,03,415",
-            "Post-Pref Holding*": "13,03,415",
-            "col_7": "01.45"
-          }
-        ]
-      },
-      {
-        "page": 8,
-        "table_index": 0,
-        "row_count": 9,
-        "rows": [
-          {
-            "Daivik Jalan": "Krunal Rohitkumar Shah",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "23,63,039",
-            "10,00,000_1": "23,63,039",
-            "01.11": "2.63"
-          },
-          {
-            "Daivik Jalan": "Pramesh Wealth Private Limited",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "20,93,000",
-            "10,00,000_1": "20,93,000",
-            "01.11": "2.33"
-          },
-          {
-            "Daivik Jalan": "Bhavesh Rajnikant Shah",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "9,40,000",
-            "10,00,000_1": "9,40,000",
-            "01.11": "1.04"
-          },
-          {
-            "Daivik Jalan": "Hiten Chandrakant Parikh",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "9,40,000",
-            "10,00,000_1": "9,40,000",
-            "01.11": "1.04"
-          },
-          {
-            "Daivik Jalan": "Ramchandra Ramanlal Patel",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "7,52,000",
-            "10,00,000_1": "7,52,000",
-            "01.11": "0.84"
-          },
-          {
-            "Daivik Jalan": "Ronak Navinchandra Bhatt",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "7,52,000",
-            "10,00,000_1": "7,52,000",
-            "01.11": "0.84"
-          },
-          {
-            "Daivik Jalan": "Vanlilabahen Kanubhai Patel",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "7,52,000",
-            "10,00,000_1": "7,52,000",
-            "01.11": "0.84"
-          },
-          {
-            "Daivik Jalan": "Vimala Ramchandra Patel Ramchandra R. Patel",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "5,68,000",
-            "10,00,000_1": "5,68,000",
-            "01.11": "0.63"
-          },
-          {
-            "Daivik Jalan": "Unnati Krunal Shah",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "3,76,000",
-            "10,00,000_1": "3,76,000",
-            "01.11": "0.42"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "d923f605-1e9b-494c-ba12-f6d6034414ce",
-    "SCRIP_CD": 531537,
-    "XML_NAME": "ANN_531537_D923F605-1E9B-494C-BA12-F6D6034414CE",
-    "NEWSSUB": "Mizzen Ventures Ltd - 531537 - Board Meeting Outcome for Held On 03Rd December 2026",
-    "DT_TM": "2026-12-03T21:59:29.32",
-    "NEWS_DT": "2026-12-03T21:59:29.32",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "994bafb6-c8ac-45da-b7b2-a08d88327e5d.pdf",
-    "MORE": "In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and other applicable provisions, we wish to inform you that the Board of Directors of the Company, at their meeting held on Thursday 03rd December 2026 at the corporate office of the company, have inter alia considered and approved the following matters as attached in the file.",
-    "HEADLINE": "In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and other applicable provisions, we wish to inform you that the Board of Directors ....",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/mizzen-ventures-ltd/mizven/531537/",
-    "SLONGNAME": "Mizzen Ventures Ltd",
-    "AGENDA_ID": 198,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:59:28",
-    "DissemDT": "2026-12-03T21:59:29.32",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 379467,
-    "SUBCATNAME": "Outcome of Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- **Strategic acquisition & share‑issue plan (approved 3 Dec 2026):**  \n  - Acquire **99.63 %** of Tandhan Cotton Mills Pvt Ltd.  \n  - Issue up to **4,21,43,961 equity shares** (₹10 each) at **₹26.60** per share on a **non‑cash (share‑swap)",
-    "key_metrics": {
-      "revenue": "",
-      "net_profit": "85652741",
-      "total_equity": "1018267039",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 5,
-        "table_index": 1,
-        "row_count": 9,
-        "rows": [
-          {
-            "Name of the Proposed Allottee": "",
-            "Category": "",
-            "Pre-Pref Holding": "No. of Equity Shares",
-            "col_4": "% of Holding",
-            "Maximum Number of Proposed to be issued and allotted": "",
-            "Post-Pref Holding*": "No. of Equity Shares",
-            "col_7": "% of Holding"
-          },
-          {
-            "Name of the Proposed Allottee": "Ankit Jalan",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "6,01,186",
-            "Post-Pref Holding*": "6,01,186",
-            "col_7": "0.67"
-          },
-          {
-            "Name of the Proposed Allottee": "Anuj Jalan",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "65,14,793",
-            "Post-Pref Holding*": "65,14,793",
-            "col_7": "7.24"
-          },
-          {
-            "Name of the Proposed Allottee": "Tandhan Power Technologies Private limited",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "64,78,665",
-            "Post-Pref Holding*": "64,78,665",
-            "col_7": "7.20"
-          },
-          {
-            "Name of the Proposed Allottee": "Tandhan Exim Private Limited",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "1,63,99,718",
-            "Post-Pref Holding*": "1,63,99,718",
-            "col_7": "18.22"
-          },
-          {
-            "Name of the Proposed Allottee": "Ersa Pharma LLP",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "42,80,607",
-            "Post-Pref Holding*": "42,80,607",
-            "col_7": "4.76"
-          },
-          {
-            "Name of the Proposed Allottee": "Scorn Trade Link LLP",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "40,72,428",
-            "Post-Pref Holding*": "40,72,428",
-            "col_7": "4.52"
-          },
-          {
-            "Name of the Proposed Allottee": "Maa Tarini Dealtrade LLP",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "3,66,642",
-            "Post-Pref Holding*": "3,66,642",
-            "col_7": "0.41"
-          },
-          {
-            "Name of the Proposed Allottee": "Ankit Prahladka",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "34,29,922",
-            "Post-Pref Holding*": "34,29,922",
-            "col_7": "3.81"
-          }
-        ]
-      },
-      {
-        "page": 6,
-        "table_index": 1,
-        "row_count": 3,
-        "rows": [
-          {
-            "Name of the Proposed Allottee": "",
-            "Category": "",
-            "Pre-Pref Holding": "No. of Equity Shares",
-            "col_4": "% of Holding",
-            "Maximum Number of Proposed to be issued and allotted": "",
-            "Post-Pref Holding*": "No. of Equity Shares",
-            "col_7": "% of Holding"
-          },
-          {
-            "Name of the Proposed Allottee": "Saint Capital Fund",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "22,50,000",
-            "Post-Pref Holding*": "22,50,000",
-            "col_7": "02.50"
-          },
-          {
-            "Name of the Proposed Allottee": "Uni Growth Fund",
-            "Category": "Non-Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "22,50,000",
-            "Post-Pref Holding*": "22,50,000",
-            "col_7": "02.50"
-          }
-        ]
-      },
-      {
-        "page": 7,
-        "table_index": 1,
-        "row_count": 4,
-        "rows": [
-          {
-            "Name of the Proposed Allottee": "",
-            "Category": "",
-            "Pre-Pref Holding": "No. of Equity Shares",
-            "col_4": "% of Holding",
-            "Maximum Number of Proposed to be issued and allotted": "",
-            "Post-Pref Holding*": "No. of Equity Shares",
-            "col_7": "% of Holding"
-          },
-          {
-            "Name of the Proposed Allottee": "Ankit Jalan",
-            "Category": "Non- Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "14,05,294",
-            "Post-Pref Holding*": "14,05,294",
-            "col_7": "01.56"
-          },
-          {
-            "Name of the Proposed Allottee": "Tandhan Power Technologies Private limited",
-            "Category": "Non- Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "81,16,291",
-            "Post-Pref Holding*": "81,16,291",
-            "col_7": "09.02"
-          },
-          {
-            "Name of the Proposed Allottee": "Anuj Jalan",
-            "Category": "Non- Promoter",
-            "Pre-Pref Holding": "0",
-            "col_4": "0",
-            "Maximum Number of Proposed to be issued and allotted": "13,03,415",
-            "Post-Pref Holding*": "13,03,415",
-            "col_7": "01.45"
-          }
-        ]
-      },
-      {
-        "page": 8,
-        "table_index": 0,
-        "row_count": 9,
-        "rows": [
-          {
-            "Daivik Jalan": "Krunal Rohitkumar Shah",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "23,63,039",
-            "10,00,000_1": "23,63,039",
-            "01.11": "2.63"
-          },
-          {
-            "Daivik Jalan": "Pramesh Wealth Private Limited",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "20,93,000",
-            "10,00,000_1": "20,93,000",
-            "01.11": "2.33"
-          },
-          {
-            "Daivik Jalan": "Bhavesh Rajnikant Shah",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "9,40,000",
-            "10,00,000_1": "9,40,000",
-            "01.11": "1.04"
-          },
-          {
-            "Daivik Jalan": "Hiten Chandrakant Parikh",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "9,40,000",
-            "10,00,000_1": "9,40,000",
-            "01.11": "1.04"
-          },
-          {
-            "Daivik Jalan": "Ramchandra Ramanlal Patel",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "7,52,000",
-            "10,00,000_1": "7,52,000",
-            "01.11": "0.84"
-          },
-          {
-            "Daivik Jalan": "Ronak Navinchandra Bhatt",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "7,52,000",
-            "10,00,000_1": "7,52,000",
-            "01.11": "0.84"
-          },
-          {
-            "Daivik Jalan": "Vanlilabahen Kanubhai Patel",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "7,52,000",
-            "10,00,000_1": "7,52,000",
-            "01.11": "0.84"
-          },
-          {
-            "Daivik Jalan": "Vimala Ramchandra Patel Ramchandra R. Patel",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "5,68,000",
-            "10,00,000_1": "5,68,000",
-            "01.11": "0.63"
-          },
-          {
-            "Daivik Jalan": "Unnati Krunal Shah",
-            "Non- Promoter": "Non- Promoter",
-            "0": "0",
-            "0_1": "0",
-            "10,00,000": "3,76,000",
-            "10,00,000_1": "3,76,000",
-            "01.11": "0.42"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "1c50ad9a-b819-4338-b6c3-ae1e77347855",
-    "SCRIP_CD": 544995,
-    "XML_NAME": "ANN_544995_1C50AD9A-B819-4338-B6C3-AE1E77347855",
-    "NEWSSUB": "Fusion CX Ltd - 544995 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-    "DT_TM": "2026-12-03T21:49:24.83",
-    "NEWS_DT": "2026-12-03T21:49:24.83",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "fb3512eb-e260-4aae-a002-080d2b0c804b.pdf",
-    "MORE": "Pursuant to Regulation 30 of Listing Regulations and circulars issued in this regard, we hereby disclose that the management of the Company i.e. Mr. Pankaj Dhanuka, Chairman and Managing Director, CEO and Mr. Amit Soni, Chief Financial Officer will be participating in a Non-Deal Roadshow organised by Ernst & Young LLP on December 08, 2026 & December 10, 2026 both dates at 10:00 Hrs at Mumbai through Physical mode.",
-    "HEADLINE": "Pursuant to Regulation 30 of Listing Regulations and circulars issued in this regard, we hereby disclose that the management of the Company i.e. Mr. Pankaj Dhanuka, Chairman and Managing ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/fusion-cx-ltd/fusioncx/544995/",
-    "SLONGNAME": "Fusion CX Ltd",
-    "AGENDA_ID": 80,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:49:24",
-    "DissemDT": "2026-12-03T21:49:24.83",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 324664,
-    "SUBCATNAME": "Analyst / Investor Meet",
-    "BSENEWSID": "1c50ad9a-b819-4338-b6c3-ae1e77347855",
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": 15053463,
-    "DataInsDate": "2026-12-03T21:49:24.793",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- Fusion CX Ltd’s Chairman & MD (Pankaj Dhanuka) and CFO (Amit Soni) will take part in a non‑deal roadshow organized by Ernst & Young LLP in Mumbai on **8 December 2026 (group meeting) and 10 December 2026 (one‑on‑one meetings)**, both scheduled for 10:00 hrs.  \n- The company confirms that **no unpublished price‑sensitive information will be disclosed** during the roadshow; the announcement contains **no financial figures or decisions**.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "9e5c8c82-5352-4f04-ad63-4c2996ace5a5",
-    "SCRIP_CD": 544917,
-    "XML_NAME": "ANN_544917_9E5C8C82-5352-4F04-AD63-4C2996ACE5A5",
-    "NEWSSUB": "Karamtara Engineering Ltd - 544917 - Announcement under Regulation 30 (LODR)-Credit Rating",
-    "DT_TM": "2026-12-03T21:49:17.147",
-    "NEWS_DT": "2026-12-03T21:49:17.147",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "34eafeeb-216d-4d98-9e9c-0b70ad4774f7.pdf",
-    "MORE": "",
-    "HEADLINE": "Karamtara Engineering Limited has informed the Exchange about update on Credit Rating",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/karamtara-engineering-ltd/karamtara/544917/",
-    "SLONGNAME": "Karamtara Engineering Ltd",
-    "AGENDA_ID": 46,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:49:17",
-    "DissemDT": "2026-12-03T21:49:17.147",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 909853,
-    "SUBCATNAME": "Credit Rating",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "32227 million",
-      "operating_profit": "4396 million",
-      "currency_unit": "in Millions"
-    },
-    "financial_tables": [
-      {
-        "page": 5,
-        "table_index": 0,
-        "row_count": 6,
-        "rows": [
-          {
-            "Particulars (INR million) – Consolidated": "Revenue",
-            "1HFY27": "32,277",
-            "FY26": "43,120",
-            "FY25": "31,584"
-          },
-          {
-            "Particulars (INR million) – Consolidated": "EBITDA",
-            "1HFY27": "3,700",
-            "FY26": "5,016",
-            "FY25": "3,483"
-          },
-          {
-            "Particulars (INR million) – Consolidated": "EBITDA margin (%)",
-            "1HFY27": "11.46",
-            "FY26": "11.63",
-            "FY25": "11.03"
-          },
-          {
-            "Particulars (INR million) – Consolidated": "Interest coverage (x)",
-            "1HFY27": "4.15",
-            "FY26": "3.53",
-            "FY25": "2.69"
-          },
-          {
-            "Particulars (INR million) – Consolidated": "Net leverage (x)",
-            "1HFY27": "2.25",
-            "FY26": "3.50",
-            "FY25": "3.02"
-          },
-          {
-            "Particulars (INR million) – Consolidated": "Source: Company, Ind-Ra",
-            "1HFY27": "",
-            "FY26": "",
-            "FY25": ""
-          }
-        ]
-      },
-      {
-        "page": 5,
-        "table_index": 1,
-        "row_count": 6,
-        "rows": [
-          {
-            "Particulars (INR million) – Standalone": "Revenue",
-            "1HFY27": "30,764",
-            "FY26": "42,173",
-            "FY25": "31,087"
-          },
-          {
-            "Particulars (INR million) – Standalone": "EBITDA",
-            "1HFY27": "2,931",
-            "FY26": "4,396",
-            "FY25": "3,395"
-          },
-          {
-            "Particulars (INR million) – Standalone": "EBITDA margin (%)",
-            "1HFY27": "9.53",
-            "FY26": "10.42",
-            "FY25": "10.92"
-          },
-          {
-            "Particulars (INR million) – Standalone": "Interest coverage (x)",
-            "1HFY27": "3.33",
-            "FY26": "3.12",
-            "FY25": "2.66"
-          },
-          {
-            "Particulars (INR million) – Standalone": "Net leverage (x)",
-            "1HFY27": "2.88",
-            "FY26": "4.12",
-            "FY25": "3.20"
-          },
-          {
-            "Particulars (INR million) – Standalone": "Source: Company, Ind-Ra",
-            "1HFY27": "",
-            "FY26": "",
-            "FY25": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "02434168-8207-4cc0-ab65-3859faf0ddf6",
-    "SCRIP_CD": 541578,
-    "XML_NAME": "ANN_541578_02434168-8207-4CC0-AB65-3859FAF0DDF6",
-    "NEWSSUB": "Varroc Engineering Ltd - 541578 - Announcement under Regulation 30 (LODR)-Updates on Acquisition",
-    "DT_TM": "2026-12-03T21:49:14.057",
-    "NEWS_DT": "2026-12-03T21:49:14.057",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "03027d3b-3769-4874-9fa2-90d284d6127e.pdf",
-    "MORE": "",
-    "HEADLINE": "Execution of Amendment Agreement-Forsee Acquisition",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/varroc-engineering-ltd/varroc/541578/",
-    "SLONGNAME": "Varroc Engineering Ltd",
-    "AGENDA_ID": 2,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:49:14",
-    "DissemDT": "2026-12-03T21:49:14.057",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 244684,
-    "SUBCATNAME": "Acquisition",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- **Acquisition terms:** On December 3 2026 Varroc Engineering Ltd executed an amendment to its Securities Subscription and Purchase Agreement (originally dated Oct 26 2026) to acquire a 45 % equity stake in Forsee Power India Private Ltd. The deal involves up to ₹47,93,68,494.98 in cash/",
-    "key_metrics": {
-      "revenue": ""
-    },
-    "financial_tables": [
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 19,
-        "rows": [
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "transaction, the Company will hold",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "2,95,398 equity shares resulting into 45%",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "equity stake and 80,380 of OCPRS.",
-            "col_5": ""
-          },
-          {
-            "9": "10.",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "Brief background about the entity acquired in terms of products/line of business acquired, date of incorporation, history of last 3 years turnover, country in which the acquired entity has presence and any other significant information (in brief);",
-            "col_3": "",
-            "Upon completion of the proposed": "Forsee was incorporated on July 6, 2020",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "under the Companies Act, 2013 and is",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "engaged in the business of manufacturing,",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "assembly, testing and validation of battery",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "pack systems, including battery",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "management systems, for electric mobility",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "applications. Forsee has its business",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "operations in India.",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "The turnover of Forsee for the last three",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "financial years is as follows:",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "Financial year ended March 31, 2024:",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "₹16,04,32,770",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "Financial year ended March 31, 2025:",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "₹10,57,37,870",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "Financial year ended March 31, 2026:",
-            "col_5": ""
-          },
-          {
-            "9": "",
-            "Percentage of shareholding / control acquired and / or number of shares acquired;": "",
-            "col_3": "",
-            "Upon completion of the proposed": "₹18,83,88,451",
-            "col_5": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "2e1986bb-5c60-45b8-bd83-6caa7a651533",
-    "SCRIP_CD": 526315,
-    "XML_NAME": "ANN_526315_2E1986BB-5C60-45B8-BD83-6CAA7A651533",
-    "NEWSSUB": "Divyashakti Ltd - 526315 - Submission Of Draft Letter Of Offer For The Proposed Right Issue Of Divyashakti Limited",
-    "DT_TM": "2026-12-03T21:47:47.723",
-    "NEWS_DT": "2026-12-03T21:47:47.723",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "93927101-5a32-4669-b10c-4bfebdc13d16.pdf",
-    "MORE": "",
-    "HEADLINE": "Submission of Draft Letter of Offer",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/divyashakti-ltd/divshkt/526315/",
-    "SLONGNAME": "Divyashakti Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:47:47",
-    "DissemDT": "2026-12-03T21:47:47.723",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1525753,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "3",
-      "total_equity": "19716.48",
-      "total_debt": "",
-      "dividend": "",
-      "face_value": "10",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 22,
-        "table_index": 2,
-        "row_count": 6,
-        "rows": [
-          {
-            "Sr.": "No.",
-            "Particulars": "",
-            "Estimated amount (up to) (₹ Lakhs)": ""
-          },
-          {
-            "Sr.": "1.",
-            "Particulars": "Capital expenditure towards upgradation of existing machinery and purchase of new machinery spares",
-            "Estimated amount (up to) (₹ Lakhs)": "1,000.00"
-          },
-          {
-            "Sr.": "2.",
-            "Particulars": "Funding working capital requirements of our Company",
-            "Estimated amount (up to) (₹ Lakhs)": "1,450.00"
-          },
-          {
-            "Sr.": "3.",
-            "Particulars": "General Corporate Purpose*",
-            "Estimated amount (up to) (₹ Lakhs)": "700.00"
-          },
-          {
-            "Sr.": "4.",
-            "Particulars": "Issue Expenses",
-            "Estimated amount (up to) (₹ Lakhs)": "50.00"
-          },
-          {
-            "Sr.": "",
-            "Particulars": "Total Net Proceeds**",
-            "Estimated amount (up to) (₹ Lakhs)": "3,200.00"
-          }
-        ]
-      },
-      {
-        "page": 27,
-        "table_index": 0,
-        "row_count": 4,
-        "rows": [
-          {
-            "col_1": "",
-            "col_2": "Particulars",
-            "col_3": "",
-            "col_4": "",
-            "For the Financial Year ended March 31": "2026",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "2025",
-            "col_9": "",
-            "col_10": "",
-            "col_11": "2024",
-            "col_12": ""
-          },
-          {
-            "col_1": "Net Cash Flow from/ (used in) Operating Activities (A)",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "(289.86)",
-            "For the Financial Year ended March 31": "",
-            "col_6": "",
-            "col_7": "(348.69)",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "(152.61)",
-            "col_11": "",
-            "col_12": ""
-          },
-          {
-            "col_1": "Net Cash Flow from / (used) in Investing Activities (B)",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "97.47",
-            "For the Financial Year ended March 31": "",
-            "col_6": "",
-            "col_7": "65.16",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "106.62",
-            "col_11": "",
-            "col_12": ""
-          },
-          {
-            "col_1": "Net Cash Flow from / (used) in Financing Activities (C)",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "118.01",
-            "For the Financial Year ended March 31": "",
-            "col_6": "",
-            "col_7": "(449.98)",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "195.09",
-            "col_11": "",
-            "col_12": ""
-          }
-        ]
-      },
-      {
-        "page": 28,
-        "table_index": 0,
-        "row_count": 4,
-        "rows": [
-          {
-            "Liability Heads": "Borrowings",
-            "Carrying Amount (₹)": "529.32",
-            "Upto 1 year": "529.32",
-            "1-3 years": "Nil",
-            "More than 3 years": "Nil",
-            "Total": "529.32"
-          },
-          {
-            "Liability Heads": "Trade payables",
-            "Carrying Amount (₹)": "700.50",
-            "Upto 1 year": "700.50",
-            "1-3 years": "Nil",
-            "More than 3 years": "Nil",
-            "Total": "700.50"
-          },
-          {
-            "Liability Heads": "Other financial liabilities",
-            "Carrying Amount (₹)": "119.18",
-            "Upto 1 year": "119.18",
-            "1-3 years": "Nil",
-            "More than 3 years": "Nil",
-            "Total": "119.18"
-          },
-          {
-            "Liability Heads": "Total",
-            "Carrying Amount (₹)": "1349.00",
-            "Upto 1 year": "1349.00",
-            "1-3 years": "Nil",
-            "More than 3 years": "Nil",
-            "Total": "1349.00"
-          }
-        ]
-      },
-      {
-        "page": 28,
-        "table_index": 1,
-        "row_count": 5,
-        "rows": [
-          {
-            "Asset Heads": "Trade receivables",
-            "Carrying amount (₹)": "11309.76"
-          },
-          {
-            "Asset Heads": "Cash and cash equivalents",
-            "Carrying amount (₹)": "32.24"
-          },
-          {
-            "Asset Heads": "Other bank balances",
-            "Carrying amount (₹)": "41.76"
-          },
-          {
-            "Asset Heads": "Other financial assets",
-            "Carrying amount (₹)": "33.34"
-          },
-          {
-            "Asset Heads": "Total",
-            "Carrying amount (₹)": "11,417.10"
-          }
-        ]
-      },
-      {
-        "page": 28,
-        "table_index": 2,
-        "row_count": 4,
-        "rows": [
-          {
-            "Liability Heads": "Borrowings",
-            "Carrying Amount (₹)": "193.17",
-            "Upto 1 year": "193.17",
-            "1-3 years": "Nil",
-            "More than 3 years": "Nil",
-            "Total": "193.17"
-          },
-          {
-            "Liability Heads": "Trade payables",
-            "Carrying Amount (₹)": "1628.53",
-            "Upto 1 year": "1623.98",
-            "1-3 years": "4.55",
-            "More than 3 years": "Nil",
-            "Total": "1,628.53"
-          },
-          {
-            "Liability Heads": "Other financial liabilities",
-            "Carrying Amount (₹)": "109.98",
-            "Upto 1 year": "109.98",
-            "1-3 years": "Nil",
-            "More than 3 years": "Nil",
-            "Total": "109.98"
-          },
-          {
-            "Liability Heads": "Total",
-            "Carrying Amount (₹)": "1931.69",
-            "Upto 1 year": "1927.13",
-            "1-3 years": "4.55",
-            "More than 3 years": "Nil",
-            "Total": "1931.69"
-          }
-        ]
-      },
-      {
-        "page": 35,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Period": "",
-            "Revenue from sales to": "CGW",
-            "col_3": "CGSE",
-            "col_4": "CGSW",
-            "Total": "",
-            "% of total revenue from operations": ""
-          },
-          {
-            "Period": "Upto September 30, 2026",
-            "Revenue from sales to": "733.26",
-            "col_3": "671.81",
-            "col_4": "Nil",
-            "Total": "1405.07",
-            "% of total revenue from operations": "99.69%"
-          },
-          {
-            "Period": "FY 2025-26",
-            "Revenue from sales to": "1020.00",
-            "col_3": "2396.12",
-            "col_4": "34.92",
-            "Total": "3451.04",
-            "% of total revenue from operations": "99.29%"
-          },
-          {
-            "Period": "FY 2024-25",
-            "Revenue from sales to": "2190.87",
-            "col_3": "4026.38",
-            "col_4": "113.58",
-            "Total": "6330.83",
-            "% of total revenue from operations": "99.12%"
-          },
-          {
-            "Period": "FY 2023-24",
-            "Revenue from sales to": "1790.41",
-            "col_3": "5076.64",
-            "col_4": "Nil",
-            "Total": "6867.05",
-            "% of total revenue from operations": "98.42%"
-          }
-        ]
-      },
-      {
-        "page": 52,
-        "table_index": 1,
-        "row_count": 8,
-        "rows": [
-          {
-            "col_1": "Sr.",
-            "col_2": "",
-            "col_3": "",
-            "Estimated": "",
-            "Estimated_1": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "Particulars",
-            "col_3": "Amount",
-            "Estimated": "deployment in",
-            "Estimated_1": "deployment in"
-          },
-          {
-            "col_1": "No.",
-            "col_2": "",
-            "col_3": "",
-            "Estimated": "",
-            "Estimated_1": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "col_3": "",
-            "Estimated": "FY 2026-27",
-            "Estimated_1": "FY 2027-28"
-          },
-          {
-            "col_1": "1.",
-            "col_2": "Capital Expenditure towards upgradation / purchase of new machinery as well as renovation, repair, restoration and strengthening of its existing factory infrastructure",
-            "col_3": "1,000.00",
-            "Estimated": "800.00",
-            "Estimated_1": "200.00"
-          },
-          {
-            "col_1": "2.",
-            "col_2": "Towards Working Capital requirements",
-            "col_3": "1,450.00",
-            "Estimated": "1,450.00",
-            "Estimated_1": "0.00"
-          },
-          {
-            "col_1": "3.",
-            "col_2": "General Corporate Purpose*",
-            "col_3": "700.00",
-            "Estimated": "350.00",
-            "Estimated_1": "150.00"
-          },
-          {
-            "col_1": "",
-            "col_2": "Total Net Proceeds**",
-            "col_3": "3,150.00",
-            "Estimated": "2,600.00",
-            "Estimated_1": "350.00"
-          }
-        ]
-      },
-      {
-        "page": 54,
-        "table_index": 0,
-        "row_count": 2,
-        "rows": [
-          {
-            "Sr. No.": "1",
-            "Particulars": "Automatic Mobile Bridge Belt Polishing Machine for Granite Slabs Model MIRROR 20 G",
-            "Vendor name and details": "Gaspari Menotti Technologies S.r.l, Italy",
-            "Date of Quotation": "09-11-2026",
-            "Validity upto": "30 days",
-            "Unit Price (₹)": "7,96,29,828.00",
-            "Quantity": "1",
-            "Amount (₹)": "7,96,29,828.00"
-          },
-          {
-            "Sr. No.": "Total",
-            "Particulars": "",
-            "Vendor name and details": "",
-            "Date of Quotation": "",
-            "Validity upto": "",
-            "Unit Price (₹)": "",
-            "Quantity": "",
-            "Amount (₹)": "7,96,29,828.00"
-          }
-        ]
-      },
-      {
-        "page": 54,
-        "table_index": 1,
-        "row_count": 4,
-        "rows": [
-          {
-            "Sr. No": "1",
-            "Particulars": "Factory Floor Leveling and Strengthening",
-            "Vendor name and details": "Mahaa Infra Projects, Hyderabad, India",
-            "Date of Quotation": "06-11-2026",
-            "Validity upto": "180 days",
-            "Unit Price (₹)": "800.00",
-            "Quantity": "5000.00 sqft",
-            "Amount (₹)": "40,00,000/-"
-          },
-          {
-            "Sr. No": "2",
-            "Particulars": "Structural Repair and Strengthening",
-            "Vendor name and details": "",
-            "Date of Quotation": "",
-            "Validity upto": "",
-            "Unit Price (₹)": "1500.00",
-            "Quantity": "2400.00 sqft",
-            "Amount (₹)": "36,00,000/-"
-          },
-          {
-            "Sr. No": "3",
-            "Particulars": "Internal Roads and Loading/ unloading area Development",
-            "Vendor name and details": "",
-            "Date of Quotation": "",
-            "Validity upto": "",
-            "Unit Price (₹)": "195.00",
-            "Quantity": "25000.00 sqft",
-            "Amount (₹)": "48,75,000/-"
-          },
-          {
-            "Sr. No": "4",
-            "Particulars": "Drainage and rainwater management works",
-            "Vendor name and details": "",
-            "Date of Quotation": "",
-            "Validity upto": "",
-            "Unit Price (₹)": "2500.00",
-            "Quantity": "800.00 rft",
-            "Amount (₹)": "20,00,000/-"
-          }
-        ]
-      },
-      {
-        "page": 55,
-        "table_index": 1,
-        "row_count": 4,
-        "rows": [
-          {
-            "Sr. No.": "1",
-            "Particulars": "Automatic Mobile Bridge Belt Polishing Machine for Granite Slabs Model MIRROR 20 G",
-            "Amount": "796.30"
-          },
-          {
-            "Sr. No.": "2",
-            "Particulars": "Granite Machinery Upgradation (B)",
-            "Amount": "200.30"
-          },
-          {
-            "Sr. No.": "",
-            "Particulars": "Total",
-            "Amount": "996.60"
-          },
-          {
-            "Sr. No.": "",
-            "Particulars": "Total (rounded off)",
-            "Amount": "1,000.00"
-          }
-        ]
-      },
-      {
-        "page": 56,
-        "table_index": 0,
-        "row_count": 15,
-        "rows": [
-          {
-            "col_1": "Particulars",
-            "2023-24": "(Audited)",
-            "2024-25": "(Audited)",
-            "2025-26": "(Audited)",
-            "2026-27": "(Projected)"
-          },
-          {
-            "col_1": "Current Assets",
-            "2023-24": "",
-            "2024-25": "",
-            "2025-26": "",
-            "2026-27": ""
-          },
-          {
-            "col_1": "Inventories",
-            "2023-24": "751.91",
-            "2024-25": "477.76",
-            "2025-26": "382.45",
-            "2026-27": "1245.25"
-          },
-          {
-            "col_1": "Trade Receivables",
-            "2023-24": "9780.41",
-            "2024-25": "11515.45",
-            "2025-26": "11309.76",
-            "2026-27": "50.47"
-          },
-          {
-            "col_1": "Short Term Loans and Advances",
-            "2023-24": "291.36",
-            "2024-25": "222.26",
-            "2025-26": "187.13",
-            "2026-27": "279.36"
-          },
-          {
-            "col_1": "Total (A)",
-            "2023-24": "10823.68",
-            "2024-25": "12215.47",
-            "2025-26": "11879.34",
-            "2026-27": "1575.08"
-          },
-          {
-            "col_1": "Current Liabilities",
-            "2023-24": "",
-            "2024-25": "",
-            "2025-26": "",
-            "2026-27": ""
-          },
-          {
-            "col_1": "Trade Payables",
-            "2023-24": "1042.63",
-            "2024-25": "1628.54",
-            "2025-26": "700.5",
-            "2026-27": "884.25"
-          },
-          {
-            "col_1": "Other Current Liabilities",
-            "2023-24": "128.80",
-            "2024-25": "109.98",
-            "2025-26": "119.18",
-            "2026-27": "21.33"
-          },
-          {
-            "col_1": "Short Term Provision",
-            "2023-24": "86.50",
-            "2024-25": "94.91",
-            "2025-26": "62.84",
-            "2026-27": "94.37"
-          },
-          {
-            "col_1": "Total (B)",
-            "2023-24": "1,257.93",
-            "2024-25": "1,833.43",
-            "2025-26": "882.52",
-            "2026-27": "999.95"
-          },
-          {
-            "col_1": "Total Working Capital (A)-(B)",
-            "2023-24": "9,565.75",
-            "2024-25": "10,382.04",
-            "2025-26": "10,996.82",
-            "2026-27": "575.13"
-          },
-          {
-            "col_1": "Funding Pattern",
-            "2023-24": "",
-            "2024-25": "",
-            "2025-26": "",
-            "2026-27": ""
-          },
-          {
-            "col_1": "I) Internal Accruals, & Borrowings",
-            "2023-24": "0.00",
-            "2024-25": "0.00",
-            "2025-26": "0.00",
-            "2026-27": "0.00"
-          },
-          {
-            "col_1": "II) Proceeds from Rights Issue(i)",
-            "2023-24": "0.00",
-            "2024-25": "0.00",
-            "2025-26": "0.00",
-            "2026-27": "1,450.00"
-          }
-        ]
-      },
-      {
-        "page": 56,
-        "table_index": 1,
-        "row_count": 3,
-        "rows": [
-          {
-            "Particulars": "Inventory",
-            "March 31, 2024": "45",
-            "March 31, 2025": "45",
-            "March 31, 2026": "45",
-            "March 31, 2027": "50"
-          },
-          {
-            "Particulars": "Trade Receivable",
-            "March 31, 2024": "270",
-            "March 31, 2025": "270",
-            "March 31, 2026": "270",
-            "March 31, 2027": "180"
-          },
-          {
-            "Particulars": "Trade Payable",
-            "March 31, 2024": "45",
-            "March 31, 2025": "45",
-            "March 31, 2026": "45",
-            "March 31, 2027": "30"
-          }
-        ]
-      },
-      {
-        "page": 67,
-        "table_index": 0,
-        "row_count": 10,
-        "rows": [
-          {
-            "Particulars": "Total Income from Operations",
-            "30.09.2026 (Limited Review)": "1601.13",
-            "31.03.2026 (Audited)": "3,906.21",
-            "31.03.2025 (Audited)": "6,835.95",
-            "31.03.2024 (Audited)": "7,263.09"
-          },
-          {
-            "Particulars": "Net Profit/(Loss) Before Tax and Extraordinary Items",
-            "30.09.2026 (Limited Review)": "19.49",
-            "31.03.2026 (Audited)": "139.81",
-            "31.03.2025 (Audited)": "338.97",
-            "31.03.2024 (Audited)": "322.67"
-          },
-          {
-            "Particulars": "Profit / (Loss) After Tax and Extraordinary Items",
-            "30.09.2026 (Limited Review)": "28.13",
-            "31.03.2026 (Audited)": "104.96",
-            "31.03.2025 (Audited)": "253.60",
-            "31.03.2024 (Audited)": "232.03"
-          },
-          {
-            "Particulars": "Equity Share Capital",
-            "30.09.2026 (Limited Review)": "1,026.89",
-            "31.03.2026 (Audited)": "1,026.89",
-            "31.03.2025 (Audited)": "1,026.89",
-            "31.03.2024 (Audited)": "1,026.89"
-          },
-          {
-            "Particulars": "Reserves & Surplus",
-            "30.09.2026 (Limited Review)": "18,689.59",
-            "31.03.2026 (Audited)": "18,661.15",
-            "31.03.2025 (Audited)": "18,757.78",
-            "31.03.2024 (Audited)": "11,342.50"
-          },
-          {
-            "Particulars": "Net worth",
-            "30.09.2026 (Limited Review)": "19716.48",
-            "31.03.2026 (Audited)": "19,688.04",
-            "31.03.2025 (Audited)": "19,784.67",
-            "31.03.2024 (Audited)": "12,369.39"
-          },
-          {
-            "Particulars": "No of Shares (Equity)",
-            "30.09.2026 (Limited Review)": "1,02,68,870",
-            "31.03.2026 (Audited)": "1,02,68,870",
-            "31.03.2025 (Audited)": "1,02,68,870",
-            "31.03.2024 (Audited)": "1,02,68,870"
-          },
-          {
-            "Particulars": "Basic / Diluted earnings per Share (in ₹)",
-            "30.09.2026 (Limited Review)": "0.27",
-            "31.03.2026 (Audited)": "1.02",
-            "31.03.2025 (Audited)": "2.47",
-            "31.03.2024 (Audited)": "2.26"
-          },
-          {
-            "Particulars": "Return on Net worth",
-            "30.09.2026 (Limited Review)": "0.14",
-            "31.03.2026 (Audited)": "0.53",
-            "31.03.2025 (Audited)": "1.28",
-            "31.03.2024 (Audited)": "1.87"
-          },
-          {
-            "Particulars": "Net Asset Value per share (in ₹)",
-            "30.09.2026 (Limited Review)": "192.00",
-            "31.03.2026 (Audited)": "191.72",
-            "31.03.2025 (Audited)": "192.66",
-            "31.03.2024 (Audited)": "120.45"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "527088ae-4d58-431f-87df-31bada59d274",
-    "SCRIP_CD": 544995,
-    "XML_NAME": "ANN_544995_527088AE-4D58-431F-87DF-31BADA59D274",
-    "NEWSSUB": "Fusion CX Ltd - 544995 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-    "DT_TM": "2026-12-03T21:47:22.49",
-    "NEWS_DT": "2026-12-03T21:47:22.49",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "e43a0fa9-2aa0-4cb1-9305-a7911ec50f21.pdf",
-    "MORE": "Pursuant to Regulation 30 of Listing Regulations and circulars issued in this regard, we hereby disclose that the management of the Company i.e. Mr. Pankaj Dhanuka, Chairman and Managing Director, CEO and Mr. Amit Soni, Chief Financial Officer will be participating in a Non-Deal Roadshow organised by Ernst & Young LLP on December 08, 2026 & December 10, 2026 both dates at 10:00 Hrs at Mumbai through Physical mode.\r\n",
-    "HEADLINE": "Pursuant to Regulation 30 of Listing Regulations and circulars issued in this regard, we hereby disclose that the management of the Company i.e. Mr. Pankaj Dhanuka, Chairman and Managing ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/fusion-cx-ltd/fusioncx/544995/",
-    "SLONGNAME": "Fusion CX Ltd",
-    "AGENDA_ID": 80,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:47:22",
-    "DissemDT": "2026-12-03T21:47:22.49",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 324664,
-    "SUBCATNAME": "Analyst / Investor Meet",
-    "BSENEWSID": "527088ae-4d58-431f-87df-31bada59d274",
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": 15053459,
-    "DataInsDate": "2026-12-03T21:47:22.45",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "55a332ef-7f49-4e94-9360-5faf477001cb",
-    "SCRIP_CD": 544533,
-    "XML_NAME": "ANN_544533_55A332EF-7F49-4E94-9360-5FAF477001CB",
-    "NEWSSUB": "Seshaasai Technologies Ltd - 544533 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-    "DT_TM": "2026-12-03T21:45:58.04",
-    "NEWS_DT": "2026-12-03T21:45:58.04",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "bd4dc420-5839-43d3-85f6-2d9a46224272.pdf",
-    "MORE": "",
-    "HEADLINE": "Please find enclosed herewith the schedule of the meeting",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/seshaasai-technologies-ltd/styl/544533/",
-    "SLONGNAME": "Seshaasai Technologies Ltd",
-    "AGENDA_ID": 80,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:45:57",
-    "DissemDT": "2026-12-03T21:45:58.04",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 305252,
-    "SUBCATNAME": "Analyst / Investor Meet",
-    "BSENEWSID": "55a332ef-7f49-4e94-9360-5faf477001cb",
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": 15053458,
-    "DataInsDate": "2026-12-03T21:45:57.93",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "7812456a-eb06-49b0-82fa-419b4735070d",
-    "SCRIP_CD": 526504,
-    "XML_NAME": "ANN_526504_7812456A-EB06-49B0-82FA-419B4735070D",
-    "NEWSSUB": "Dolphin Medical Services Ltd - 526504 - Board Meeting Intimation for BM Is Rescheduled To 4Th December Due To Non Availability Of Directors.",
-    "DT_TM": "2026-12-03T21:43:29.55",
-    "NEWS_DT": "2026-12-03T21:43:29.55",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "82c27a70-7f26-4f2b-aeda-9205c74c3d2b.pdf",
-    "MORE": "Dolphin Medical Services Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 04/12/2026 ,inter alia, to consider and approve BM is rescheduled to 4th December due to non availability of Directors.",
-    "HEADLINE": "Dolphin Medical Services Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 04/12/2026 ,inter alia, to consider and approve BM is rescheduled ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/dolphin-medical-services-ltd/dolphmed/526504/",
-    "SLONGNAME": "Dolphin Medical Services Ltd",
-    "AGENDA_ID": 101,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:43:28",
-    "DissemDT": "2026-12-03T21:43:29.55",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 152836,
-    "SUBCATNAME": "Board Meeting Rescheduled",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "33e14979-20fa-4df7-baa1-7967034f7cbf",
-    "SCRIP_CD": 541578,
-    "XML_NAME": "ANN_541578_33E14979-20FA-4DF7-BAA1-7967034F7CBF",
-    "NEWSSUB": "Varroc Engineering Ltd - 541578 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-    "DT_TM": "2026-12-03T21:43:18.233",
-    "NEWS_DT": "2026-12-03T21:43:18.233",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "7d449963-6ca0-4d85-a38d-38e30def15e4.pdf",
-    "MORE": "",
-    "HEADLINE": "Investor Meet December 9, 2026",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/varroc-engineering-ltd/varroc/541578/",
-    "SLONGNAME": "Varroc Engineering Ltd",
-    "AGENDA_ID": 80,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:43:18",
-    "DissemDT": "2026-12-03T21:43:18.233",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 277155,
-    "SUBCATNAME": "Analyst / Investor Meet",
-    "BSENEWSID": "33e14979-20fa-4df7-baa1-7967034f7cbf",
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": 15053409,
-    "DataInsDate": "2026-12-03T21:43:18.173",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "897ed41b-5968-4c93-80bf-f9def28727ef",
-    "SCRIP_CD": 500470,
-    "XML_NAME": "ANN_500470_897ED41B-5968-4C93-80BF-F9DEF28727EF",
-    "NEWSSUB": "Tata Steel Ltd - 500470 - Announcement under Regulation 30 (LODR)-Acquisition",
-    "DT_TM": "2026-12-03T21:41:25.917",
-    "NEWS_DT": "2026-12-03T21:41:25.917",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "cc3bf41e-7ebd-4718-b601-d05500f9ee60.pdf",
-    "MORE": "",
-    "HEADLINE": "Disclosure under Regulations 30, 51, Schedule III and other applicable provisions of the SEBI Listing Regulations, 2015",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/tata-steel-ltd/tatasteel/500470/",
-    "SLONGNAME": "Tata Steel Ltd",
-    "AGENDA_ID": 2,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-03T21:41:25",
-    "DissemDT": "2026-12-03T21:41:25.917",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 481002,
-    "SUBCATNAME": "Acquisition",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "",
       "currency_unit": "₹ in Lakhs"
     },
     "financial_tables": []
