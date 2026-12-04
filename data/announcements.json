@@ -1,5 +1,1383 @@
 [
   {
+    "NEWSID": "aeb941ce-abc6-4c3a-a53e-dcff1563b96b",
+    "SCRIP_CD": 526504,
+    "XML_NAME": "ANN_526504_AEB941CE-ABC6-4C3A-A53E-DCFF1563B96B",
+    "NEWSSUB": "Dolphin Medical Services Ltd - 526504 - Board Meeting Outcome for Out Come Of BM",
+    "DT_TM": "2026-12-04T21:26:24.913",
+    "NEWS_DT": "2026-12-04T21:26:24.913",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "ae174ae0-bf6d-4ba6-86b5-e9c1442bfa53.pdf",
+    "MORE": "",
+    "HEADLINE": "As attached",
+    "CATEGORYNAME": "Board Meeting",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/dolphin-medical-services-ltd/dolphmed/526504/",
+    "SLONGNAME": "Dolphin Medical Services Ltd",
+    "AGENDA_ID": 198,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T21:26:24",
+    "DissemDT": "2026-12-04T21:26:24.913",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 144315,
+    "SUBCATNAME": "Outcome of Board Meeting",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "0b505f55-8782-41a9-ac22-26bd2a704d81",
+    "SCRIP_CD": 500087,
+    "XML_NAME": "ANN_500087_0B505F55-8782-41A9-AC22-26BD2A704D81",
+    "NEWSSUB": "Cipla Ltd - 500087 - Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+    "DT_TM": "2026-12-04T21:21:36.597",
+    "NEWS_DT": "2026-12-04T21:21:36.597",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "cd729509-b2df-4494-a166-3e125372d519.pdf",
+    "MORE": "In compliance with the provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby notify that the Operations and Administrative Committee of the Company on 4th December, 2026 has allotted 3,898 fully paid up equity shares of INR 2 each pursuant to exercise of employee stock options / stock appreciation rights under the Employee Stock Option Scheme 2013 -A and Cipla Employee Stock Apreciation Rights Sceme 2021 of the Company.",
+    "HEADLINE": "In compliance with the provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby notify that the Operations and Administrative Committee ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/cipla-ltd/cipla/500087/",
+    "SLONGNAME": "Cipla Ltd",
+    "AGENDA_ID": 115,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T21:21:36",
+    "DissemDT": "2026-12-04T21:21:36.597",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 165993,
+    "SUBCATNAME": "Allotment of ESOP / ESPS",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **4 December 2026:** The Operations and Administrative Committee allotted **3,898 fully‑paid equity shares (₹2 each)** under the Employee Stock Option Scheme 2013‑A and the Cipla Employee Stock Appreciation Rights Scheme 2021.  \n- **Resulting share capital:** The issuance raised the company’s paid‑up share capital to **₹1,61,57,83,932**, representing **80,78,91,966 equity shares** of ₹2 face value.",
+    "key_metrics": {
+      "face_value": "2"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "219cd7c7-099b-4c59-8e40-dfc0f538f8bd",
+    "SCRIP_CD": 543624,
+    "XML_NAME": "ANN_543624_219CD7C7-099B-4C59-8E40-DFC0F538F8BD",
+    "NEWSSUB": "Maagh Advertising and Marketing Services Ltd - 543624 - Submission Of Annual Report 2024-25",
+    "DT_TM": "2026-12-04T21:21:28.69",
+    "NEWS_DT": "2026-12-04T21:21:28.69",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "60ca9577-461c-478f-bb89-f4054b56067c.pdf",
+    "MORE": "",
+    "HEADLINE": "Submission of Annual Report for the FY 2024-25",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/maagh-advertising-and-marketing-services-ltd/maaghadv/543624/",
+    "SLONGNAME": "Maagh Advertising and Marketing Services Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T21:21:28",
+    "DissemDT": "2026-12-04T21:21:28.69",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 5964106,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The company has filed its FY 2024‑2025 Annual Report (scrip 543624) with the BSE as required under SEBI Regulation 34, and the report is also posted on its website (www.maaghadvertising.in).  \n- The 12th Annual General Meeting will be held via video‑conferencing on **Saturday, 26 December 2026 at 3:00 PM**; the AGM notice has been emailed to shareholders whose addresses are on record.  \n\n*No specific financial figures or monetary decisions are disclosed in the announcement.*",
+    "key_metrics": {
+      "revenue": "253613907",
+      "net_profit": "12880430",
+      "total_assets": "111483938",
+      "dividend": "",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 25,
+        "table_index": 0,
+        "row_count": 10,
+        "rows": [
+          {
+            "31, 2024 are summarized below: Particulars": "",
+            "col_2": "S2t0a2n4d-a2l5o ne",
+            "col_3": "Am20o2u3n-t2 i4n Rs.",
+            "col_4": "C2o0n2s4o-l2id5a ted",
+            "col_5": "Am20o2u3n-t2 in4 Rs."
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "",
+            "col_2": "9,90,00,000",
+            "col_3": "",
+            "col_4": "16,04,75,410",
+            "col_5": ""
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Revenue from Operations Total Revenue",
+            "col_2": "9,90,00,000",
+            "col_3": "25,36,13,907",
+            "col_4": "16,04,75,410",
+            "col_5": "48,55,39,000"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Other Income",
+            "col_2": "71,48,383",
+            "col_3": "0 25,36,13,907",
+            "col_4": "1,16,79,127",
+            "col_5": "0 48,55,39,000"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Profit Before Interest, Tax &",
+            "col_2": "",
+            "col_3": "2,00,44,635",
+            "col_4": "",
+            "col_5": "4,18,83,429"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Depreciation",
+            "col_2": "23,75,839",
+            "col_3": "",
+            "col_4": "59,12,320",
+            "col_5": ""
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Less : Financial cost",
+            "col_2": "47,72,544",
+            "col_3": "0",
+            "col_4": "57,66,807",
+            "col_5": "0"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Less: Depreciation",
+            "col_2": "5,96,141",
+            "col_3": "28,70,728",
+            "col_4": "7,61,243",
+            "col_5": "85,57,532"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Profit before Tax Less: Current Tax",
+            "col_2": "5,96,995",
+            "col_3": "1,71,73,907 45,07,513",
+            "col_4": "6,80,458",
+            "col_5": "3,33,25,897 74,53,679"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Less: Deferred Tax",
+            "col_2": "35,79,408",
+            "col_3": "-2,14,000",
+            "col_4": "43,25,105",
+            "col_5": "9,56,618"
+          }
+        ]
+      },
+      {
+        "page": 51,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "col_1": "Particulars",
+            "Shareholding at the beginning": "of the year(As on 01.04.2024)",
+            "col_3": "",
+            "Cumulative Shareholding during": "the year (From 01.04.2024 to",
+            "col_5": ""
+          },
+          {
+            "col_1": "",
+            "Shareholding at the beginning": "",
+            "col_3": "",
+            "Cumulative Shareholding during": "31.03.2025)",
+            "col_5": ""
+          },
+          {
+            "col_1": "",
+            "Shareholding at the beginning": "No. of Shares",
+            "col_3": "% of total",
+            "Cumulative Shareholding during": "No. of Shares",
+            "col_5": "% of total shares"
+          },
+          {
+            "col_1": "",
+            "Shareholding at the beginning": "",
+            "col_3": "shares of the",
+            "Cumulative Shareholding during": "",
+            "col_5": "of theCompany"
+          },
+          {
+            "col_1": "",
+            "Shareholding at the beginning": "",
+            "col_3": "Company",
+            "Cumulative Shareholding during": "",
+            "col_5": ""
+          },
+          {
+            "col_1": "Azharuddin Rabbani Mulla",
+            "Shareholding at the beginning": "625000",
+            "col_3": "0.28",
+            "Cumulative Shareholding during": "625000",
+            "col_5": "0.28"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "table_index": 0,
+        "row_count": 13,
+        "rows": [
+          {
+            "S(Iln. Nfoor.m": "1.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Name of the subsidiary",
+            "amounts in DRes.t)a ils": "Multi Specialty Management"
+          },
+          {
+            "S(Iln. Nfoor.m": "2. 3.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "The date since when subsidiary was acquired Reporting period for the subsidiary concerned, if",
+            "amounts in DRes.t)a ils": "Services Private Limited 16.09.2023 31.03.2025"
+          },
+          {
+            "S(Iln. Nfoor.m": "4.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "different from the holding company’s reporting period Reporting currency and Exchange rate as on the last",
+            "amounts in DRes.t)a ils": "N.A."
+          },
+          {
+            "S(Iln. Nfoor.m": "",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "date of the relevant Financial year in the case of",
+            "amounts in DRes.t)a ils": ""
+          },
+          {
+            "S(Iln. Nfoor.m": "",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "foreign subsidiaries",
+            "amounts in DRes.t)a ils": ""
+          },
+          {
+            "S(Iln. Nfoor.m": "5.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Share capital",
+            "amounts in DRes.t)a ils": "2,10,30,000"
+          },
+          {
+            "S(Iln. Nfoor.m": "6.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Reserves & Surplus",
+            "amounts in DRes.t)a ils": "7,98,21837"
+          },
+          {
+            "S(Iln. Nfoor.m": "7.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Total Assets",
+            "amounts in DRes.t)a ils": "11,14,83,938"
+          },
+          {
+            "S(Iln. Nfoor.m": "8. 9.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Total Liabilities Investments",
+            "amounts in DRes.t)a ils": "11,14,83,938 1,78,67,230"
+          },
+          {
+            "S(Iln. Nfoor.m": "10.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Turnover",
+            "amounts in DRes.t)a ils": "6,14,75,410"
+          },
+          {
+            "S(Iln. Nfoor.m": "11.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Profit/(loss) before taxation",
+            "amounts in DRes.t)a ils": "9,94,263"
+          },
+          {
+            "S(Iln. Nfoor.m": "12.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Provision for taxation (including Deferred Tax )",
+            "amounts in DRes.t)a ils": "2,48,566"
+          },
+          {
+            "S(Iln. Nfoor.m": "13.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Profit /(Loss) after taxation",
+            "amounts in DRes.t)a ils": "7,45,697"
+          }
+        ]
+      },
+      {
+        "page": 102,
+        "table_index": 0,
+        "row_count": 14,
+        "rows": [
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "`",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "Asset",
+            "col_2": "Date Of Purchase Of Asset",
+            "col_3": "Carring Cost as on",
+            "col_4": "Addition this year",
+            "col_5": "Estimat ed useful life (in years)",
+            "col_6": "Balance days of Assets as on",
+            "col_7": "Days used in year",
+            "col_8": "Rate of Dep.",
+            "col_9": "Dep. Amount",
+            "col_10": "Net block"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "",
+            "col_3": "30-Sep-2024",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "31-Mar-2025",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": "31-Mar-2025"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "4 9,587",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "4 ,476",
+            "col_10": "45,111"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "15,30,623",
+            "col_4": "",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "1,38,170",
+            "col_10": "1 3,92,454"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "36,81,525",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "3,32,332",
+            "col_10": "3 3,49,193"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "0-Jan-00",
+            "col_3": "1,59,24,208",
+            "col_4": "(1,59,24,208)",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "-",
+            "col_10": "-"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "COMPUTERS",
+            "col_2": "",
+            "col_3": "2,11,85,943",
+            "col_4": "(1,59,24,208)",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "4,74,978",
+            "col_10": "4 7,86,758"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "-",
+            "col_10": "-"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "Plant & Machinery",
+            "col_2": "0-Jan-00",
+            "col_3": "1 4,734",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "1 ,330",
+            "col_10": "13,404"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "Plant & Machinery",
+            "col_2": "16-Mar-22",
+            "col_3": "72,61,100",
+            "col_4": "-",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "6,55,461",
+            "col_10": "6 6,05,639"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "",
+            "col_3": "72,75,834",
+            "col_4": "-",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "6,56,791",
+            "col_10": "66,19,044"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "TOTAL",
+            "col_2": "",
+            "col_3": "2,84,61,777",
+            "col_4": "(1,59,24,208)",
+            "col_5": "-",
+            "col_6": "-",
+            "col_7": "-",
+            "col_8": "-",
+            "col_9": "11,31,768",
+            "col_10": "1,14,05,798"
+          }
+        ]
+      },
+      {
+        "page": 103,
+        "table_index": 0,
+        "row_count": 13,
+        "rows": [
+          {
+            "`": "Asset",
+            "col_2": "Date Of Purchase Of Asset",
+            "col_3": "Carring Cost as on",
+            "col_4": "Addition this year",
+            "col_5": "Estimat ed useful life (in years)",
+            "col_6": "Balance days of Assets as on",
+            "col_7": "Days used in year",
+            "col_8": "Rate of Dep.",
+            "col_9": "Dep. Amount",
+            "col_10": "Net block"
+          },
+          {
+            "`": "",
+            "col_2": "",
+            "col_3": "31-Mar-2024",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "30-Sep-2024",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": "30-Sep-2024"
+          },
+          {
+            "`": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "5 4,508",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "4 ,920",
+            "col_10": "49,587"
+          },
+          {
+            "`": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "16,82,503",
+            "col_4": "",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "1,51,880",
+            "col_10": "1 5,30,623"
+          },
+          {
+            "`": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "40,46,833",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "3,65,308",
+            "col_10": "3 6,81,525"
+          },
+          {
+            "`": "",
+            "col_2": "0-Jan-00",
+            "col_3": "-",
+            "col_4": "1 ,59,24,208",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "0",
+            "col_8": "18.10%",
+            "col_9": "-",
+            "col_10": "1,59,24,208"
+          },
+          {
+            "`": "COMPUTERS",
+            "col_2": "",
+            "col_3": "57,83,844",
+            "col_4": "1 ,59,24,208",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "5,22,108",
+            "col_10": "2,11,85,943"
+          },
+          {
+            "`": "",
+            "col_2": "",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "-",
+            "col_10": "-"
+          },
+          {
+            "`": "Plant & MachDinaeter yO",
+            "col_2": "f Purchase O",
+            "col_3": "f A s s e t 1 6,196",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "#VALUE!",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "1 ,462",
+            "col_10": "14,734"
+          },
+          {
+            "`": "Plant & Machinery",
+            "col_2": "16-Mar-22",
+            "col_3": "79,81,600",
+            "col_4": "-",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "7,20,500",
+            "col_10": "7 2,61,100"
+          },
+          {
+            "`": "",
+            "col_2": "",
+            "col_3": "79,97,796",
+            "col_4": "-",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "7,21,962",
+            "col_10": "72,75,834"
+          },
+          {
+            "`": "",
+            "col_2": "",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "`": "TOTAL",
+            "col_2": "",
+            "col_3": "1,37,81,640",
+            "col_4": "1 ,59,24,208",
+            "col_5": "-",
+            "col_6": "-",
+            "col_7": "-",
+            "col_8": "-",
+            "col_9": "12,44,071",
+            "col_10": "2,84,61,777"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "c4b54f1a-6145-442f-b442-f554c8a07a18",
+    "SCRIP_CD": 543624,
+    "XML_NAME": "ANN_543624_C4B54F1A-6145-442F-B442-F554C8A07A18",
+    "NEWSSUB": "Maagh Advertising and Marketing Services Ltd - 543624 - Intimation Of Annual General Meeting Of FY 2024-25",
+    "DT_TM": "2026-12-04T21:16:39.49",
+    "NEWS_DT": "2026-12-04T21:16:39.49",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "835b946f-8034-475b-bcbc-dca8cad96c94.pdf",
+    "MORE": "",
+    "HEADLINE": "Annual General Meeting of FY 2024-25 will be held on 26th December, 2026 at 03.00 PM",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/maagh-advertising-and-marketing-services-ltd/maaghadv/543624/",
+    "SLONGNAME": "Maagh Advertising and Marketing Services Ltd",
+    "AGENDA_ID": 3,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T21:16:39",
+    "DissemDT": "2026-12-04T21:16:39.49",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 5964106,
+    "SUBCATNAME": "AGM",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The 12th Annual General Meeting of Maagh Advertising and Marketing Services Ltd will be held on **Saturday, 26 December 2026 at 03:00 PM**, conducted via video‑conferencing/other audio‑visual means.  \n\n- The company has submitted its **Annual Report for FY 2024‑2025** to the BSE in compliance with SEBI Listing Regulation 34; the report is accessible on the company website, but the announcement does **not disclose any specific financial numbers or decisions**.",
+    "key_metrics": {
+      "revenue": "253613907",
+      "net_profit": "12880430",
+      "total_assets": "111483938",
+      "dividend": "",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 25,
+        "table_index": 0,
+        "row_count": 10,
+        "rows": [
+          {
+            "31, 2024 are summarized below: Particulars": "",
+            "col_2": "S2t0a2n4d-a2l5o ne",
+            "col_3": "Am20o2u3n-t2 i4n Rs.",
+            "col_4": "C2o0n2s4o-l2id5a ted",
+            "col_5": "Am20o2u3n-t2 in4 Rs."
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "",
+            "col_2": "9,90,00,000",
+            "col_3": "",
+            "col_4": "16,04,75,410",
+            "col_5": ""
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Revenue from Operations Total Revenue",
+            "col_2": "9,90,00,000",
+            "col_3": "25,36,13,907",
+            "col_4": "16,04,75,410",
+            "col_5": "48,55,39,000"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Other Income",
+            "col_2": "71,48,383",
+            "col_3": "0 25,36,13,907",
+            "col_4": "1,16,79,127",
+            "col_5": "0 48,55,39,000"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Profit Before Interest, Tax &",
+            "col_2": "",
+            "col_3": "2,00,44,635",
+            "col_4": "",
+            "col_5": "4,18,83,429"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Depreciation",
+            "col_2": "23,75,839",
+            "col_3": "",
+            "col_4": "59,12,320",
+            "col_5": ""
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Less : Financial cost",
+            "col_2": "47,72,544",
+            "col_3": "0",
+            "col_4": "57,66,807",
+            "col_5": "0"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Less: Depreciation",
+            "col_2": "5,96,141",
+            "col_3": "28,70,728",
+            "col_4": "7,61,243",
+            "col_5": "85,57,532"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Profit before Tax Less: Current Tax",
+            "col_2": "5,96,995",
+            "col_3": "1,71,73,907 45,07,513",
+            "col_4": "6,80,458",
+            "col_5": "3,33,25,897 74,53,679"
+          },
+          {
+            "31, 2024 are summarized below: Particulars": "Less: Deferred Tax",
+            "col_2": "35,79,408",
+            "col_3": "-2,14,000",
+            "col_4": "43,25,105",
+            "col_5": "9,56,618"
+          }
+        ]
+      },
+      {
+        "page": 51,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "col_1": "Particulars",
+            "Shareholding at the beginning": "of the year(As on 01.04.2024)",
+            "col_3": "",
+            "Cumulative Shareholding during": "the year (From 01.04.2024 to",
+            "col_5": ""
+          },
+          {
+            "col_1": "",
+            "Shareholding at the beginning": "",
+            "col_3": "",
+            "Cumulative Shareholding during": "31.03.2025)",
+            "col_5": ""
+          },
+          {
+            "col_1": "",
+            "Shareholding at the beginning": "No. of Shares",
+            "col_3": "% of total",
+            "Cumulative Shareholding during": "No. of Shares",
+            "col_5": "% of total shares"
+          },
+          {
+            "col_1": "",
+            "Shareholding at the beginning": "",
+            "col_3": "shares of the",
+            "Cumulative Shareholding during": "",
+            "col_5": "of theCompany"
+          },
+          {
+            "col_1": "",
+            "Shareholding at the beginning": "",
+            "col_3": "Company",
+            "Cumulative Shareholding during": "",
+            "col_5": ""
+          },
+          {
+            "col_1": "Azharuddin Rabbani Mulla",
+            "Shareholding at the beginning": "625000",
+            "col_3": "0.28",
+            "Cumulative Shareholding during": "625000",
+            "col_5": "0.28"
+          }
+        ]
+      },
+      {
+        "page": 64,
+        "table_index": 0,
+        "row_count": 13,
+        "rows": [
+          {
+            "S(Iln. Nfoor.m": "1.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Name of the subsidiary",
+            "amounts in DRes.t)a ils": "Multi Specialty Management"
+          },
+          {
+            "S(Iln. Nfoor.m": "2. 3.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "The date since when subsidiary was acquired Reporting period for the subsidiary concerned, if",
+            "amounts in DRes.t)a ils": "Services Private Limited 16.09.2023 31.03.2025"
+          },
+          {
+            "S(Iln. Nfoor.m": "4.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "different from the holding company’s reporting period Reporting currency and Exchange rate as on the last",
+            "amounts in DRes.t)a ils": "N.A."
+          },
+          {
+            "S(Iln. Nfoor.m": "",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "date of the relevant Financial year in the case of",
+            "amounts in DRes.t)a ils": ""
+          },
+          {
+            "S(Iln. Nfoor.m": "",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "foreign subsidiaries",
+            "amounts in DRes.t)a ils": ""
+          },
+          {
+            "S(Iln. Nfoor.m": "5.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Share capital",
+            "amounts in DRes.t)a ils": "2,10,30,000"
+          },
+          {
+            "S(Iln. Nfoor.m": "6.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Reserves & Surplus",
+            "amounts in DRes.t)a ils": "7,98,21837"
+          },
+          {
+            "S(Iln. Nfoor.m": "7.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Total Assets",
+            "amounts in DRes.t)a ils": "11,14,83,938"
+          },
+          {
+            "S(Iln. Nfoor.m": "8. 9.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Total Liabilities Investments",
+            "amounts in DRes.t)a ils": "11,14,83,938 1,78,67,230"
+          },
+          {
+            "S(Iln. Nfoor.m": "10.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Turnover",
+            "amounts in DRes.t)a ils": "6,14,75,410"
+          },
+          {
+            "S(Iln. Nfoor.m": "11.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Profit/(loss) before taxation",
+            "amounts in DRes.t)a ils": "9,94,263"
+          },
+          {
+            "S(Iln. Nfoor.m": "12.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Provision for taxation (including Deferred Tax )",
+            "amounts in DRes.t)a ils": "2,48,566"
+          },
+          {
+            "S(Iln. Nfoor.m": "13.",
+            "ation in respect of eacPha srutbicsuidlaiarrsy to be presented with": "Profit /(Loss) after taxation",
+            "amounts in DRes.t)a ils": "7,45,697"
+          }
+        ]
+      },
+      {
+        "page": 102,
+        "table_index": 0,
+        "row_count": 14,
+        "rows": [
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "`",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "Asset",
+            "col_2": "Date Of Purchase Of Asset",
+            "col_3": "Carring Cost as on",
+            "col_4": "Addition this year",
+            "col_5": "Estimat ed useful life (in years)",
+            "col_6": "Balance days of Assets as on",
+            "col_7": "Days used in year",
+            "col_8": "Rate of Dep.",
+            "col_9": "Dep. Amount",
+            "col_10": "Net block"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "",
+            "col_3": "30-Sep-2024",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "31-Mar-2025",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": "31-Mar-2025"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "4 9,587",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "4 ,476",
+            "col_10": "45,111"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "15,30,623",
+            "col_4": "",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "1,38,170",
+            "col_10": "1 3,92,454"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "36,81,525",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "3,32,332",
+            "col_10": "3 3,49,193"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "0-Jan-00",
+            "col_3": "1,59,24,208",
+            "col_4": "(1,59,24,208)",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "-",
+            "col_10": "-"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "COMPUTERS",
+            "col_2": "",
+            "col_3": "2,11,85,943",
+            "col_4": "(1,59,24,208)",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "4,74,978",
+            "col_10": "4 7,86,758"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "-",
+            "col_10": "-"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "Plant & Machinery",
+            "col_2": "0-Jan-00",
+            "col_3": "1 4,734",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "1 ,330",
+            "col_10": "13,404"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "Plant & Machinery",
+            "col_2": "16-Mar-22",
+            "col_3": "72,61,100",
+            "col_4": "-",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "6,55,461",
+            "col_10": "6 6,05,639"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "",
+            "col_3": "72,75,834",
+            "col_4": "-",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "6,56,791",
+            "col_10": "66,19,044"
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "",
+            "col_2": "",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "Maagh Advertising and Marketing Services Limited INCOME TAX ASSESSMENT YEAR 2025- 26 ACCOUNTING YEAR 01-04-2024 TO 31-03-2025": "TOTAL",
+            "col_2": "",
+            "col_3": "2,84,61,777",
+            "col_4": "(1,59,24,208)",
+            "col_5": "-",
+            "col_6": "-",
+            "col_7": "-",
+            "col_8": "-",
+            "col_9": "11,31,768",
+            "col_10": "1,14,05,798"
+          }
+        ]
+      },
+      {
+        "page": 103,
+        "table_index": 0,
+        "row_count": 13,
+        "rows": [
+          {
+            "`": "Asset",
+            "col_2": "Date Of Purchase Of Asset",
+            "col_3": "Carring Cost as on",
+            "col_4": "Addition this year",
+            "col_5": "Estimat ed useful life (in years)",
+            "col_6": "Balance days of Assets as on",
+            "col_7": "Days used in year",
+            "col_8": "Rate of Dep.",
+            "col_9": "Dep. Amount",
+            "col_10": "Net block"
+          },
+          {
+            "`": "",
+            "col_2": "",
+            "col_3": "31-Mar-2024",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "30-Sep-2024",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": "30-Sep-2024"
+          },
+          {
+            "`": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "5 4,508",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "4 ,920",
+            "col_10": "49,587"
+          },
+          {
+            "`": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "16,82,503",
+            "col_4": "",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "1,51,880",
+            "col_10": "1 5,30,623"
+          },
+          {
+            "`": "software",
+            "col_2": "0-Jan-00",
+            "col_3": "40,46,833",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "3,65,308",
+            "col_10": "3 6,81,525"
+          },
+          {
+            "`": "",
+            "col_2": "0-Jan-00",
+            "col_3": "-",
+            "col_4": "1 ,59,24,208",
+            "col_5": "15",
+            "col_6": "-38080",
+            "col_7": "0",
+            "col_8": "18.10%",
+            "col_9": "-",
+            "col_10": "1,59,24,208"
+          },
+          {
+            "`": "COMPUTERS",
+            "col_2": "",
+            "col_3": "57,83,844",
+            "col_4": "1 ,59,24,208",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "5,22,108",
+            "col_10": "2,11,85,943"
+          },
+          {
+            "`": "",
+            "col_2": "",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "-",
+            "col_10": "-"
+          },
+          {
+            "`": "Plant & MachDinaeter yO",
+            "col_2": "f Purchase O",
+            "col_3": "f A s s e t 1 6,196",
+            "col_4": "-",
+            "col_5": "15",
+            "col_6": "#VALUE!",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "1 ,462",
+            "col_10": "14,734"
+          },
+          {
+            "`": "Plant & Machinery",
+            "col_2": "16-Mar-22",
+            "col_3": "79,81,600",
+            "col_4": "-",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "182",
+            "col_8": "18.10%",
+            "col_9": "7,20,500",
+            "col_10": "7 2,61,100"
+          },
+          {
+            "`": "",
+            "col_2": "",
+            "col_3": "79,97,796",
+            "col_4": "-",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "7,21,962",
+            "col_10": "72,75,834"
+          },
+          {
+            "`": "",
+            "col_2": "",
+            "col_3": "-",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": "",
+            "col_10": ""
+          },
+          {
+            "`": "TOTAL",
+            "col_2": "",
+            "col_3": "1,37,81,640",
+            "col_4": "1 ,59,24,208",
+            "col_5": "-",
+            "col_6": "-",
+            "col_7": "-",
+            "col_8": "-",
+            "col_9": "12,44,071",
+            "col_10": "2,84,61,777"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "30c6786b-481d-41d8-90fd-b7e473d52edf",
+    "SCRIP_CD": 531887,
+    "XML_NAME": "ANN_531887_30C6786B-481D-41D8-90FD-B7E473D52EDF",
+    "NEWSSUB": "Tacent Projects Ltd - 531887 - Announcement under Regulation 30 (LODR)-Change in Directorate",
+    "DT_TM": "2026-12-04T21:10:14.183",
+    "NEWS_DT": "2026-12-04T21:10:14.183",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "f5e73a78-c1a6-482b-b4d2-ded23b129ffc.pdf",
+    "MORE": "",
+    "HEADLINE": "Resignation of Mr. Neeraj Chaudhary (DIN: 03510795) from the post of Whole Time Director",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/tacent-projects-ltd/tacent/531887/",
+    "SLONGNAME": "Tacent Projects Ltd",
+    "AGENDA_ID": 15,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T21:10:14",
+    "DissemDT": "2026-12-04T21:10:14.183",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 91434,
+    "SUBCATNAME": "Change in Directorate",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The Board of Directors met on **2 December 2026** (05:00 PM – 07:10 PM) and **accepted the resignation of Mr. Neeraj Chaudhary (DIN 03510795) as Whole‑Time Director**, effective the same day.  \n- The announcement is filed under **Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements**; **no financial figures, amounts, or monetary decisions are disclosed** in the notice.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "ae6ac592-420b-453b-832a-2820c667433d",
+    "SCRIP_CD": 500825,
+    "XML_NAME": "ANN_500825_AE6AC592-420B-453B-832A-2820C667433D",
+    "NEWSSUB": "Britannia Industries Ltd - 500825 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+    "DT_TM": "2026-12-04T21:10:13.167",
+    "NEWS_DT": "2026-12-04T21:10:13.167",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "84e65c1c-d62a-43d3-82c5-e59320264afd.pdf",
+    "MORE": "Pursuant to Regulation 30 read with Clause 15 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Management of the Company will participate in the Analyst/Institutional Investor meet as enclosed.",
+    "HEADLINE": "Pursuant to Regulation 30 read with Clause 15 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Management of the Company will participate ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/britannia-industries-ltd/britannia/500825/",
+    "SLONGNAME": "Britannia Industries Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T21:10:13",
+    "DissemDT": "2026-12-04T21:10:13.167",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 564140,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "ae6ac592-420b-453b-832a-2820c667433d",
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": 15066089,
+    "DataInsDate": "2026-12-04T21:10:13.083",
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- Britannia Industries Ltd will hold a one‑to‑one analyst/institutional investor meeting with SBI Life Insurance Company Limited on **Thursday, 10 December 2026 at 12:30 PM IST**, conducted **in‑person in Bengaluru**.  \n- The announcement contains **no financial figures, dates of financial events, or monetary decisions**; it solely informs the exchanges of the meeting schedule.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "fc0585e5-094f-4b13-9798-fc511eeaee77",
+    "SCRIP_CD": 531887,
+    "XML_NAME": "ANN_531887_FC0585E5-094F-4B13-9798-FC511EEAEE77",
+    "NEWSSUB": "Tacent Projects Ltd - 531887 - Announcement under Regulation 30 (LODR)-Resignation of Director",
+    "DT_TM": "2026-12-04T21:08:43.177",
+    "NEWS_DT": "2026-12-04T21:08:43.177",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "785c55e7-9070-4368-bdc3-9f8b242f2d8f.pdf",
+    "MORE": "",
+    "HEADLINE": "Resignation of Mr. Neeraj Chaudhary (DIN: 03510795) from the post of Whole Time Director",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/tacent-projects-ltd/tacent/531887/",
+    "SLONGNAME": "Tacent Projects Ltd",
+    "AGENDA_ID": 102,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T21:08:43",
+    "DissemDT": "2026-12-04T21:08:43.177",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 91434,
+    "SUBCATNAME": "Resignation of Director",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The Board of Directors met on **December 2, 2026** (05:00 PM – 07:10 PM) and **accepted the resignation of Mr. Neeraj Chaudhary (DIN 03510795) as Whole‑Time Director**, effective the same day.  \n- The resignation was disclosed in a **Regulation 30 filing** to BSE (Scrip Code 531887) on **December 4, 2026**, with the accompanying Annexure A referencing the relevant SEBI Listing Regulations.  \n\n*No financial figures or monetary decisions are mentioned in the announcement.*",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "02d64ea1-69fc-41aa-b7e8-318f204b8102",
+    "SCRIP_CD": 544498,
+    "XML_NAME": "ANN_544498_02D64EA1-69FC-41AA-B7E8-318F204B8102",
+    "NEWSSUB": "Oval Projects Engineering Ltd - 544498 - Announcement For Receipt Of Letter Of Intent \r\n\r\n",
+    "DT_TM": "2026-12-04T21:03:12.07",
+    "NEWS_DT": "2026-12-04T21:03:12.07",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "5f7c4f13-2124-4ecb-82aa-f0129d64c603.pdf",
+    "MORE": "",
+    "HEADLINE": "The Company has received a letter of intend (LOI) from Tripura Tourism Development Corporation Ltd.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/oval-projects-engineering-ltd/oval/544498/",
+    "SLONGNAME": "Oval Projects Engineering Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T21:03:12",
+    "DissemDT": "2026-12-04T21:03:12.07",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 515245,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
     "NEWSID": "0be5b7c5-02c1-4c92-9fe0-72905a1aa23b",
     "SCRIP_CD": 544189,
     "XML_NAME": "ANN_544189_0BE5B7C5-02C1-4C92-9FE0-72905A1AA23B",
@@ -18368,544 +19746,6 @@
     "DataInsDate": null,
     "AUDIO_VIDEO_FILE": null,
     "summary": "- Grasim Industries will hold analyst/institutional investor meetings as follows:  \n  • LIC – One‑on‑One meeting on 7 December 2026 (Mumbai)  \n  • Pictet Physical – One‑on‑One meeting on 9 December 2026 (Mumbai)  \n  • HDFC MF – One‑on‑One meeting (date not specified",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "5787e0bd-9e50-4ba3-8bd3-64dbbbac98c4",
-    "SCRIP_CD": 530281,
-    "XML_NAME": "ANN_530281_5787E0BD-9E50-4BA3-8BD3-64DBBBAC98C4",
-    "NEWSSUB": "Quantum Digital Vision India Ltd - 530281 - Announcement under Regulation 30 (LODR)-Resignation of Director",
-    "DT_TM": "2026-12-04T18:27:40.15",
-    "NEWS_DT": "2026-12-04T18:27:40.15",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "818a9c50-4721-4577-b076-1c7287c9f5a2.pdf",
-    "MORE": "",
-    "HEADLINE": "We are hereby submitting the Resignation letter received from Independent Director Dated 04/12/2026",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/quantum-digital-vision-india-ltd/quantdia/530281/",
-    "SLONGNAME": "Quantum Digital Vision India Ltd",
-    "AGENDA_ID": 102,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-04T18:27:40",
-    "DissemDT": "2026-12-04T18:27:40.15",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 342050,
-    "SUBCATNAME": "Resignation of Director",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "76b4659b-badc-43c1-bf41-1542a4dfb7f1",
-    "SCRIP_CD": 544908,
-    "XML_NAME": "ANN_544908_76B4659B-BADC-43C1-BF41-1542A4DFB7F1",
-    "NEWSSUB": "Dollex Agrotech Ltd - 544908 - Announcement under Regulation 30 (LODR)-Credit Rating",
-    "DT_TM": "2026-12-04T18:27:27.107",
-    "NEWS_DT": "2026-12-04T18:27:27.107",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "8e81be8f-098d-44ca-a57f-ba1f46f59baa.pdf",
-    "MORE": "",
-    "HEADLINE": "Please find the enclosed Attachment.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/dollex-agrotech-ltd/dollex/544908/",
-    "SLONGNAME": "Dollex Agrotech Ltd",
-    "AGENDA_ID": 46,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-04T18:27:27",
-    "DissemDT": "2026-12-04T18:27:27.107",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 468271,
-    "SUBCATNAME": "Credit Rating",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "",
-      "operating_profit": "9.55",
-      "total_equity": "",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 5,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Particulars": "Operating Income",
-            "Unit": "Rs. Cr.",
-            "FY 26 (Actual)": "225.16",
-            "FY 25 (Actual)": "237.43"
-          },
-          {
-            "Particulars": "PAT",
-            "Unit": "Rs. Cr.",
-            "FY 26 (Actual)": "8.41",
-            "FY 25 (Actual)": "8.28"
-          },
-          {
-            "Particulars": "PAT Margin",
-            "Unit": "(%)",
-            "FY 26 (Actual)": "3.74",
-            "FY 25 (Actual)": "3.49"
-          },
-          {
-            "Particulars": "Total Debt/Tangible Net Worth",
-            "Unit": "Times",
-            "FY 26 (Actual)": "1.34",
-            "FY 25 (Actual)": "2.61"
-          },
-          {
-            "Particulars": "PBDIT/Interest",
-            "Unit": "Times",
-            "FY 26 (Actual)": "4.68",
-            "FY 25 (Actual)": "4.90"
-          }
-        ]
-      },
-      {
-        "page": 8,
-        "table_index": 1,
-        "row_count": 25,
-        "rows": [
-          {
-            "Sr. No.": "1",
-            "Instrument / activity Name": "Listed/Proposed to be listed Bonds/Debentures/Preference Shares (all securities)",
-            "Regulator of the instrument": "SEBI"
-          },
-          {
-            "Sr. No.": "2",
-            "Instrument / activity Name": "Unlisted/Proposed to be unlisted Bonds/Debentures/ Preference share (all securities)",
-            "Regulator of the instrument": "MCA"
-          },
-          {
-            "Sr. No.": "3",
-            "Instrument / activity Name": "Listed PTCs / Securitisation Notes (originated by entities regulated by RBI)1 6",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "4",
-            "Instrument / activity Name": "Listed PTCs / Securitisation Notes (originated by entities not regulated by RBI)1",
-            "Regulator of the instrument": "SEBI"
-          },
-          {
-            "Sr. No.": "5",
-            "Instrument / activity Name": "Unlisted PTCs / Securitisation Notes (originated by entities regulated by RBI)1",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "6",
-            "Instrument / activity Name": "Listed Commercial Paper and NCDs with original maturity less than 1 year",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "7",
-            "Instrument / activity Name": "Unlisted Commercial Paper and NCDs with original maturity less than 1 year",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "8",
-            "Instrument / activity Name": "Loan Facilities (Fund/Non-Fund Based) from Bank / NBFCs/ NHB/ FIs 2",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "9",
-            "Instrument / activity Name": "External Commercial Borrowings and other similar borrowings",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "10",
-            "Instrument / activity Name": "Certificates of Deposit",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "11 a",
-            "Instrument / activity Name": "Fixed Deposits raised by NBFCs, HFCs, FIs",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "11 b",
-            "Instrument / activity Name": "Fixed Deposits raised by Banks 7",
-            "Regulator of the instrument": "+"
-          },
-          {
-            "Sr. No.": "12",
-            "Instrument / activity Name": "Fixed Deposits raised by corporates other than NBFCs, Banks, HFCs, FIs",
-            "Regulator of the instrument": "MCA"
-          },
-          {
-            "Sr. No.": "13",
-            "Instrument / activity Name": "Inter Corporate Deposits/Loans extended by Corporates",
-            "Regulator of the instrument": "MCA"
-          },
-          {
-            "Sr. No.": "14",
-            "Instrument / activity Name": "Borrowing programme 3",
-            "Regulator of the instrument": "-"
-          },
-          {
-            "Sr. No.": "15",
-            "Instrument / activity Name": "Issuer Ratings 4",
-            "Regulator of the instrument": "-"
-          },
-          {
-            "Sr. No.": "16",
-            "Instrument / activity Name": "Credit Ratings for Capital Protection Oriented Schemes (by Mutal Funds and AIFs)",
-            "Regulator of the instrument": "SEBI"
-          },
-          {
-            "Sr. No.": "17",
-            "Instrument / activity Name": "Credit quality ratings (CQRs) for Mutual Fund Schemes and Schemes of AIFs",
-            "Regulator of the instrument": "SEBI"
-          },
-          {
-            "Sr. No.": "18",
-            "Instrument / activity Name": "Listed Security Receipts 6",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "19",
-            "Instrument / activity Name": "Unlisted Security Receipts",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "20",
-            "Instrument / activity Name": "Independent Credit Evaluation (ICE)",
-            "Regulator of the instrument": "RBI"
-          },
-          {
-            "Sr. No.": "21",
-            "Instrument / activity Name": "Expected Loss Ratings (For Loan Facilities [Fund/Non-Fund based] from Banks/NBFCs/NHB/FIs) 7",
-            "Regulator of the instrument": "+"
-          },
-          {
-            "Sr. No.": "22",
-            "Instrument / activity Name": "Expected Loss Ratings (Listed / Proposed to be listed Bonds / Debentures / Preference Shares (all securities))",
-            "Regulator of the instrument": "SEBI"
-          },
-          {
-            "Sr. No.": "23",
-            "Instrument / activity Name": "Expected Loss Ratings (Unlisted / Proposed to be unlisted Bonds/ Debentures / Preference Shares (all securities))",
-            "Regulator of the instrument": "MCA"
-          },
-          {
-            "Sr. No.": "24",
-            "Instrument / activity Name": "Unlisted PTCs / Securitisation Notes (originated by entities not regulated by RBI) 1",
-            "Regulator of the instrument": "Investor-side Regulator such as IRDAI, PFRDA 5"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "1f3c1126-0954-41bb-b597-9ce93803be0e",
-    "SCRIP_CD": 540385,
-    "XML_NAME": "ANN_540385_1F3C1126-0954-41BB-B597-9CE93803BE0E",
-    "NEWSSUB": "Vedic Ayurveda Ltd - 540385 - Announcement Regarding Receipt Of Loan Licence To Manufacture For Sale Of Ayurvedic, Siddha, Sowa-Rigpa And Unani Drugs And Certificate Of Good Manufacturing Practice (GMP)",
-    "DT_TM": "2026-12-04T18:26:56.653",
-    "NEWS_DT": "2026-12-04T18:26:56.653",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "52618129-2ca3-42b9-9fa0-85dfbd271b7c.pdf",
-    "MORE": "The Company has received the Loan Licence to Manufacture for Sale of Ayurvedic, Siddha, Sowa-Rigpa and Unani Drugs in Form 25E, dated 30th November 2026, along with the Certificate of Good Manufacturing Practice (GMP) in Form 26E-1, dated 30th November 2026, valid for a period of five years, from the competent licensing authority.",
-    "HEADLINE": "The Company has received the Loan Licence to Manufacture for Sale of Ayurvedic, Siddha, Sowa-Rigpa and Unani Drugs in Form 25E, dated 30th November 2026, along with the Certificate of Good ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/vedic-ayurveda-ltd/vedic/540385/",
-    "SLONGNAME": "Vedic Ayurveda Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-04T18:26:56",
-    "DissemDT": "2026-12-04T18:26:56.653",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 191922,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "e2327b2c-85a7-4aee-84b2-cd3b5e8a50f0",
-    "SCRIP_CD": 544732,
-    "XML_NAME": "ANN_544732_E2327B2C-85A7-4AEE-84B2-CD3B5E8A50F0",
-    "NEWSSUB": "Innovision Ltd - 544732 - Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
-    "DT_TM": "2026-12-04T18:25:59.65",
-    "NEWS_DT": "2026-12-04T18:25:59.65",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "91b397e0-19cd-48c5-b27e-82e9472be515.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation regarding Postal Ballot Notice",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/innovision-ltd/innovision/544732/",
-    "SLONGNAME": "Innovision Ltd",
-    "AGENDA_ID": 34,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-04T18:25:59",
-    "DissemDT": "2026-12-04T18:25:59.65",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 319556,
-    "SUBCATNAME": "Postal Ballot",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "5924b909-d294-4ed2-bb4a-d2c4e3ab6df9",
-    "SCRIP_CD": 532633,
-    "XML_NAME": "ANN_532633_5924B909-D294-4ED2-BB4A-D2C4E3AB6DF9",
-    "NEWSSUB": "Alldigi Tech Ltd - 532633 - Intimation Of Record Date",
-    "DT_TM": "2026-12-04T18:25:29.35",
-    "NEWS_DT": "2026-12-04T18:25:29.35",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "5a0fc847-cc11-4731-847e-f6ed36b4cf51.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation of Record Date for Buy-back",
-    "CATEGORYNAME": "Corp. Action",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/alldigi-tech-ltd/alldigi/532633/",
-    "SLONGNAME": "Alldigi Tech Ltd",
-    "AGENDA_ID": 36,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-04T18:25:29",
-    "DissemDT": "2026-12-04T18:25:29.35",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 313719,
-    "SUBCATNAME": "Record Date",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "face_value": "10",
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "e879f54e-8090-4ef1-bdff-404bd5482608",
-    "SCRIP_CD": 500252,
-    "XML_NAME": "ANN_500252_E879F54E-8090-4EF1-BDFF-404BD5482608",
-    "NEWSSUB": "LMW Ltd - 500252 - Announcement under Regulation 30 (LODR)-Change in Management",
-    "DT_TM": "2026-12-04T18:25:17.533",
-    "NEWS_DT": "2026-12-04T18:25:17.533",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "49830c21-04cf-4ecb-8d76-1c9a94e16297.pdf",
-    "MORE": "",
-    "HEADLINE": "Please find enclosed the intimation of change in Senior Management Personnel(SMP) of the Company under Regulation 30 of SEBI(LODR) Regulations, 2015.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/lmw-ltd/lmw/500252/",
-    "SLONGNAME": "LMW Ltd",
-    "AGENDA_ID": 124,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-04T18:25:17",
-    "DissemDT": "2026-12-04T18:25:17.533",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1377096,
-    "SUBCATNAME": "Change in Management",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "5130763d-28ef-48a7-ae9d-2d48f541cbb6",
-    "SCRIP_CD": 543534,
-    "XML_NAME": "ANN_543534_5130763D-28EF-48A7-AE9D-2D48F541CBB6",
-    "NEWSSUB": "Aether Industries Ltd - 543534 - Intimation Of Execution Of JV Agreement Cum Joint Press Release",
-    "DT_TM": "2026-12-04T18:24:58.447",
-    "NEWS_DT": "2026-12-04T18:24:58.447",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "466ebd38-01cb-4197-9a10-443e9b2e5fbf.pdf",
-    "MORE": "In accordance with Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015, read with the applicable SEBI Circulars, we hereby inform you about the execution of a Joint Venture Agreement along with the Press Release, as annexed.",
-    "HEADLINE": "In accordance with Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015, read with the applicable SEBI Circulars, we hereby inform you about the ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/aether-industries-ltd/aether/543534/",
-    "SLONGNAME": "Aether Industries Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-04T18:24:58",
-    "DissemDT": "2026-12-04T18:24:58.447",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 2588009,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "in Billions"
-    },
-    "financial_tables": [
-      {
-        "page": 2,
-        "table_index": 0,
-        "row_count": 6,
-        "rows": [
-          {
-            "Sr. No.": "1",
-            "Particulars": "Name of the parties to the agreement / joint venture",
-            "Details": "Aether Industries Limited (the Company) and BASF Nederland B.V. (BASF), a BASF group company."
-          },
-          {
-            "Sr. No.": "2",
-            "Particulars": "Purpose / objects and effects of the joint venture",
-            "Details": "Formation of a joint venture company in India to manufacture light stabilizers. The additional capacity in India will complement BASF’s existing production in Europe and will serve the Indian and Asian markets. The arrangement expands the Company’s existing specialty-chemicals manufacturing business."
-          },
-          {
-            "Sr. No.": "3",
-            "Particulars": "Industry / area of business of the joint venture",
-            "Details": "Manufacture of specialty chemicals — light stabilizers, with an initial focus on hindered amine light stabilizers (HALS) used in plastics to protect them from harmful UV radiation and the resulting degradation."
-          },
-          {
-            "Sr. No.": "4",
-            "Particulars": "Site / Location",
-            "Details": "The to-be incorporated joint-venture company will set up its manufacturing plant at the Company’s “Magnum Site (Site 5)”, Plot No. 14+15, GIDC Panoli, Dist. Bharuch-394115, Gujarat, India."
-          },
-          {
-            "Sr. No.": "5",
-            "Particulars": "Shareholding in the joint venture",
-            "Details": "The shareholding in the proposed JV Co. shall be as mentioned below: Aether Industries Limited: 50.10% (majority) BASF Nederland B.V.: 49.90%"
-          },
-          {
-            "Sr. No.": "6",
-            "Particulars": "Nature of consideration",
-            "Details": "Both the parties, BASF Nederland B.V. & the Company will contribute cash by way of subscription to the equity share capital of the"
-          }
-        ]
-      },
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr. No.": "",
-            "Particulars": "",
-            "Details": "proposed joint venture company in proportion to the above shareholding;"
-          },
-          {
-            "Sr. No.": "7",
-            "Particulars": "Cost / size of investment",
-            "Details": "To be decided once the JV Co. is incorporated."
-          },
-          {
-            "Sr. No.": "8",
-            "Particulars": "Significant terms and conditions to the Joint Venture Agreement",
-            "Details": "• The JV Co. will be incorporated in India, at the Magnum Site (Site 5) of Aether Industries Limited, with capital contribution to be done as per the ratios provided above. The land on which the JV Co. will commission the plants, will be sub-let by Aether Industries, as per the provisions applicable. • The JV Co. will manufacture HALS to be supplied via BASF and its affiliates, in India & globally. • The technology and other IP and Trademarks for the manufacturing of the HALS, will be licensed by BASF to the JV Co. • Aether Industries, with its technological excellencies, will act as the EPC Contractor plus the Site Services Provider to the JV Co. • BASF shall also be supplying the critical Raw Materials, needed for the manufacturing of HALS, to the JV Co."
-          },
-          {
-            "Sr. No.": "9",
-            "Particulars": "Whether the transaction is a related-party transaction; whether promoter / promoter group / group companies have any interest",
-            "Details": "No. BASF is not a related party of the Company, and none of the promoter / promoter group / directors / key managerial personnel is related to BASF or interested in the transaction."
-          },
-          {
-            "Sr. No.": "10",
-            "Particulars": "Governance",
-            "Details": "Equal board representation with customary reserved/affirmative matters."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "e1a65b06-ab12-46d3-9e63-80a8a1faccf1",
-    "SCRIP_CD": 503031,
-    "XML_NAME": "ANN_503031_E1A65B06-AB12-46D3-9E63-80A8A1FACCF1",
-    "NEWSSUB": "Peninsula Land Ltd - 503031 - Announcement under Regulation 30 (LODR)-Resignation of Director",
-    "DT_TM": "2026-12-04T18:24:22.803",
-    "NEWS_DT": "2026-12-04T18:24:22.803",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "e6d5854d-69ae-49ad-b867-3236d525247a.pdf",
-    "MORE": "Peninsula Land Limited hereby submits that pursuant to Regulation 30 of the SEBI Listing Regulations read with Para A of Part A of Schedule III, Mr. Pawan Swamy (DIN: 03511996) has tendered his resignation from the position of Independent Director of Peninsula Land Limited and its material subsidiaries.",
-    "HEADLINE": "Peninsula Land Limited hereby submits that pursuant to Regulation 30 of the SEBI Listing Regulations read with Para A of Part A of Schedule III, Mr. Pawan Swamy (DIN: 03511996) has tendered ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/peninsula-land-ltd/peninland/503031/",
-    "SLONGNAME": "Peninsula Land Ltd",
-    "AGENDA_ID": 102,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-04T18:24:22",
-    "DissemDT": "2026-12-04T18:24:22.803",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1264094,
-    "SUBCATNAME": "Resignation of Director",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
   }
