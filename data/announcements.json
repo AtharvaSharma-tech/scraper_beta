@@ -1,5 +1,2457 @@
 [
   {
+    "NEWSID": "8bd13d36-fe90-405d-837c-2f162eb5b501",
+    "SCRIP_CD": 544853,
+    "XML_NAME": "ANN_544853_8BD13D36-FE90-405D-837C-2F162EB5B501",
+    "NEWSSUB": "Juniper Green Energy Ltd - 544853 - Announcement under Regulation 30 (LODR)-Credit Rating",
+    "DT_TM": "2026-12-04T22:12:24.903",
+    "NEWS_DT": "2026-12-04T22:12:24.903",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "97041ae0-adcb-4cdc-9e19-2c217fff9569.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation of Credit Rating assigned to the Subsidiary",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/juniper-green-energy-ltd/jnpr/544853/",
+    "SLONGNAME": "Juniper Green Energy Ltd",
+    "AGENDA_ID": 46,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T22:12:24",
+    "DissemDT": "2026-12-04T22:12:24.903",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 869553,
+    "SUBCATNAME": "Credit Rating",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "df4126d3-9fbb-417a-aa6f-6b5d139245aa",
+    "SCRIP_CD": 500520,
+    "XML_NAME": "ANN_500520_DF4126D3-9FBB-417A-AA6F-6B5D139245AA",
+    "NEWSSUB": "Mahindra & Mahindra Ltd - 500520 - Transfer Of Equity Shares By Mahindra & Mahindra Employees' Stock Option Trust To The Stock Option Grantees",
+    "DT_TM": "2026-12-04T22:11:16.56",
+    "NEWS_DT": "2026-12-04T22:11:16.56",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "94b95980-73a1-4ec9-812b-a5c3a1f78d79.pdf",
+    "MORE": "",
+    "HEADLINE": "Please refer enclosed file",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/mahindra--mahindra-ltd/mm/500520/",
+    "SLONGNAME": "Mahindra & Mahindra Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T22:11:16",
+    "DissemDT": "2026-12-04T22:11:16.56",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 837237,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 39,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Name": "Gulab Neware",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "2",
+            "Name": "Sunil Girnare",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "3",
+            "Name": "Prasanna Khiradkar",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "4",
+            "Name": "Rajesh Lapkale",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "5",
+            "Name": "Naresh Krupan",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "6",
+            "Name": "Bhalchandra Pradhan",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "7",
+            "Name": "Manoj Deshpande",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "8",
+            "Name": "Suresh Waghmare",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "9",
+            "Name": "Namdeo Zoting",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "10",
+            "Name": "Martand Maturkar",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "11",
+            "Name": "Sanjay Wekhande",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "12",
+            "Name": "Dinesh Kurve",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "13",
+            "Name": "Manoj Dhanvij",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "14",
+            "Name": "Yogendra Junghare",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "15",
+            "Name": "Mahendra Butte",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "16",
+            "Name": "Rajendra Pardhi",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "17",
+            "Name": "Dilip Zope",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "18",
+            "Name": "Subhash Mohurle",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "19",
+            "Name": "Pramod Jaisingpure",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "20",
+            "Name": "Pradeep Bute",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "21",
+            "Name": "Gulab Kachore",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "22",
+            "Name": "Mohan Pawade",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "23",
+            "Name": "Ganesh Balapure",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "24",
+            "Name": "Neharu Barai",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "25",
+            "Name": "Niraj Agrawal",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "26",
+            "Name": "Sk Qureshi",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "27",
+            "Name": "Chetan Misar",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "28",
+            "Name": "Pramod Lohakare",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "29",
+            "Name": "Vinod Hande",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "30",
+            "Name": "Sanjaykumar Gupta",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "31",
+            "Name": "Arun Rangari",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "32",
+            "Name": "Ganesh Lambat",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "33",
+            "Name": "Naquib Ansari",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "34",
+            "Name": "Liladhar Zile",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "35",
+            "Name": "Mahendra Chandekar",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "36",
+            "Name": "Vijay Malasane",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "37",
+            "Name": "Benedic Anthony",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "38",
+            "Name": "Anil Meshram",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "39",
+            "Name": "Sanjay Moon",
+            "Total no. of Equity Shares": "7"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "table_index": 0,
+        "row_count": 43,
+        "rows": [
+          {
+            "Sr. No.": "40",
+            "Name": "Manoj Larokar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "41",
+            "Name": "Krishana Khodre",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "42",
+            "Name": "Kishor Girpunje",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "43",
+            "Name": "Arvind Khobragade",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "44",
+            "Name": "Shantanu Meshram",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "45",
+            "Name": "Gajanan Lad",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "46",
+            "Name": "Dipak Dhamnekar",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "47",
+            "Name": "Hemant Dhanu",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "48",
+            "Name": "Sandip Dalvi",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "49",
+            "Name": "Vijaybahadur Yadav",
+            "Total no. of Equity Shares": "10"
+          },
+          {
+            "Sr. No.": "50",
+            "Name": "Santosh Chavan",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "51",
+            "Name": "Manoj Malgundkar",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "52",
+            "Name": "John Tuscano",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "53",
+            "Name": "Sanjay Manjrekar",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "54",
+            "Name": "Vinayak Karande",
+            "Total no. of Equity Shares": "10"
+          },
+          {
+            "Sr. No.": "55",
+            "Name": "Anant Kesarkar",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "56",
+            "Name": "Tushar Meher",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "57",
+            "Name": "Sunil Lad",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "58",
+            "Name": "Laoo Devrukhkar",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "59",
+            "Name": "Suresh Sawant",
+            "Total no. of Equity Shares": "10"
+          },
+          {
+            "Sr. No.": "60",
+            "Name": "Pradeep Naik",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "61",
+            "Name": "Rajendraprasad Sharma",
+            "Total no. of Equity Shares": "10"
+          },
+          {
+            "Sr. No.": "62",
+            "Name": "Subodh Kelaskar",
+            "Total no. of Equity Shares": "10"
+          },
+          {
+            "Sr. No.": "63",
+            "Name": "Ravindra Kanse",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "64",
+            "Name": "Sanjay Pawar",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "65",
+            "Name": "Unnikrishnan K",
+            "Total no. of Equity Shares": "10"
+          },
+          {
+            "Sr. No.": "66",
+            "Name": "Arun Kokane",
+            "Total no. of Equity Shares": "10"
+          },
+          {
+            "Sr. No.": "67",
+            "Name": "Khandu Rokade",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "68",
+            "Name": "Rajendra Dhamdhere",
+            "Total no. of Equity Shares": "10"
+          },
+          {
+            "Sr. No.": "69",
+            "Name": "Ramkisan Matale",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "70",
+            "Name": "Sandeep Waghmare",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "71",
+            "Name": "Atish Rathod",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "72",
+            "Name": "Vikrant Kapse",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "73",
+            "Name": "Nitin Maindalkar",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "74",
+            "Name": "Pradip Malamkar",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "75",
+            "Name": "Pramod Kolhe",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "76",
+            "Name": "Mukesh Pache",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "77",
+            "Name": "Rahul Ramteke",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "78",
+            "Name": "Yatin Shelare",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "79",
+            "Name": "Harshal Dhole",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "80",
+            "Name": "Sunil Tembhare",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "81",
+            "Name": "Krishna Hedaoo",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "82",
+            "Name": "Chintaman Khadse",
+            "Total no. of Equity Shares": "7"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "table_index": 0,
+        "row_count": 43,
+        "rows": [
+          {
+            "Sr. No.": "83",
+            "Name": "Samir Koparkar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "84",
+            "Name": "Anil Chaware",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "85",
+            "Name": "Jayant Bhagvat",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "86",
+            "Name": "Pramod Gulhane",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "87",
+            "Name": "Prakash Dhanorkar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "88",
+            "Name": "Arvind Gode",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "89",
+            "Name": "Hemant Bhandekar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "90",
+            "Name": "Chandrakant Dumare",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "91",
+            "Name": "Anil Wagh",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "92",
+            "Name": "Dilip Mahale",
+            "Total no. of Equity Shares": "9"
+          },
+          {
+            "Sr. No.": "93",
+            "Name": "Vivek Bopardikar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "94",
+            "Name": "Sujit Ghule",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "95",
+            "Name": "Shivaji Garudi",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "96",
+            "Name": "Sunil Kale",
+            "Total no. of Equity Shares": "866"
+          },
+          {
+            "Sr. No.": "97",
+            "Name": "K B Merulingkar",
+            "Total no. of Equity Shares": "581"
+          },
+          {
+            "Sr. No.": "98",
+            "Name": "Kashinath Vaishnav",
+            "Total no. of Equity Shares": "100"
+          },
+          {
+            "Sr. No.": "99",
+            "Name": "Rita Dmello",
+            "Total no. of Equity Shares": "586"
+          },
+          {
+            "Sr. No.": "100",
+            "Name": "Pravin Shete",
+            "Total no. of Equity Shares": "131"
+          },
+          {
+            "Sr. No.": "101",
+            "Name": "Sadashiv Wagle",
+            "Total no. of Equity Shares": "1280"
+          },
+          {
+            "Sr. No.": "102",
+            "Name": "B C Pawar",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "103",
+            "Name": "Jagdish Soni",
+            "Total no. of Equity Shares": "300"
+          },
+          {
+            "Sr. No.": "104",
+            "Name": "Sachin Arolkar",
+            "Total no. of Equity Shares": "2356"
+          },
+          {
+            "Sr. No.": "105",
+            "Name": "Rahul Mahajan",
+            "Total no. of Equity Shares": "47"
+          },
+          {
+            "Sr. No.": "106",
+            "Name": "V P Narvekar",
+            "Total no. of Equity Shares": "1075"
+          },
+          {
+            "Sr. No.": "107",
+            "Name": "Mahendra Apte",
+            "Total no. of Equity Shares": "200"
+          },
+          {
+            "Sr. No.": "108",
+            "Name": "Tushar Patil",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "109",
+            "Name": "S.D. Dalvi",
+            "Total no. of Equity Shares": "175"
+          },
+          {
+            "Sr. No.": "110",
+            "Name": "Prashant Bhagwat",
+            "Total no. of Equity Shares": "298"
+          },
+          {
+            "Sr. No.": "111",
+            "Name": "Tushar Kulkarni",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "112",
+            "Name": "Nilesh Diwadkar",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "113",
+            "Name": "Rajesh Jejurikar",
+            "Total no. of Equity Shares": "19117"
+          },
+          {
+            "Sr. No.": "114",
+            "Name": "Hemant Sikka",
+            "Total no. of Equity Shares": "4236"
+          },
+          {
+            "Sr. No.": "115",
+            "Name": "Anil Mahendrakar",
+            "Total no. of Equity Shares": "120"
+          },
+          {
+            "Sr. No.": "116",
+            "Name": "Rohit Bhatia",
+            "Total no. of Equity Shares": "1127"
+          },
+          {
+            "Sr. No.": "117",
+            "Name": "Pradeep Kulkarni",
+            "Total no. of Equity Shares": "47"
+          },
+          {
+            "Sr. No.": "118",
+            "Name": "Vivek Korkalai",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "119",
+            "Name": "Sanjoy Gupta",
+            "Total no. of Equity Shares": "2314"
+          },
+          {
+            "Sr. No.": "120",
+            "Name": "Mukund Paranjape",
+            "Total no. of Equity Shares": "50"
+          },
+          {
+            "Sr. No.": "121",
+            "Name": "Rajkumar Bhagate",
+            "Total no. of Equity Shares": "224"
+          },
+          {
+            "Sr. No.": "122",
+            "Name": "Vishnu Patade",
+            "Total no. of Equity Shares": "1500"
+          },
+          {
+            "Sr. No.": "123",
+            "Name": "Bharat Bhole",
+            "Total no. of Equity Shares": "170"
+          },
+          {
+            "Sr. No.": "124",
+            "Name": "Basant Bhansali",
+            "Total no. of Equity Shares": "461"
+          },
+          {
+            "Sr. No.": "125",
+            "Name": "V Jose Ebenezer",
+            "Total no. of Equity Shares": "766"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 42,
+        "rows": [
+          {
+            "Sr. No.": "126",
+            "Name": "Deependra Joshi",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "127",
+            "Name": "Yogesh Pant",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "128",
+            "Name": "Krishnendu Chakraborty",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "129",
+            "Name": "Ashish Kundra",
+            "Total no. of Equity Shares": "619"
+          },
+          {
+            "Sr. No.": "130",
+            "Name": "Rajeev Goyal",
+            "Total no. of Equity Shares": "4133"
+          },
+          {
+            "Sr. No.": "131",
+            "Name": "Amol Moharir",
+            "Total no. of Equity Shares": "198"
+          },
+          {
+            "Sr. No.": "132",
+            "Name": "Sandeep Joshi",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "133",
+            "Name": "Vikas Deshmukh",
+            "Total no. of Equity Shares": "257"
+          },
+          {
+            "Sr. No.": "134",
+            "Name": "Amresh Kumar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "135",
+            "Name": "R Siva Subramanian",
+            "Total no. of Equity Shares": "250"
+          },
+          {
+            "Sr. No.": "136",
+            "Name": "Sunil Gursahani",
+            "Total no. of Equity Shares": "252"
+          },
+          {
+            "Sr. No.": "137",
+            "Name": "Deepak Sinha",
+            "Total no. of Equity Shares": "173"
+          },
+          {
+            "Sr. No.": "138",
+            "Name": "Aniket Junnare",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "139",
+            "Name": "Rakesh Mane",
+            "Total no. of Equity Shares": "67"
+          },
+          {
+            "Sr. No.": "140",
+            "Name": "Swarup Mahajan",
+            "Total no. of Equity Shares": "50"
+          },
+          {
+            "Sr. No.": "141",
+            "Name": "Brijesh Naik",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "142",
+            "Name": "Ruzbeh Irani",
+            "Total no. of Equity Shares": "693"
+          },
+          {
+            "Sr. No.": "143",
+            "Name": "Sanjay Patel",
+            "Total no. of Equity Shares": "293"
+          },
+          {
+            "Sr. No.": "144",
+            "Name": "Pralhad Nanavare",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "145",
+            "Name": "Gokul Nikam",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "146",
+            "Name": "Pradyumna Sahoo",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "147",
+            "Name": "Rajesh Tijare",
+            "Total no. of Equity Shares": "52"
+          },
+          {
+            "Sr. No.": "148",
+            "Name": "Ekta Shinde",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "149",
+            "Name": "Kannan S",
+            "Total no. of Equity Shares": "100"
+          },
+          {
+            "Sr. No.": "150",
+            "Name": "Jignesh Gharte",
+            "Total no. of Equity Shares": "60"
+          },
+          {
+            "Sr. No.": "151",
+            "Name": "Tarakarama Pavana Kumar Padullaparti",
+            "Total no. of Equity Shares": "1413"
+          },
+          {
+            "Sr. No.": "152",
+            "Name": "Anand Govilkar",
+            "Total no. of Equity Shares": "35"
+          },
+          {
+            "Sr. No.": "153",
+            "Name": "Nilesh Mahatme",
+            "Total no. of Equity Shares": "42"
+          },
+          {
+            "Sr. No.": "154",
+            "Name": "Harish Kumar Gupta",
+            "Total no. of Equity Shares": "390"
+          },
+          {
+            "Sr. No.": "155",
+            "Name": "Vivek Saxena",
+            "Total no. of Equity Shares": "244"
+          },
+          {
+            "Sr. No.": "156",
+            "Name": "Sanjay Nadkarni",
+            "Total no. of Equity Shares": "538"
+          },
+          {
+            "Sr. No.": "157",
+            "Name": "Pradip Arote",
+            "Total no. of Equity Shares": "57"
+          },
+          {
+            "Sr. No.": "158",
+            "Name": "Shantaram Chhabu Sonar",
+            "Total no. of Equity Shares": "64"
+          },
+          {
+            "Sr. No.": "159",
+            "Name": "Ritesh Shah",
+            "Total no. of Equity Shares": "748"
+          },
+          {
+            "Sr. No.": "160",
+            "Name": "Sadanand Bhosale",
+            "Total no. of Equity Shares": "324"
+          },
+          {
+            "Sr. No.": "161",
+            "Name": "Cecil Phillips",
+            "Total no. of Equity Shares": "35"
+          },
+          {
+            "Sr. No.": "162",
+            "Name": "Dinesh Redkar",
+            "Total no. of Equity Shares": "10"
+          },
+          {
+            "Sr. No.": "163",
+            "Name": "Sanjay Appa Gaigawale",
+            "Total no. of Equity Shares": "428"
+          },
+          {
+            "Sr. No.": "164",
+            "Name": "Kundan Takale",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "165",
+            "Name": "Anand Singh",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "166",
+            "Name": "Satendra Rawat",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "167",
+            "Name": "Suraj Bhardwaj",
+            "Total no. of Equity Shares": "5"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "table_index": 0,
+        "row_count": 43,
+        "rows": [
+          {
+            "Sr. No.": "168",
+            "Name": "Sukhdev Negi",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "169",
+            "Name": "Kewal Singh",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "170",
+            "Name": "Pankaj Kumar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "171",
+            "Name": "Dhanveer Singh",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "172",
+            "Name": "Sukhjinder Singh",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "173",
+            "Name": "Pitambar .",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "174",
+            "Name": "Bhairavnath Shingade",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "175",
+            "Name": "Punit Bhoir",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "176",
+            "Name": "Shishir Shivalkar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "177",
+            "Name": "Nasar Shaikh",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "178",
+            "Name": "Ramkishan Devasi",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "179",
+            "Name": "Ramesh Ahire",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "180",
+            "Name": "Khanderao Zankar",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "181",
+            "Name": "Jagdish Shardul",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "182",
+            "Name": "Anil Jagtap",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "183",
+            "Name": "Anil Indulkar",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "184",
+            "Name": "Arun Dhisale",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "185",
+            "Name": "Rambhau Satalkar",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "186",
+            "Name": "Ramesh Kesarkar",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "187",
+            "Name": "Sadanand Kakade",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "188",
+            "Name": "Bharat Angane",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "189",
+            "Name": "Rohidas Choudhari",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "190",
+            "Name": "Sunil Yadav",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "191",
+            "Name": "Sanjay Zagade",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "192",
+            "Name": "Tushar Thorat",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "193",
+            "Name": "G Krishna Goud",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "194",
+            "Name": "B Yadagiri",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "195",
+            "Name": "B Venkataiah",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "196",
+            "Name": "Ravindra Gawade",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "197",
+            "Name": "Vikram Khamkar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "198",
+            "Name": "Ritesh Adhikari",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "199",
+            "Name": "Kishor Gehlot",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "200",
+            "Name": "Prathamesh Somle",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "201",
+            "Name": "Harshal Shinde",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "202",
+            "Name": "Vaibhav Badabe",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "203",
+            "Name": "Jayesh Palav",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "204",
+            "Name": "Ravindra Khot",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "205",
+            "Name": "Ganesh Pawar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "206",
+            "Name": "Vikas Patil",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "207",
+            "Name": "Sharad Gelye",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "208",
+            "Name": "Anjaiah M",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "209",
+            "Name": ". Dulaiah",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "210",
+            "Name": "Vinod Lokhande",
+            "Total no. of Equity Shares": "11"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 43,
+        "rows": [
+          {
+            "Sr. No.": "211",
+            "Name": "Sandip Yadav",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "212",
+            "Name": "Ajay Sharma",
+            "Total no. of Equity Shares": "155"
+          },
+          {
+            "Sr. No.": "213",
+            "Name": "Yogesh Soman",
+            "Total no. of Equity Shares": "27"
+          },
+          {
+            "Sr. No.": "214",
+            "Name": "Parikshit Rokde",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "215",
+            "Name": "Sandip Jagtap",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "216",
+            "Name": "Prabhakaran P",
+            "Total no. of Equity Shares": "72"
+          },
+          {
+            "Sr. No.": "217",
+            "Name": "Santhanam Surendran",
+            "Total no. of Equity Shares": "82"
+          },
+          {
+            "Sr. No.": "218",
+            "Name": "Vishwanath Barge",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "219",
+            "Name": "Sunil Kumar Yadav",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "220",
+            "Name": "G Magendran",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "221",
+            "Name": "Prashant Joshi",
+            "Total no. of Equity Shares": "27"
+          },
+          {
+            "Sr. No.": "222",
+            "Name": "Rajesh Rawool",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "223",
+            "Name": "Shriprakash Shukla",
+            "Total no. of Equity Shares": "5204"
+          },
+          {
+            "Sr. No.": "224",
+            "Name": "Paresh Vanmali",
+            "Total no. of Equity Shares": "150"
+          },
+          {
+            "Sr. No.": "225",
+            "Name": "Gurpreet Singh",
+            "Total no. of Equity Shares": "78"
+          },
+          {
+            "Sr. No.": "226",
+            "Name": "Brinelle Monteiro",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "227",
+            "Name": "Mahendra Shewale",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "228",
+            "Name": "Venkata Ramana Rao B.",
+            "Total no. of Equity Shares": "70"
+          },
+          {
+            "Sr. No.": "229",
+            "Name": "Satyavir Singh",
+            "Total no. of Equity Shares": "647"
+          },
+          {
+            "Sr. No.": "230",
+            "Name": "Mangesh Mahadik",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "231",
+            "Name": "Dushyant Tomar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "232",
+            "Name": "Devendra Gandhi",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "233",
+            "Name": "Jatinder Gupta",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "234",
+            "Name": "Ashutosh Vidwans",
+            "Total no. of Equity Shares": "250"
+          },
+          {
+            "Sr. No.": "235",
+            "Name": "Poonam Kadam",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "236",
+            "Name": "Santosh Jadhav",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "237",
+            "Name": "Prasanna C.P",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "238",
+            "Name": "Rishi Shrivastava",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "239",
+            "Name": "Desh Raj",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "240",
+            "Name": "Sangeetha R T",
+            "Total no. of Equity Shares": "544"
+          },
+          {
+            "Sr. No.": "241",
+            "Name": "Kiran Kasar",
+            "Total no. of Equity Shares": "138"
+          },
+          {
+            "Sr. No.": "242",
+            "Name": "Ashwani Singh",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "243",
+            "Name": "Mehul Tumdi",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "244",
+            "Name": "Harmeet Singh",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "245",
+            "Name": "Ajay Nand",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "246",
+            "Name": "Harman .",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "247",
+            "Name": "Khushdeep Singh",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "248",
+            "Name": "Darshan Singh",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "249",
+            "Name": "Mohan Singh",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "250",
+            "Name": "Gurpreet Singh",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "251",
+            "Name": "Amit Kumar",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "252",
+            "Name": "Kuldeep Singh",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "253",
+            "Name": "Devi Duvedi",
+            "Total no. of Equity Shares": "7"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 0,
+        "row_count": 43,
+        "rows": [
+          {
+            "Sr. No.": "254",
+            "Name": "Raj Pal",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "255",
+            "Name": "Naresh Kumar",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "256",
+            "Name": "Sukhdev Raj",
+            "Total no. of Equity Shares": "7"
+          },
+          {
+            "Sr. No.": "257",
+            "Name": "Mohan Singh",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "258",
+            "Name": "Mani Ram",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "259",
+            "Name": "Gourav Sharma",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "260",
+            "Name": "Roki .",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "261",
+            "Name": "Sakthi Arunagrisamy",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "262",
+            "Name": "Jayshankar Prasad",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "263",
+            "Name": "Raman Kumar",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "264",
+            "Name": ". Rahul",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "265",
+            "Name": "Gyan Prakash Singh",
+            "Total no. of Equity Shares": "27"
+          },
+          {
+            "Sr. No.": "266",
+            "Name": "Kumaravel Jayabalan",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "267",
+            "Name": "Harminder Hundal",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "268",
+            "Name": "S Magesh",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "269",
+            "Name": "Aravind Appi",
+            "Total no. of Equity Shares": "425"
+          },
+          {
+            "Sr. No.": "270",
+            "Name": "Nitish Gupta",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "271",
+            "Name": "Sanjiv Kumar",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "272",
+            "Name": "Rohit Kumar",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "273",
+            "Name": "Sandip Bagwe",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "274",
+            "Name": "Karambir Singh",
+            "Total no. of Equity Shares": "100"
+          },
+          {
+            "Sr. No.": "275",
+            "Name": "Parmjeet Singh",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "276",
+            "Name": "Angrej Kumar",
+            "Total no. of Equity Shares": "2"
+          },
+          {
+            "Sr. No.": "277",
+            "Name": "Komal Rani",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "278",
+            "Name": "Harvinder Singh",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "279",
+            "Name": "Shivin Tikoo",
+            "Total no. of Equity Shares": "265"
+          },
+          {
+            "Sr. No.": "280",
+            "Name": "Trunal Pagdhare",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "281",
+            "Name": "Vaibhav Kadam",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "282",
+            "Name": "Sagar Kochale",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "283",
+            "Name": "Abhishek Katkar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "284",
+            "Name": "Ubedulla Solkar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "285",
+            "Name": "Shakti Chauhan",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "286",
+            "Name": "Harshad Panchal",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "287",
+            "Name": "Abaso Aldar",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "288",
+            "Name": "Ganesh More",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "289",
+            "Name": "Hemant Khatu",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "290",
+            "Name": "Raju Teli",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "291",
+            "Name": "Audric Nigrel",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "292",
+            "Name": "Jitendra Yadav",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "293",
+            "Name": "Pankaj Vavekar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "294",
+            "Name": "Prasad Mhatre",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "295",
+            "Name": "Prasad Raut",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "296",
+            "Name": "Mahesh Jagtap",
+            "Total no. of Equity Shares": "5"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table_index": 0,
+        "row_count": 42,
+        "rows": [
+          {
+            "Sr. No.": "297",
+            "Name": "Sachin Dhumal",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "298",
+            "Name": "Khursheedalam Tauheedalam Shaikh",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "299",
+            "Name": "Govind Jituri",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "300",
+            "Name": "Sameer Manjrekar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "301",
+            "Name": "Sachin Pawar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "302",
+            "Name": "Kalpesh Bhivande",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "303",
+            "Name": "Nitin Mestri",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "304",
+            "Name": "Amresh-Kumar Thakur",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "305",
+            "Name": "Rajkumar Panchal",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "306",
+            "Name": "Amit Omale",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "307",
+            "Name": "Sachin Patil",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "308",
+            "Name": "Mayur Mate",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "309",
+            "Name": "Ch Narsimulu",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "310",
+            "Name": "B Prashanth Kumar",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "311",
+            "Name": "Md Sharookhan",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "312",
+            "Name": "Ashwak Md",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "313",
+            "Name": "B Ismail",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "314",
+            "Name": "Md Naseem Uddin",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "315",
+            "Name": "Miyan Esaq",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "316",
+            "Name": "Psn Malleswara Rao",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "317",
+            "Name": ". Jaipal",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "318",
+            "Name": ". Girish Kumar",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "319",
+            "Name": "S Baswaraj",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "320",
+            "Name": "M Suresh",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "321",
+            "Name": "J Venkat Reddy",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "322",
+            "Name": "K Easwar Chandu",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "323",
+            "Name": "G Ram Reddy",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "324",
+            "Name": "Javeed Md.",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "325",
+            "Name": "D Narsimulu",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "326",
+            "Name": "G Narsimulu",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "327",
+            "Name": "P Pavan Kumar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "328",
+            "Name": ". Tuljaram",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "329",
+            "Name": "Maheshchary V",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "330",
+            "Name": "Mallesham V",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "331",
+            "Name": "Ramesh D",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "332",
+            "Name": "Vinod Kumar M.",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "333",
+            "Name": "Gangaram N",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "334",
+            "Name": "Janardhan B",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "335",
+            "Name": "Ashok Chincholi",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "336",
+            "Name": "Gopal V",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "337",
+            "Name": "Shanker K",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "338",
+            "Name": "Satish Ch",
+            "Total no. of Equity Shares": "5"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "table_index": 0,
+        "row_count": 43,
+        "rows": [
+          {
+            "Sr. No.": "339",
+            "Name": "Ramchander Beloori",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "340",
+            "Name": "Rajkumar B",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "341",
+            "Name": "Vijay Kumar B",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "342",
+            "Name": "Pratik Mehta",
+            "Total no. of Equity Shares": "1943"
+          },
+          {
+            "Sr. No.": "343",
+            "Name": "Devendar Chauhan",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "344",
+            "Name": "Baskaran C",
+            "Total no. of Equity Shares": "4"
+          },
+          {
+            "Sr. No.": "345",
+            "Name": "Sarvash R",
+            "Total no. of Equity Shares": "3"
+          },
+          {
+            "Sr. No.": "346",
+            "Name": "R.B. Arvind Ganjoo",
+            "Total no. of Equity Shares": "132"
+          },
+          {
+            "Sr. No.": "347",
+            "Name": "Hitesh Mulani",
+            "Total no. of Equity Shares": "2035"
+          },
+          {
+            "Sr. No.": "348",
+            "Name": "Ranvir Singh",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "349",
+            "Name": "Manish Kumar Gupta",
+            "Total no. of Equity Shares": "877"
+          },
+          {
+            "Sr. No.": "350",
+            "Name": "Chander Mohan Singh",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "351",
+            "Name": "Sairam M",
+            "Total no. of Equity Shares": "27"
+          },
+          {
+            "Sr. No.": "352",
+            "Name": "Pradeep Singh",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "353",
+            "Name": "Jobin A S",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "354",
+            "Name": "Ganga Prasad Polaboina",
+            "Total no. of Equity Shares": "48"
+          },
+          {
+            "Sr. No.": "355",
+            "Name": "Gautam Hardikar",
+            "Total no. of Equity Shares": "500"
+          },
+          {
+            "Sr. No.": "356",
+            "Name": "Ami Goda",
+            "Total no. of Equity Shares": "700"
+          },
+          {
+            "Sr. No.": "357",
+            "Name": "Amit Kumar Sinha",
+            "Total no. of Equity Shares": "10000"
+          },
+          {
+            "Sr. No.": "358",
+            "Name": "Ajay Singh",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "359",
+            "Name": "Karuppasamy THANGARAJ",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "360",
+            "Name": "Varinder Singh",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "361",
+            "Name": "Sanjay Yadav",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "362",
+            "Name": "Jayesh Gurav",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "363",
+            "Name": "Puneet Renjhen",
+            "Total no. of Equity Shares": "5393"
+          },
+          {
+            "Sr. No.": "364",
+            "Name": "Prashant Narayankar",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "365",
+            "Name": "Tejinder Singh",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "366",
+            "Name": "Rohit Raina",
+            "Total no. of Equity Shares": "122"
+          },
+          {
+            "Sr. No.": "367",
+            "Name": "Aravindhan V",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "368",
+            "Name": "Dipak Darekar",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "369",
+            "Name": "Amarnath R P",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "370",
+            "Name": "Meera Sivakumar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "371",
+            "Name": "Vinay Goyal",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "372",
+            "Name": "Nandikonda Kapilreddy",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "373",
+            "Name": "Kavita .",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "374",
+            "Name": "Vikhyath Rao Sankineni",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "375",
+            "Name": "Rahul Patil",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "376",
+            "Name": "Sarthak Chikara",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "377",
+            "Name": "Aaquib Javed",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "378",
+            "Name": "Anand Parmar",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "379",
+            "Name": "Ismail Shaik",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "380",
+            "Name": "Sumeet Sharma",
+            "Total no. of Equity Shares": "35"
+          },
+          {
+            "Sr. No.": "381",
+            "Name": "Arivan Kamaraj",
+            "Total no. of Equity Shares": "8"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "table_index": 0,
+        "row_count": 43,
+        "rows": [
+          {
+            "Sr. No.": "382",
+            "Name": "Sudarshan Ghanmode",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "383",
+            "Name": "Md Juned",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "384",
+            "Name": "Chennupati Rajasekhar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "385",
+            "Name": "Kulbhushan Borawake",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "386",
+            "Name": "Ranjith Jayaraj",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "387",
+            "Name": "Sabarinath M",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "388",
+            "Name": "Sakshi Sharma",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "389",
+            "Name": "Unnikrishnan Kartha",
+            "Total no. of Equity Shares": "719"
+          },
+          {
+            "Sr. No.": "390",
+            "Name": "Muthuraj Thirumalaisamy",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "391",
+            "Name": "Shivaraj Ullikashi",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "392",
+            "Name": "Manikandaprabu .",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "393",
+            "Name": "Sandeep Kumar",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "394",
+            "Name": "Reni Clenitiaa Francis Ambrose",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "395",
+            "Name": "Vishnu Gunasekaran",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "396",
+            "Name": "Pooja Nanda",
+            "Total no. of Equity Shares": "354"
+          },
+          {
+            "Sr. No.": "397",
+            "Name": "Sanjeesh Bera",
+            "Total no. of Equity Shares": "978"
+          },
+          {
+            "Sr. No.": "398",
+            "Name": "Nandhakumaran R.G",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "399",
+            "Name": "Shanmichel E",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "400",
+            "Name": "Piyush Kadam",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "401",
+            "Name": "Amarjyoti Barua",
+            "Total no. of Equity Shares": "2023"
+          },
+          {
+            "Sr. No.": "402",
+            "Name": "Vinothkumar M",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "403",
+            "Name": "Rishab .",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "404",
+            "Name": "Anuradha Singh",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "405",
+            "Name": "Rajesh Bharti",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "406",
+            "Name": "Dambarudhar Pradhan",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "407",
+            "Name": "Akshay Ranka",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "408",
+            "Name": "Shuvayan Ghosh",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "409",
+            "Name": "Anjali Magar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "410",
+            "Name": "Mohan Wakte",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "411",
+            "Name": "Jatinkumar Dave",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "412",
+            "Name": "Komandoor Raghunandan",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "413",
+            "Name": "Ayush Karande",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "414",
+            "Name": "Saurabh Chincholkar",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "415",
+            "Name": "Dattatraya Gaikwad",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "416",
+            "Name": "Mukesh Sharma",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "417",
+            "Name": "Mohammed Ismail M A",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "418",
+            "Name": "Vitthal Kalamkar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "419",
+            "Name": "Girish Kumar",
+            "Total no. of Equity Shares": "27"
+          },
+          {
+            "Sr. No.": "420",
+            "Name": "Nithish Narayan S",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "421",
+            "Name": "Sadashiv Sutar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "422",
+            "Name": "Thileepshankar S",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "423",
+            "Name": "Himanshu Sati",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "424",
+            "Name": "Pritesh Sutar",
+            "Total no. of Equity Shares": "8"
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "table_index": 0,
+        "row_count": 28,
+        "rows": [
+          {
+            "Sr. No.": "425",
+            "Name": "Hasrat Mulani",
+            "Total no. of Equity Shares": "15"
+          },
+          {
+            "Sr. No.": "426",
+            "Name": "R Karthick",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "427",
+            "Name": "Kuna Kalyani",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "428",
+            "Name": "Ninad Pande",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "429",
+            "Name": "Nithin M",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "430",
+            "Name": "Rahul Tathe",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "431",
+            "Name": "Sagar Gajbhare",
+            "Total no. of Equity Shares": "11"
+          },
+          {
+            "Sr. No.": "432",
+            "Name": "Abhishek Kumar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "433",
+            "Name": "Lokesh S",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "434",
+            "Name": "Aditya Jahagirdar",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "435",
+            "Name": "Sudhir Potdar",
+            "Total no. of Equity Shares": "20"
+          },
+          {
+            "Sr. No.": "436",
+            "Name": "Harishkumar M R",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "437",
+            "Name": "Sachin Shetty",
+            "Total no. of Equity Shares": "8"
+          },
+          {
+            "Sr. No.": "438",
+            "Name": "Devipriya M",
+            "Total no. of Equity Shares": "5"
+          },
+          {
+            "Sr. No.": "439",
+            "Name": "Isha Dalal",
+            "Total no. of Equity Shares": "547"
+          },
+          {
+            "Sr. No.": "440",
+            "Name": "Arup Halder",
+            "Total no. of Equity Shares": "808"
+          },
+          {
+            "Sr. No.": "441",
+            "Name": "Ishneh Kochar",
+            "Total no. of Equity Shares": "270"
+          },
+          {
+            "Sr. No.": "442",
+            "Name": "Karthik Ramasubramanian",
+            "Total no. of Equity Shares": "630"
+          },
+          {
+            "Sr. No.": "443",
+            "Name": "Laxman Ghuse",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "444",
+            "Name": "Dinesh Gangawal",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "445",
+            "Name": "Raju Dalvi",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "446",
+            "Name": "Ravindra Sove",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "447",
+            "Name": "Vijay K.Paliwal",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "448",
+            "Name": "Sethu T.R.",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "449",
+            "Name": "Kapil Gadgole",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "450",
+            "Name": "Pradip Jadhav",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "451",
+            "Name": "Natu Nimba Patil",
+            "Total no. of Equity Shares": "6"
+          },
+          {
+            "Sr. No.": "",
+            "Name": "Total",
+            "Total no. of Equity Shares": "88874"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "7ec0f07d-731e-41d2-816d-558b1dbd33a7",
+    "SCRIP_CD": 544940,
+    "XML_NAME": "ANN_544940_7EC0F07D-731E-41D2-816D-558B1DBD33A7",
+    "NEWSSUB": "Robokidz Eduventures Ltd - 544940 - Announcement under Regulation 30 (LODR)-Restructuring",
+    "DT_TM": "2026-12-04T22:03:13.737",
+    "NEWS_DT": "2026-12-04T22:03:13.737",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "484d8111-ce97-4a11-9033-f816f40f2518.pdf",
+    "MORE": "",
+    "HEADLINE": "Disclosure under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Cessation of Associate Company.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/robokidz-eduventures-ltd/robokidz/544940/",
+    "SLONGNAME": "Robokidz Eduventures Ltd",
+    "AGENDA_ID": 147,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-04T22:03:13",
+    "DissemDT": "2026-12-04T22:03:13.74",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 710055,
+    "SUBCATNAME": "Restructuring",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The Board approved the sale of Robokidz Eduventures Ltd.’s entire holding of **5,000 equity shares** in its associate, Growingen Solutions Pvt Ltd, for a total consideration of **₹50,000**; the transaction is expected to be completed **on or before 5 December 2026**.  \n\n- The associate contributed **₹12,50,283** in revenue (≈ 0.13 % of the Company’s turnover) and had a net‑worth of **₹1,37,942** (≈ 0.06 % of the Company’s net‑worth) in the last financial year, and the shares are being transferred to **Ms Kanchan Joshi Narayan**, who is not part of the promoter group.",
+    "key_metrics": {
+      "revenue": "1250283",
+      "total_equity": "0.13"
+    },
+    "financial_tables": []
+  },
+  {
     "NEWSID": "c71440f0-a4ac-4b57-b6a4-676b6cfe23f8",
     "SCRIP_CD": 532921,
     "XML_NAME": "ANN_532921_C71440F0-A4AC-4B57-B6A4-676B6CFE23F8",
@@ -18084,115 +20536,5 @@
         ]
       }
     ]
-  },
-  {
-    "NEWSID": "15f3673e-d4b8-4706-aab5-5ce56dd030a9",
-    "SCRIP_CD": 532407,
-    "XML_NAME": "ANN_532407_15F3673E-D4B8-4706-AAB5-5CE56DD030A9",
-    "NEWSSUB": "Moschip Technologies Ltd - 532407 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
-    "DT_TM": "2026-12-04T18:50:05.23",
-    "NEWS_DT": "2026-12-04T18:50:05.23",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "0568b987-ca84-4395-97fb-00cb4e61f357.pdf",
-    "MORE": "",
-    "HEADLINE": "News paper publication - Special window for re-lodgement of transfer requests of physical shares.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/moschip-technologies-ltd/moschip/532407/",
-    "SLONGNAME": "Moschip Technologies Ltd",
-    "AGENDA_ID": 144,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-04T18:50:05",
-    "DissemDT": "2026-12-04T18:50:05.23",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1821372,
-    "SUBCATNAME": "Newspaper Publication",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "29f189d6-c991-417d-9d76-052177323ddc",
-    "SCRIP_CD": 507685,
-    "XML_NAME": "ANN_507685_29F189D6-C991-417D-9D76-052177323DDC",
-    "NEWSSUB": "Wipro Ltd - 507685 - Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-    "DT_TM": "2026-12-04T18:49:53.957",
-    "NEWS_DT": "2026-12-04T18:49:53.957",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "7b1838aa-7644-4e18-8908-0f4aa3a05878.pdf",
-    "MORE": "",
-    "HEADLINE": "Grant of Restricted Stock Units",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/wipro-ltd/wipro/507685/",
-    "SLONGNAME": "Wipro Ltd",
-    "AGENDA_ID": 115,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-04T18:49:53",
-    "DissemDT": "2026-12-04T18:49:53.957",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 3100383,
-    "SUBCATNAME": "Allotment of ESOP / ESPS",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "0d3f9087-f670-4461-9eda-3ff7db31511f",
-    "SCRIP_CD": 533056,
-    "XML_NAME": "ANN_533056_0D3F9087-F670-4461-9EDA-3FF7DB31511F",
-    "NEWSSUB": "VEDAVAAG Systems Ltd - 533056 - Board Meeting Intimation for 1) Considering The Proposal For Increasing The Authorised Share Capital Of The Company And A Proposal For Fund Raising Through Preferential Issue Of Warrants To Non-Promoter'S Subject To The Approval Of The Shareholders.\r\n",
-    "DT_TM": "2026-12-04T18:48:42.67",
-    "NEWS_DT": "2026-12-04T18:48:42.67",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "ffaba727-2ed9-4890-a0e8-1849a28214aa.pdf",
-    "MORE": "VEDAVAAG Systems Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 14/12/2026 ,inter alia, to consider and approve a) the proposal for increasing the Authorised Share Capital of the Company. \r\nb) proposal for fund raising through preferential issue of warrants to non-promoter's subject to the approval of the shareholders of the Company and such regulatory/statutory approvals as may be required, in this regard.\r\nc) the date of Extra-Ordinary General Meeting for Shareholders approval for the above. \r\nd) Any other item with the permission of chair. \r\n",
-    "HEADLINE": "VEDAVAAG Systems Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 14/12/2026 ,inter alia, to consider and approve a) the proposal for increasing ....",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/vedavaag-systems-ltd/vedavaag/533056/",
-    "SLONGNAME": "VEDAVAAG Systems Ltd",
-    "AGENDA_ID": 9,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-04T18:48:42",
-    "DissemDT": "2026-12-04T18:48:42.67",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 364191,
-    "SUBCATNAME": "Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
   }
 ]
