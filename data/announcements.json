@@ -1,5 +1,104 @@
 [
   {
+    "NEWSID": "6e1b68ed-6cd9-4fdb-abd5-be7d154ac664",
+    "SCRIP_CD": 532953,
+    "XML_NAME": "ANN_532953_6E1B68ED-6CD9-4FDB-ABD5-BE7D154AC664",
+    "NEWSSUB": "V-Guard Industries Ltd - 532953 - Update On Earlier Submission",
+    "DT_TM": "2026-12-06T14:59:48.823",
+    "NEWS_DT": "2026-12-06T14:59:48.823",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "ca921e6e-9b99-4d44-b63b-fb8fcb1a6684.pdf",
+    "MORE": "",
+    "HEADLINE": "Update on earlier submission",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/v-guard-industries-ltd/vguard/532953/",
+    "SLONGNAME": "V-Guard Industries Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-06T14:59:48",
+    "DissemDT": "2026-12-06T14:59:48.823",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1065123,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Tax and penalty confirmed:** The GST appellate authority upheld the original demand for FY 2020‑21, confirming a tax liability of **₹ 97,95,828** and a penalty of **₹ 9,79,583** (plus interest under Section 50(3)); no additional demand arises from the appeal.  \n\n- **Regulatory timeline & next steps:** The appeal against the original order dated **27 Feb 2025** was rejected by the Joint Commissioner (Appeals) on **27 Nov 2026**; V‑Guard received the order‑in‑appeal on **5 Dec 2026** and is now reviewing the order and considering a further appeal to the GST Appellate Tribunal within the prescribed period.",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 11,
+        "rows": [
+          {
+            "#": "1",
+            "Particulars": "Name of the company",
+            "Details": "V-Guard Industries Limited"
+          },
+          {
+            "#": "2",
+            "Particulars": "Type of communication received",
+            "Details": "Order-in-Appeal No. 576-CGST/APPL/LKO/2026 dated 27 November 2026, passed under Section 107 of the CGST Act, 2017"
+          },
+          {
+            "#": "3",
+            "Particulars": "Date of receipt of communication",
+            "Details": "December 05, 2026"
+          },
+          {
+            "#": "4",
+            "Particulars": "Authority from whom communication received",
+            "Details": "Joint Commissioner (Appeals), CGST & Central Excise, Lucknow"
+          },
+          {
+            "#": "5",
+            "Particulars": "Brief summary of the material contents of the communication received, including reasons for receipt",
+            "Details": "The appellate authority has rejected the Company’s appeal against the Order-in-Original dated 25 February 2025 and upheld the demand relating to alleged excess availment and utilisation of IGST input tax credit"
+          },
+          {
+            "#": "6",
+            "Particulars": "Period for which communication is applicable",
+            "Details": "FY 2020-21"
+          },
+          {
+            "#": "7",
+            "Particulars": "Expected financial implications on the listed company, if any",
+            "Details": "Demand in original order, now confirmed: Tax: INR 97,95,828 Penalty : INR 9,79,583; and Applicable interest under Section 50(3). There is no additional demand pursuant to the appeal order."
+          },
+          {
+            "#": "8",
+            "Particulars": "Details of any aberrations/non- compliances identified by the authority",
+            "Details": "Alleged excess availment and utilisation of IGST input tax credit, based on the reporting of a negative amount in Table 8C of Form GSTR-9"
+          },
+          {
+            "#": "9",
+            "Particulars": "Details of any penalty, restriction or sanction imposed",
+            "Details": "Penalty of INR 9,79,583 under Section 73(9) has been upheld"
+          },
+          {
+            "#": "10",
+            "Particulars": "Action(s) taken by the listed company",
+            "Details": "The Company is reviewing the order and evaluating filing of further appeal before the GST Appellate Tribunal within the prescribed timeline."
+          },
+          {
+            "#": "11",
+            "Particulars": "Any other relevant information",
+            "Details": "Please note that there is no additional demand arising due to the appeal order."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "4729485e-0b9c-4cc5-848d-db2a6cce9b27",
     "SCRIP_CD": 500285,
     "XML_NAME": "ANN_500285_4729485E-0B9C-4CC5-848D-DB2A6CCE9B27",
@@ -8673,42 +8772,6 @@
     "TimeDiff": "00:00:00",
     "Fld_Attachsize": 662662,
     "SUBCATNAME": "Resignation of Director",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "931f5b1a-578c-4d44-916e-56a354c6d9b3",
-    "SCRIP_CD": 543171,
-    "XML_NAME": "ANN_543171_931F5B1A-578C-4D44-916E-56A354C6D9B3",
-    "NEWSSUB": "RO Jewels Ltd - 543171 - Board Meeting Outcome for Outcome Of Board Meeting Held On Saturday, December 05, 2026 For Appointment Of Mr. Akhil Kiranbhai Prajapati.",
-    "DT_TM": "2026-12-05T17:35:26.2",
-    "NEWS_DT": "2026-12-05T17:35:26.2",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "e305d2a5-64b9-4421-9a33-a7688af94d5e.pdf",
-    "MORE": "",
-    "HEADLINE": "Board of Director at their Meeting held on December, 05, 2026 has appointed Mr. Akhil Kiranbhai Prajapati as an Additional Executive Director of the Company.",
-    "CATEGORYNAME": "Others",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/ro-jewels-ltd/rojl/543171/",
-    "SLONGNAME": "RO Jewels Ltd",
-    "AGENDA_ID": 223,
-    "TotalPageCnt": 6,
-    "News_submission_dt": "2026-12-05T17:35:25",
-    "DissemDT": "2026-12-05T17:35:26.2",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 232996,
-    "SUBCATNAME": "Outcome without intimation",
     "BSENEWSID": null,
     "INVESTOR_PRESENTATION": null,
     "RECORDID": null,
