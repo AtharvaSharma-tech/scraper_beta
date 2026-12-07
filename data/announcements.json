@@ -1,5 +1,2565 @@
 [
   {
+    "NEWSID": "5df1dc0a-7e12-4c06-ac78-7d6c187306c1",
+    "SCRIP_CD": 532454,
+    "XML_NAME": "ANN_532454_5DF1DC0A-7E12-4C06-AC78-7D6C187306C1",
+    "NEWSSUB": "Bharti Airtel Ltd - 532454 -  Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+    "DT_TM": "2026-12-07T23:27:13.03",
+    "NEWS_DT": "2026-12-07T23:27:13.03",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "92c1de28-c8d4-4a63-a93d-f9d1e4b131ae.pdf",
+    "MORE": "",
+    "HEADLINE": "Scrutinizer''s Report dated December 7, 2026 in respect of the Postal Ballot.",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/bharti-airtel-ltd/bhartiartl/532454/",
+    "SLONGNAME": "Bharti Airtel Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-07T23:27:13",
+    "DissemDT": "2026-12-07T23:27:13.03",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 4226463,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- All five special resolutions concerning the 2026 Employee Stock Option Scheme (including its implementation through the Bharti Airtel Employees’ Welfare Trust, extension to unlisted subsidiaries, authority for the Trust to buy shares on the secondary market, and provisioning of funds for the scheme) were approved by shareholders on the last day of remote e‑voting, **December 5 2026**.  \n\n- The postal ballot involved **961,187 shareholders** on the record date (October 30 2026); the voting results and Scrutinizer’s report",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 4,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,561,186,631",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3307",
+            "No. of votes - in favour (4)": "2 ,522,555,282",
+            "No. of votes - in Against (5)": "38,631,349",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "98.4917",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "1.5083"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,561,186,631",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3307",
+            "No. of votes - in favour (4)": "2 ,522,555,282",
+            "No. of votes - in Against (5)": "3 8,631,349",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "98.4917",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "1.5083"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,640,475",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "85,587,071",
+            "No. of votes - in Against (5)": "53,404",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9376",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0624"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,640,475",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "8 5,587,071",
+            "No. of votes - in Against (5)": "5 3,404",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9376",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0624"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,771,917,972",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.4888",
+            "No. of votes - in favour (4)": "5 ,733,233,219",
+            "No. of votes - in Against (5)": "3 8,684,753",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3298",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6702"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,545,782,853",
+            "No. of votes - in Against (5)": "16,521,397",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3552",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6448"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,545,782,853",
+            "No. of votes - in Against (5)": "1 6,521,397",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3552",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6448"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,640,460",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "85,586,898",
+            "No. of votes - in Against (5)": "53,562",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9375",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0625"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,640,460",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "8 5,586,898",
+            "No. of votes - in Against (5)": "5 3,562",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9375",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0625"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,773,035,576",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.5067",
+            "No. of votes - in favour (4)": "5 ,756,460,617",
+            "No. of votes - in Against (5)": "1 6,574,959",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.7129",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.2871"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,561,186,631",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3307",
+            "No. of votes - in favour (4)": "2 ,522,555,282",
+            "No. of votes - in Against (5)": "38,631,349",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "98.4917",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "1.5083"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,561,186,631",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3307",
+            "No. of votes - in favour (4)": "2 ,522,555,282",
+            "No. of votes - in Against (5)": "3 8,631,349",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "98.4917",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "1.5083"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,639,394",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4639",
+            "No. of votes - in favour (4)": "85,585,705",
+            "No. of votes - in Against (5)": "53,689",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9373",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0627"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,639,394",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4639",
+            "No. of votes - in favour (4)": "8 5,585,705",
+            "No. of votes - in Against (5)": "5 3,689",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9373",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0627"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,771,916,891",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.4888",
+            "No. of votes - in favour (4)": "5 ,733,231,853",
+            "No. of votes - in Against (5)": "3 8,685,038",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3298",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6702"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,545,782,853",
+            "No. of votes - in Against (5)": "16,521,397",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3552",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6448"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,545,782,853",
+            "No. of votes - in Against (5)": "1 6,521,397",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3552",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6448"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,640,326",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4642",
+            "No. of votes - in favour (4)": "85,587,378",
+            "No. of votes - in Against (5)": "52,948",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9382",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0618"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,640,326",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4642",
+            "No. of votes - in favour (4)": "8 5,587,378",
+            "No. of votes - in Against (5)": "5 2,948",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9382",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0618"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,773,035,442",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.5067",
+            "No. of votes - in favour (4)": "5 ,756,461,097",
+            "No. of votes - in Against (5)": "1 6,574,345",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.7129",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.2871"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,544,929,130",
+            "No. of votes - in Against (5)": "17,375,120",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3219",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6781"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,544,929,130",
+            "No. of votes - in Against (5)": "1 7,375,120",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3219",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6781"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,640,481",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "85,586,829",
+            "No. of votes - in Against (5)": "53,652",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9374",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0626"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,640,481",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "8 5,586,829",
+            "No. of votes - in Against (5)": "5 3,652",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9374",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0626"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,773,035,597",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.5067",
+            "No. of votes - in favour (4)": "5 ,755,606,825",
+            "No. of votes - in Against (5)": "1 7,428,772",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.6981",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.3019"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "Type of shares/capital": "Fully paid-up",
+            "Paid up per equity share fin Rs.)": "5",
+            "No. of Shares": "6,24,05,04,481",
+            "No. of Votes": "6,24,0 5,04,481"
+          },
+          {
+            "Type of shares/capital": "Partly paid-up",
+            "Paid up per equity share fin Rs.)": "1,25",
+            "No. of Shares": "6,49,835",
+            "No. of Votes": "1,62,458"
+          },
+          {
+            "Type of shares/capital": "",
+            "Paid up per equity share fin Rs.)": "Total",
+            "No. of Shares": "6,24,11,54,316",
+            "No. of Votes": "6,24,06,66,939"
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "%"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-votinsr",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,73,32,33,123",
+            "col_4": "5,73,32,33,219",
+            "col_5": "99.3298"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "96",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "3,86,84,751",
+            "col_4": "3,86,84,753",
+            "col_5": "0.6702"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "2",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "table_index": 1,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "%"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-votinsr",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,75,64,60,521",
+            "col_4": "5,75,64,60,617",
+            "col_5": "99.7129"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "96",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "1,65,7 4,957",
+            "col_4": "1,65,7 4,959",
+            "col_5": "0.2871"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "2",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 13,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "%"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-voting",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,73,32,31,758",
+            "col_4": "5,73,32,31,853",
+            "col_5": "99.3298"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "95",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "3,86,85,035",
+            "col_4": "3,86,85,038",
+            "col_5": "0.6702"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "3",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 13,
+        "table_index": 1,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "%"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-voting",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,75,64,61,001",
+            "col_4": "5,75,64,61,097",
+            "col_5": "99.7129"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "96",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "1,65,74,343",
+            "col_4": "1,65,74,345",
+            "col_5": "0.2871"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "2",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 14,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "o/o"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-votin2",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,75,56,06,730",
+            "col_4": "5,75,56,06,825",
+            "col_5": "99.6981"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "95",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "1,74,28,769",
+            "col_4": "1,74,28,772",
+            "col_5": "0.3019"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "3",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. ofV oters": "4,552",
+            "No. ofe-Votes": "5,77,19,17,972",
+            "Percentaee": "100.00"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. ofV oters": "-",
+            "No. ofe-Votes": "-",
+            "Percentaee": "-"
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. ofV oters": "4,552",
+            "No. ofe-Votes": "5,77,19,17,972",
+            "Percentaee": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. ofV oters": "4,304",
+            "No. ofe-Votes": "5,73,32,33,219",
+            "Percentaee": "99.3298"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. ofV oters": "252",
+            "No. ofe-Votes": "3,86,84,753",
+            "Percentaee": "0.6702"
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 1,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. of Voters": "4,553",
+            "No. of e-Votes": "5,77,30,35,576",
+            "Percentage": "100.. 0 0"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. of Voters": "-",
+            "No. of e-Votes": "-",
+            "Percentage": "-"
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. of Voters": "4,553",
+            "No. of e-Votes": "5,77,30,35,576",
+            "Percentage": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. of Voters": "4,327",
+            "No. of e-Votes": "5,75,64,60,617",
+            "Percentage": "99.7129"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. of Voters": "230",
+            "No. of e-Votes": "1,65,74,959",
+            "Percentage": "0.2871"
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 2,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. of Voters": "4,550",
+            "No. of e-Votes": "5,77,19,16,891",
+            "Percentage": "100.00"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. of Voters": ".",
+            "No. of e-Votes": ".",
+            "Percentage": "."
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. of Voters": "4,550",
+            "No. of e-Votes": "5,77,19,16,891",
+            "Percentage": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. of Voters": "4,294",
+            "No. of e-Votes": "5,73,32,31,853",
+            "Percentage": "99.3298"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. of Voters": "261",
+            "No. of e-Votes": "3,86,85,038",
+            "Percentage": "0.6702"
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. of Voters": "4,553",
+            "No. ofe-Votes": "5,77,30,35,442",
+            "Percenta2e": "100.00"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. of Voters": "-",
+            "No. ofe-Votes": ".",
+            "Percenta2e": "-"
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. of Voters": "4,553",
+            "No. ofe-Votes": "5,77,30,35,442",
+            "Percenta2e": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. of Voters": "4,325",
+            "No. ofe-Votes": "5,75,64,61,097",
+            "Percenta2e": "99.7129"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. of Voters": "230",
+            "No. ofe-Votes": "1,65,74,345",
+            "Percenta2e": "0.2871"
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 1,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. of Voters": "4,554",
+            "No. of e-Votes": "5,77,30,35,597",
+            "Percentage": ".100.00"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. of Voters": "-",
+            "No. of e-Votes": "-",
+            "Percentage": "-"
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. of Voters": "4,554",
+            "No. of e-Votes": "5,77,30,35,597",
+            "Percentage": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. of Voters": "4,316",
+            "No. of e-Votes": "5,75,56,06,825",
+            "Percentage": "99.6981"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. of Voters": "242",
+            "No. of e-Votes": "1,74,28,772",
+            "Percentage": "0.3019"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "b163e7d8-0bf2-4975-87a8-97bdaef3e6c3",
+    "SCRIP_CD": 530019,
+    "XML_NAME": "ANN_530019_B163E7D8-0BF2-4975-87A8-97BDAEF3E6C3",
+    "NEWSSUB": "Jubilant Pharmova Ltd - 530019 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+    "DT_TM": "2026-12-07T23:25:34.45",
+    "NEWS_DT": "2026-12-07T23:25:34.45",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "a351ac9f-35df-4a43-999c-25058d265d85.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation of Investors/ Analysts Meeting scheduled for December 11, 2026",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/jubilant-pharmova-ltd/jublpharma/530019/",
+    "SLONGNAME": "Jubilant Pharmova Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-07T23:25:34",
+    "DissemDT": "2026-12-07T23:25:34.45",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 395989,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "b163e7d8-0bf2-4975-87a8-97bdaef3e6c3",
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": 15081962,
+    "DataInsDate": "2026-12-07T23:25:34.407",
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- Jubilant Pharmova Ltd will hold one‑on‑one/group meetings with 46 institutional investors on **Friday, December 11 2026 at 09:00 a.m. (IST)** in Mumbai, organized by DAM Capital as part of its Healthcare Conference 2026.  \n- The agenda is to discuss the company’s latest investor presentation (uploaded on the website as “Investor Presentation‑Nov, 2026”); the announcement contains **no specific financial figures, dates of transactions, or monetary decisions**.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "e4006808-3b31-4773-9c11-38cbace86be1",
+    "SCRIP_CD": 500180,
+    "XML_NAME": "ANN_500180_E4006808-3B31-4773-9C11-38CBACE86BE1",
+    "NEWSSUB": "HDFC Bank Ltd - 500180 - Announcement under Regulation 30 (LODR)-Change in Management",
+    "DT_TM": "2026-12-07T23:23:06.12",
+    "NEWS_DT": "2026-12-07T23:23:06.12",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf",
+    "MORE": "",
+    "HEADLINE": "Change in senior management personnel",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/hdfc-bank-ltd/hdfcbank/500180/",
+    "SLONGNAME": "HDFC Bank Ltd",
+    "AGENDA_ID": 124,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-07T23:23:06",
+    "DissemDT": "2026-12-07T23:23:06.12",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 612470,
+    "SUBCATNAME": "Change in Management",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- Mr. Rakesh Singh, a senior‑management member of HDFC Bank Ltd., has submitted his resignation, which will become effective on **28 February 2027**.  \n\n- The announcement contains **no financial figures, transactions, or monetary decisions**; it solely reports the change in senior‑management personnel.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "615677ac-ab81-486e-a46b-46b8ee71ced1",
+    "SCRIP_CD": 532454,
+    "XML_NAME": "ANN_532454_615677AC-AB81-486E-A46B-46B8EE71CED1",
+    "NEWSSUB": "Bharti Airtel Ltd - 532454 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
+    "DT_TM": "2026-12-07T23:22:01.81",
+    "NEWS_DT": "2026-12-07T23:22:01.81",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "93ab3d7e-f4e6-45c3-a145-ed76ffdf3069.pdf",
+    "MORE": "",
+    "HEADLINE": "Disclosure under Regulation 44 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/bharti-airtel-ltd/bhartiartl/532454/",
+    "SLONGNAME": "Bharti Airtel Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-07T23:22:01",
+    "DissemDT": "2026-12-07T23:22:01.81",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 4226463,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 4,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,561,186,631",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3307",
+            "No. of votes - in favour (4)": "2 ,522,555,282",
+            "No. of votes - in Against (5)": "38,631,349",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "98.4917",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "1.5083"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,561,186,631",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3307",
+            "No. of votes - in favour (4)": "2 ,522,555,282",
+            "No. of votes - in Against (5)": "3 8,631,349",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "98.4917",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "1.5083"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,640,475",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "85,587,071",
+            "No. of votes - in Against (5)": "53,404",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9376",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0624"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,640,475",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "8 5,587,071",
+            "No. of votes - in Against (5)": "5 3,404",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9376",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0624"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,771,917,972",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.4888",
+            "No. of votes - in favour (4)": "5 ,733,233,219",
+            "No. of votes - in Against (5)": "3 8,684,753",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3298",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6702"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,545,782,853",
+            "No. of votes - in Against (5)": "16,521,397",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3552",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6448"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,545,782,853",
+            "No. of votes - in Against (5)": "1 6,521,397",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3552",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6448"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,640,460",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "85,586,898",
+            "No. of votes - in Against (5)": "53,562",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9375",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0625"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,640,460",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "8 5,586,898",
+            "No. of votes - in Against (5)": "5 3,562",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9375",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0625"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,773,035,576",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.5067",
+            "No. of votes - in favour (4)": "5 ,756,460,617",
+            "No. of votes - in Against (5)": "1 6,574,959",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.7129",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.2871"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,561,186,631",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3307",
+            "No. of votes - in favour (4)": "2 ,522,555,282",
+            "No. of votes - in Against (5)": "38,631,349",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "98.4917",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "1.5083"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,561,186,631",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3307",
+            "No. of votes - in favour (4)": "2 ,522,555,282",
+            "No. of votes - in Against (5)": "3 8,631,349",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "98.4917",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "1.5083"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,639,394",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4639",
+            "No. of votes - in favour (4)": "85,585,705",
+            "No. of votes - in Against (5)": "53,689",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9373",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0627"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,639,394",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4639",
+            "No. of votes - in favour (4)": "8 5,585,705",
+            "No. of votes - in Against (5)": "5 3,689",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9373",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0627"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,771,916,891",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.4888",
+            "No. of votes - in favour (4)": "5 ,733,231,853",
+            "No. of votes - in Against (5)": "3 8,685,038",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3298",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6702"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,545,782,853",
+            "No. of votes - in Against (5)": "16,521,397",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3552",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6448"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,545,782,853",
+            "No. of votes - in Against (5)": "1 6,521,397",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3552",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6448"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,640,326",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4642",
+            "No. of votes - in favour (4)": "85,587,378",
+            "No. of votes - in Against (5)": "52,948",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9382",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0618"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,640,326",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4642",
+            "No. of votes - in favour (4)": "8 5,587,378",
+            "No. of votes - in Against (5)": "5 2,948",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9382",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0618"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,773,035,442",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.5067",
+            "No. of votes - in favour (4)": "5 ,756,461,097",
+            "No. of votes - in Against (5)": "1 6,574,345",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.7129",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.2871"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 1,
+        "row_count": 13,
+        "rows": [
+          {
+            "Category": "Promoter & Promoter Group",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "3 ,125,090,866",
+            "No. of votes polled (2)": "3 ,125,090,866",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "100.0000",
+            "No. of votes - in favour (4)": "3 ,125,090,866",
+            "No. of votes - in Against (5)": "0",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "100.0000",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0000"
+          },
+          {
+            "Category": "Public Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,544,929,130",
+            "No. of votes - in Against (5)": "17,375,120",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3219",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6781"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 ,867,085,666",
+            "No. of votes polled (2)": "2 ,562,304,250",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "89.3696",
+            "No. of votes - in favour (4)": "2 ,544,929,130",
+            "No. of votes - in Against (5)": "1 7,375,120",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.3219",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.6781"
+          },
+          {
+            "Category": "Public Non-Institutions",
+            "Mode of voting": "Remote e-voting",
+            "No. of shares held (1)": "248,490,407",
+            "No. of votes polled (2)": "85,640,481",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "85,586,829",
+            "No. of votes - in Against (5)": "53,652",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9374",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0626"
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Poll",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "Not applicable",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Postal Ballot (if applicable)",
+            "No. of shares held (1)": "",
+            "No. of votes polled (2)": "The Postal Ballot was conducted through remote e-voting only. Details captured in 'Remote e-voting' tab.",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "",
+            "No. of votes - in favour (4)": "",
+            "No. of votes - in Against (5)": "",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "",
+            "% of votes - in Against (7)=[(5)/(2)]*100": ""
+          },
+          {
+            "Category": "",
+            "Mode of voting": "Total",
+            "No. of shares held (1)": "2 48,490,407",
+            "No. of votes polled (2)": "8 5,640,481",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "34.4643",
+            "No. of votes - in favour (4)": "8 5,586,829",
+            "No. of votes - in Against (5)": "5 3,652",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.9374",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.0626"
+          },
+          {
+            "Category": "GRAND TOTAL",
+            "Mode of voting": "",
+            "No. of shares held (1)": "6 ,240,666,939",
+            "No. of votes polled (2)": "5 ,773,035,597",
+            "% votes polled on outstanding shares (3)= [(2)/(1)]*100": "92.5067",
+            "No. of votes - in favour (4)": "5 ,755,606,825",
+            "No. of votes - in Against (5)": "1 7,428,772",
+            "% of votes - in favour (6)=[(4)/(2)]*100": "99.6981",
+            "% of votes - in Against (7)=[(5)/(2)]*100": "0.3019"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "Type of shares/capital": "Fully paid-up",
+            "Paid up per equity share fin Rs.)": "5",
+            "No. of Shares": "6,24,05,04,481",
+            "No. of Votes": "6,24,0 5,04,481"
+          },
+          {
+            "Type of shares/capital": "Partly paid-up",
+            "Paid up per equity share fin Rs.)": "1,25",
+            "No. of Shares": "6,49,835",
+            "No. of Votes": "1,62,458"
+          },
+          {
+            "Type of shares/capital": "",
+            "Paid up per equity share fin Rs.)": "Total",
+            "No. of Shares": "6,24,11,54,316",
+            "No. of Votes": "6,24,06,66,939"
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "%"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-votinsr",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,73,32,33,123",
+            "col_4": "5,73,32,33,219",
+            "col_5": "99.3298"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "96",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "3,86,84,751",
+            "col_4": "3,86,84,753",
+            "col_5": "0.6702"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "2",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "table_index": 1,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "%"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-votinsr",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,75,64,60,521",
+            "col_4": "5,75,64,60,617",
+            "col_5": "99.7129"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "96",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "1,65,7 4,957",
+            "col_4": "1,65,7 4,959",
+            "col_5": "0.2871"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "2",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 13,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "%"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-voting",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,73,32,31,758",
+            "col_4": "5,73,32,31,853",
+            "col_5": "99.3298"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "95",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "3,86,85,035",
+            "col_4": "3,86,85,038",
+            "col_5": "0.6702"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "3",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 13,
+        "table_index": 1,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "%"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-voting",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,75,64,61,001",
+            "col_4": "5,75,64,61,097",
+            "col_5": "99.7129"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "96",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "1,65,74,343",
+            "col_4": "1,65,74,345",
+            "col_5": "0.2871"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "2",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 14,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Special Resolution": "Particulars",
+            "col_2": "Nature of shares",
+            "col_3": "Number of Valid Votes",
+            "col_4": "",
+            "col_5": "o/o"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "",
+            "col_3": "Postal Ballot through Remote e-votin2",
+            "col_4": "Total e-votes",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Assent",
+            "col_2": "Fully Paid-up",
+            "col_3": "5,75,56,06,730",
+            "col_4": "5,75,56,06,825",
+            "col_5": "99.6981"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "95",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "Special Resolution": "Dissent",
+            "col_2": "Fully Paid-up",
+            "col_3": "1,74,28,769",
+            "col_4": "1,74,28,772",
+            "col_5": "0.3019"
+          },
+          {
+            "Special Resolution": "",
+            "col_2": "Partly Paid-up",
+            "col_3": "3",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. ofV oters": "4,552",
+            "No. ofe-Votes": "5,77,19,17,972",
+            "Percentaee": "100.00"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. ofV oters": "-",
+            "No. ofe-Votes": "-",
+            "Percentaee": "-"
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. ofV oters": "4,552",
+            "No. ofe-Votes": "5,77,19,17,972",
+            "Percentaee": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. ofV oters": "4,304",
+            "No. ofe-Votes": "5,73,32,33,219",
+            "Percentaee": "99.3298"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. ofV oters": "252",
+            "No. ofe-Votes": "3,86,84,753",
+            "Percentaee": "0.6702"
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 1,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. of Voters": "4,553",
+            "No. of e-Votes": "5,77,30,35,576",
+            "Percentage": "100.. 0 0"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. of Voters": "-",
+            "No. of e-Votes": "-",
+            "Percentage": "-"
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. of Voters": "4,553",
+            "No. of e-Votes": "5,77,30,35,576",
+            "Percentage": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. of Voters": "4,327",
+            "No. of e-Votes": "5,75,64,60,617",
+            "Percentage": "99.7129"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. of Voters": "230",
+            "No. of e-Votes": "1,65,74,959",
+            "Percentage": "0.2871"
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 2,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. of Voters": "4,550",
+            "No. of e-Votes": "5,77,19,16,891",
+            "Percentage": "100.00"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. of Voters": ".",
+            "No. of e-Votes": ".",
+            "Percentage": "."
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. of Voters": "4,550",
+            "No. of e-Votes": "5,77,19,16,891",
+            "Percentage": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. of Voters": "4,294",
+            "No. of e-Votes": "5,73,32,31,853",
+            "Percentage": "99.3298"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. of Voters": "261",
+            "No. of e-Votes": "3,86,85,038",
+            "Percentage": "0.6702"
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. of Voters": "4,553",
+            "No. ofe-Votes": "5,77,30,35,442",
+            "Percenta2e": "100.00"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. of Voters": "-",
+            "No. ofe-Votes": ".",
+            "Percenta2e": "-"
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. of Voters": "4,553",
+            "No. ofe-Votes": "5,77,30,35,442",
+            "Percenta2e": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. of Voters": "4,325",
+            "No. ofe-Votes": "5,75,64,61,097",
+            "Percenta2e": "99.7129"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. of Voters": "230",
+            "No. ofe-Votes": "1,65,74,345",
+            "Percenta2e": "0.2871"
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 1,
+        "row_count": 5,
+        "rows": [
+          {
+            "Particulars": "a) Total Votes received",
+            "No. of Voters": "4,554",
+            "No. of e-Votes": "5,77,30,35,597",
+            "Percentage": ".100.00"
+          },
+          {
+            "Particulars": "b) Less: Invalid Votes",
+            "No. of Voters": "-",
+            "No. of e-Votes": "-",
+            "Percentage": "-"
+          },
+          {
+            "Particulars": "c) Net Valid Votes",
+            "No. of Voters": "4,554",
+            "No. of e-Votes": "5,77,30,35,597",
+            "Percentage": "100.00"
+          },
+          {
+            "Particulars": "d) Votes with Assent",
+            "No. of Voters": "4,316",
+            "No. of e-Votes": "5,75,56,06,825",
+            "Percentage": "99.6981"
+          },
+          {
+            "Particulars": "e) Votes with Dissent",
+            "No. of Voters": "242",
+            "No. of e-Votes": "1,74,28,772",
+            "Percentage": "0.3019"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "25a19f3e-2649-49b6-935c-9cd20cc56793",
     "SCRIP_CD": 532978,
     "XML_NAME": "ANN_532978_25A19F3E-2649-49B6-935C-9CD20CC56793",
@@ -16987,399 +19547,6 @@
             "Number of members voted": "232",
             "Number of shares for votes cast by them": "14,80,20,724",
             "% of total number of valid votes cast": "100"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "fd92678f-d7eb-44f9-b3b2-ed31635195bd",
-    "SCRIP_CD": 542774,
-    "XML_NAME": "ANN_542774_FD92678F-D7EB-44F9-B3B2-ED31635195BD",
-    "NEWSSUB": "Mufin Green Finance Ltd - 542774 - Board Meeting Outcome for Issuance Of Listed, Secured, Non-Convertible Debentures",
-    "DT_TM": "2026-12-07T19:22:42.743",
-    "NEWS_DT": "2026-12-07T19:22:42.743",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "7d7bcc65-99f9-45c2-a88c-c21b6cd70d18.pdf",
-    "MORE": "Issuance of listed, secured, non-convertible debentures on a private placement basis for an aggregate amount of up to INR 150,00,00,000 (Indian Rupees One Hundred and Fifty Crore only), on a private placement basis",
-    "HEADLINE": "Issuance of listed, secured, non-convertible debentures on a private placement basis for an aggregate amount of up to INR 150,00,00,000 (Indian Rupees One Hundred and Fifty Crore only), ....",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/mufin-green-finance-ltd/mufin/542774/",
-    "SLONGNAME": "Mufin Green Finance Ltd",
-    "AGENDA_ID": 198,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:22:41",
-    "DissemDT": "2026-12-07T19:22:42.743",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 325179,
-    "SUBCATNAME": "Outcome of Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "1052d19a-8075-4221-96ec-66868b1213fd",
-    "SCRIP_CD": 540575,
-    "XML_NAME": "ANN_540575_1052D19A-8075-4221-96EC-66868B1213FD",
-    "NEWSSUB": "Star Cement Ltd - 540575 - Announcement under Regulation 30 (LODR)-Investor Presentation",
-    "DT_TM": "2026-12-07T19:22:28.543",
-    "NEWS_DT": "2026-12-07T19:22:28.543",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "32b47b8d-b1ad-4528-b3e4-e29d38a5758a.pdf",
-    "MORE": "",
-    "HEADLINE": "Investors Presentation Q2 FY 26-27",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/star-cement-ltd/starcement/540575/",
-    "SLONGNAME": "Star Cement Ltd",
-    "AGENDA_ID": 120,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:22:28",
-    "DissemDT": "2026-12-07T19:22:28.543",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 2692156,
-    "SUBCATNAME": "Investor Presentation",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- The company has released its Investor Presentation covering the **second quarter and half‑year ended 30 September 2026** (Q2 FY27) as required under SEBI Regulation 30; the presentation is available on Star Cement’s website.  \n- The announcement contains **no specific financial figures, dates of transactions, or decisions**—it merely informs the exchanges that the Q2/half‑year presentation has been prepared and posted.",
-    "key_metrics": {
-      "revenue": "831",
-      "net_profit": "40",
-      "operating_profit": "164",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 10,
-        "table_index": 0,
-        "row_count": 15,
-        "rows": [
-          {
-            "Particulars": "Quantity Sales (Lacs tons)",
-            "Q2 FY27": "",
-            "Q2 FY26": "",
-            "YoY%": "",
-            "FY26": ""
-          },
-          {
-            "Particulars": "Cement and Clinker Sales",
-            "Q2 FY27": "11.97",
-            "Q2 FY26": "11.73",
-            "YoY%": "2%",
-            "FY26": "54.96"
-          },
-          {
-            "Particulars": "Income and Expenses (INR Cr.)",
-            "Q2 FY27": "",
-            "Q2 FY26": "",
-            "YoY%": "",
-            "FY26": ""
-          },
-          {
-            "Particulars": "Revenue from operations*",
-            "Q2 FY27": "831",
-            "Q2 FY26": "811",
-            "YoY%": "2%",
-            "FY26": "3,776"
-          },
-          {
-            "Particulars": "Other Revenue",
-            "Q2 FY27": "11",
-            "Q2 FY26": "3",
-            "YoY%": "202%",
-            "FY26": "19"
-          },
-          {
-            "Particulars": "EBITDA",
-            "Q2 FY27": "164",
-            "Q2 FY26": "194",
-            "YoY%": "-15%",
-            "FY26": "944"
-          },
-          {
-            "Particulars": "Depreciation",
-            "Q2 FY27": "94",
-            "Q2 FY26": "90",
-            "YoY%": "4%",
-            "FY26": "365"
-          },
-          {
-            "Particulars": "Interest",
-            "Q2 FY27": "15",
-            "Q2 FY26": "11",
-            "YoY%": "38%",
-            "FY26": "46"
-          },
-          {
-            "Particulars": "Profit Before Tax",
-            "Q2 FY27": "55",
-            "Q2 FY26": "92",
-            "YoY%": "-40%",
-            "FY26": "532"
-          },
-          {
-            "Particulars": "Profit After Tax",
-            "Q2 FY27": "40",
-            "Q2 FY26": "71",
-            "YoY%": "-44%",
-            "FY26": "390"
-          },
-          {
-            "Particulars": "Gross Cash Accruals",
-            "Q2 FY27": "133",
-            "Q2 FY26": "161",
-            "YoY%": "-17%",
-            "FY26": "756"
-          },
-          {
-            "Particulars": "Per Unit details (INR/ton)",
-            "Q2 FY27": "",
-            "Q2 FY26": "",
-            "YoY%": "",
-            "FY26": ""
-          },
-          {
-            "Particulars": "EBITDA",
-            "Q2 FY27": "1,372",
-            "Q2 FY26": "1,650",
-            "YoY%": "-17%",
-            "FY26": "1,717"
-          },
-          {
-            "Particulars": "Profit Before Tax",
-            "Q2 FY27": "460",
-            "Q2 FY26": "787",
-            "YoY%": "-41%",
-            "FY26": "968"
-          },
-          {
-            "Particulars": "Profit After Tax",
-            "Q2 FY27": "331",
-            "Q2 FY26": "606",
-            "YoY%": "-45%",
-            "FY26": "710"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "2b68e5dd-8ba7-480b-9dee-6ebb5c61297d",
-    "SCRIP_CD": 509631,
-    "XML_NAME": "ANN_509631_2B68E5DD-8BA7-480B-9DEE-6EBB5C61297D",
-    "NEWSSUB": "HEG Advanced Materials Ltd - 509631 - Re-Lodgement Of Transfer Requests Of Physical Shares For The Month Of November, 2026",
-    "DT_TM": "2026-12-07T19:21:54.1",
-    "NEWS_DT": "2026-12-07T19:21:54.1",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "09b9716a-8c91-4f7c-8d6f-2764dbb4a409.pdf",
-    "MORE": "",
-    "HEADLINE": "Re-lodgement of transfer requests of Physical Shares for the month of November, 2026",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/heg-advanced-materials-ltd/hegam/509631/",
-    "SLONGNAME": "HEG Advanced Materials Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:21:54",
-    "DissemDT": "2026-12-07T19:21:54.1",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 196382,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "df633495-8adc-4a78-bd2e-0b84c62d780e",
-    "SCRIP_CD": 514414,
-    "XML_NAME": "ANN_514414_DF633495-8ADC-4A78-BD2E-0B84C62D780E",
-    "NEWSSUB": "Oxford Industries Ltd - 514414 - Board Meeting Outcome for BOARD MEETING DATED 07/12/2026",
-    "DT_TM": "2026-12-07T19:21:42.617",
-    "NEWS_DT": "2026-12-07T19:21:42.617",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "28ad977b-0935-4f7b-92a5-f0e1aca4695d.pdf",
-    "MORE": "",
-    "HEADLINE": "ENCLOSED HEREWITH OUTCOME OF BOARD MEETING DATED 07/12/2026.",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/oxford-industries-ltd/oxfordin/514414/",
-    "SLONGNAME": "Oxford Industries Ltd",
-    "AGENDA_ID": 198,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:21:40",
-    "DissemDT": "2026-12-07T19:21:42.617",
-    "TimeDiff": "00:00:02",
-    "Fld_Attachsize": 590523,
-    "SUBCATNAME": "Outcome of Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr.no": "1",
-            "Particulars": "Name of the Director",
-            "Details": "Mr. Pradyuman Patel (DIN: 03289033)"
-          },
-          {
-            "Sr.no": "2",
-            "Particulars": "Reason for change viz appointment, re-appointment, resignation, removal, death or otherwise",
-            "Details": "Appointment as an Additional Director designated as Executive- Managing Director (Professional) of the company. Reason: For better corporate governance and to meet / comply provision of Companies Act, 2013 and SEBI (LODR) Regulations, 2015."
-          },
-          {
-            "Sr.no": "3",
-            "Particulars": "Date of Appointment & terms of appointment",
-            "Details": "With effect from December 07, 2026 Tenure: 3 years w.e.f. 07/12/2026 to 06/12/2029. As agreed between Board of Directors and Mr. Pradyuman Patel."
-          },
-          {
-            "Sr.no": "4",
-            "Particulars": "Brief Profile (in case of appointment of a director)",
-            "Details": "Mr. Pradyuman Patel is a Science Graduate, having over 35 years of experience as a serial entrepreneur, ventured into diverse business sectors, such as timber trading, real estate development, ship building, oxygen plant, chemical plant etc."
-          },
-          {
-            "Sr.no": "5",
-            "Particulars": "Disclosure of relationship between Directors (in case of appointment of a director)",
-            "Details": "No Relationship with Directors"
-          }
-        ]
-      },
-      {
-        "page": 5,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr.no": "1",
-            "Particulars": "Name of the Director",
-            "Details": "Mr. Hiren Sanghvi (DIN: 01310326)"
-          },
-          {
-            "Sr.no": "2",
-            "Particulars": "Reason for change viz appointment, re-appointment, resignation, removal, death or otherwise",
-            "Details": "Appointment as an Additional Director designated as Executive- Whole Time Director (Professional) of the company. Reason: For better corporate governance and to meet / comply provision of Companies Act, 2013 and SEBI (LODR) Regulations, 2015."
-          },
-          {
-            "Sr.no": "3",
-            "Particulars": "Date of Appointment & terms of appointment",
-            "Details": "With effect from December 07, 2026 Tenure: 3 years w.e.f. 07/12/2026 to 06/12/2029. As agreed between Board of Directors and Mr. Hiren Sanghvi."
-          },
-          {
-            "Sr.no": "4",
-            "Particulars": "Brief Profile (in case of appointment of a director)",
-            "Details": "Mr. Hiren Sanghvi is a commerce graduate from Mumbai University and an MBA from chetna’s institute of management studies specializing in finance from Mumbai. He has experience of 10 years in financial services industry and money management."
-          },
-          {
-            "Sr.no": "5",
-            "Particulars": "Disclosure of relationship between Directors (in case of appointment of a director)",
-            "Details": "No Relationship with Directors"
-          }
-        ]
-      },
-      {
-        "page": 6,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr.no": "1",
-            "Particulars": "Name of the Director",
-            "Details": "Mr. Gautam Bharatbhai Sachapara (DIN: 07892239)"
-          },
-          {
-            "Sr.no": "2",
-            "Particulars": "Reason for change viz appointment, re-appointment, resignation, removal, death or otherwise",
-            "Details": "Appointment as an Additional Director designated as Non- Executive- Non-Independent (Professional) of the company. Reason: For better corporate governance and to meet / comply provision of Companies Act, 2013 and SEBI (LODR) Regulations, 2015."
-          },
-          {
-            "Sr.no": "3",
-            "Particulars": "Date of Appointment & terms of appointment",
-            "Details": "With effect from December 07, 2026"
-          },
-          {
-            "Sr.no": "4",
-            "Particulars": "Brief Profile (in case of appointment of a director)",
-            "Details": "Mr. Gautam Bharatbhai Sachapara is a Fellow Member of the Institute of Company Secretaries of India (ICSI). He has extensive and diverse experience across key areas of corporate and securities laws, with particular expertise in the Companies Act, 2013 and the rules made under it, and in the SEBI Act, 1992 and the various regulations framed by the Securities and Exchange Board of India thereunder. His areas of practice include advising companies on corporate governance, statutory and regulatory compliance, and secretarial matters. He also conducts legal and secretarial due diligence for transactions and investments. In addition, he has worked on corporate restructuring exercises, including mergers, amalgamations, demergers and other schemes of arrangement, handling them from structuring and documentation through to regulatory approvals."
-          },
-          {
-            "Sr.no": "5",
-            "Particulars": "Disclosure of relationship between Directors (in case of appointment of a director)",
-            "Details": "No Relationship with Directors"
-          }
-        ]
-      },
-      {
-        "page": 7,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr.no": "1",
-            "Particulars": "Name of the Director",
-            "Details": "Mr. Saroj Kumar Choudhury (DIN: 11143083)"
-          },
-          {
-            "Sr.no": "2",
-            "Particulars": "Reason for change viz appointment, re-appointment, Resignation, removal, death or otherwise",
-            "Details": "Mr. Saroj Kumar Choudhury was appointed as Managing director of the Company on July 10, 2025 as Managing Director for the term of three financial years w.e.f. from July 10, 2025 till July 09, 2028, Due to other professional engagement he wishes to step down from Managing Director and Continues to be in designation of Non-Executive Non- Independent Director of the Company."
-          },
-          {
-            "Sr.no": "3",
-            "Particulars": "Date of Appointment/Cessation",
-            "Details": "w.e.f. December 07, 2026"
-          },
-          {
-            "Sr.no": "4",
-            "Particulars": "Brief Profile (in case of appointment)",
-            "Details": "Mr. Saroj Kumar Choudhury has a MBA degree and having experience of more than 25 years in the field of Finance."
-          },
-          {
-            "Sr.no": "5.",
-            "Particulars": "Disclosure of relationship between Directors (in case of appointment of a director)",
-            "Details": "No relation with other Directors on Board."
           }
         ]
       }
