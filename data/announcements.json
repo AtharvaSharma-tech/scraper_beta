@@ -1,5 +1,771 @@
 [
   {
+    "NEWSID": "25a19f3e-2649-49b6-935c-9cd20cc56793",
+    "SCRIP_CD": 532978,
+    "XML_NAME": "ANN_532978_25A19F3E-2649-49B6-935C-9CD20CC56793",
+    "NEWSSUB": "Bajaj Finserv Ltd - 532978 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+    "DT_TM": "2026-12-07T22:54:49.05",
+    "NEWS_DT": "2026-12-07T22:54:49.05",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "8cc26487-9fb6-42b5-b049-233ed52663a0.pdf",
+    "MORE": "",
+    "HEADLINE": "Audio recording of Analyst/ Investors meet held on 07 December 2026",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/bajaj-finserv-ltd/bajajfinsv/532978/",
+    "SLONGNAME": "Bajaj Finserv Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-07T22:54:48",
+    "DissemDT": "2026-12-07T22:54:49.05",
+    "TimeDiff": "00:00:01",
+    "Fld_Attachsize": 197495,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "25a19f3e-2649-49b6-935c-9cd20cc56793",
+    "INVESTOR_PRESENTATION": "a9262588-fad0-4634-8fa2-265251459455.zip",
+    "RECORDID": 15081728,
+    "DataInsDate": "2026-12-07T22:54:49.007",
+    "AUDIO_VIDEO_FILE": "https://www.bseindia.com/xml-data/corpfiling/Attachlive/a9262588-fad0-4634-8fa2-265251459455.zip",
+    "summary": "- The Investor/Analyst Group Meet for Bajaj Finserv Ltd was held on **7 December 2026** in Mumbai, and the presentation made at the meet was submitted to the stock exchanges on the same day.  \n- An audio recording of the meet has been uploaded to the company’s website (https://www.aboutbajajfinserv.com/investor‑relations‑quarterly‑earnings‑conference‑call‑recording‑and‑transcripts).  \n\n*No specific financial figures, dates of financial events, or decisions affecting the company’s finances were disclosed in this announcement.*",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "1be7c985-ad45-4044-83a8-08f768fc543c",
+    "SCRIP_CD": 544890,
+    "XML_NAME": "ANN_544890_1BE7C985-AD45-4044-83A8-08F768FC543C",
+    "NEWSSUB": "Skyways Air Services Ltd - 544890 - Announcement under Regulation 30 (LODR)-Investor Presentation",
+    "DT_TM": "2026-12-07T22:44:14.933",
+    "NEWS_DT": "2026-12-07T22:44:14.933",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "a5eef32a-7b66-4ed2-a9bc-48e5cd91fb8d.pdf",
+    "MORE": "",
+    "HEADLINE": "Investors presentation for the Upcoming Group meeting and one-to-one meeting with Analysts/Investors",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/skyways-air-services-ltd/skyways/544890/",
+    "SLONGNAME": "Skyways Air Services Ltd",
+    "AGENDA_ID": 120,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-07T22:44:14",
+    "DissemDT": "2026-12-07T22:44:14.933",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 5998083,
+    "SUBCATNAME": "Investor Presentation",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The company will present its Investor Presentation at a Group Meeting and one‑on‑one analyst/investor sessions on **Tuesday, 8 December 2026 at 10:00 AM IST** (the meeting was announced on **7 December 2026**). The presentation is also posted on the company website (www.skyways‑air.in) to meet SEBI Regulation 46.  \n\n- The announcement contains **no specific financial figures, forecasts, or decisions**—it only details the timing and regulatory compliance of the upcoming investor presentation.",
+    "key_metrics": {
+      "revenue": "13114.54",
+      "net_profit": "5.08",
+      "operating_profit": "584.72",
+      "total_assets": "19746.98",
+      "total_equity": "8997.07",
+      "total_debt": "521.85",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Particulars": "",
+            "FY24": "10,210.0",
+            "FY25": "16,407.7",
+            "FY26": "21,664.0",
+            "H1 FY27": ""
+          },
+          {
+            "Particulars": "Ocean cargo services",
+            "FY24": "1,649.6",
+            "FY25": "3,945.0",
+            "FY26": "4,226.0",
+            "H1 FY27": "3,997.2"
+          },
+          {
+            "Particulars": "",
+            "FY24": "588.3",
+            "FY25": "1,412.3",
+            "FY26": "1,627.8",
+            "H1 FY27": ""
+          },
+          {
+            "Particulars": "Trucking",
+            "FY24": "373.4",
+            "FY25": "605.1",
+            "FY26": "386.8",
+            "H1 FY27": "335.6"
+          },
+          {
+            "Particulars": "",
+            "FY24": "69.9",
+            "FY25": "108.1",
+            "FY26": "224.3",
+            "H1 FY27": ""
+          },
+          {
+            "Particulars": "Total",
+            "FY24": "12,891.1",
+            "FY25": "22,478.2",
+            "FY26": "28,129.0",
+            "H1 FY27": "25,279.9"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table_index": 0,
+        "row_count": 14,
+        "rows": [
+          {
+            "Particulars (Rs. In Mn)": "Revenue from Operations",
+            "Q2 FY27": "13,114.54",
+            "Q1 FY27": "12,165.34",
+            "Q-o-Q": "7.8%",
+            "Q2 FY26": "6,891.91",
+            "YoY": "90.3%",
+            "H1 FY27": "25,279.89",
+            "H1 FY26": "13,282.00",
+            "YoY_1": "90.3%"
+          },
+          {
+            "Particulars (Rs. In Mn)": "Total Cost of Service",
+            "Q2 FY27": "11,918.59",
+            "Q1 FY27": "11,093.53",
+            "Q-o-Q": "",
+            "Q2 FY26": "6,145.70",
+            "YoY": "",
+            "H1 FY27": "23,012.12",
+            "H1 FY26": "11,845.54",
+            "YoY_1": ""
+          },
+          {
+            "Particulars (Rs. In Mn)": "Employee benefit expenses",
+            "Q2 FY27": "349.35",
+            "Q1 FY27": "357.88",
+            "Q-o-Q": "",
+            "Q2 FY26": "288.53",
+            "YoY": "",
+            "H1 FY27": "707.24",
+            "H1 FY26": "570.64",
+            "YoY_1": ""
+          },
+          {
+            "Particulars (Rs. In Mn)": "Other expenses",
+            "Q2 FY27": "266.96",
+            "Q1 FY27": "214.50",
+            "Q-o-Q": "",
+            "Q2 FY26": "159.54",
+            "YoY": "",
+            "H1 FY27": "481.46",
+            "H1 FY26": "294.19",
+            "YoY_1": ""
+          },
+          {
+            "Particulars (Rs. In Mn)": "Share of net profit of associates",
+            "Q2 FY27": "5.08",
+            "Q1 FY27": "1.81",
+            "Q-o-Q": "",
+            "Q2 FY26": "0.19",
+            "YoY": "",
+            "H1 FY27": "6.9",
+            "H1 FY26": "-0.16",
+            "YoY_1": ""
+          },
+          {
+            "Particulars (Rs. In Mn)": "EBITDA",
+            "Q2 FY27": "584.72",
+            "Q1 FY27": "501.23",
+            "Q-o-Q": "16.7%",
+            "Q2 FY26": "298.33",
+            "YoY": "96.0%",
+            "H1 FY27": "1,085.97",
+            "H1 FY26": "571.47",
+            "YoY_1": "90.0%"
+          },
+          {
+            "Particulars (Rs. In Mn)": "EBITDA Margin",
+            "Q2 FY27": "4.46%",
+            "Q1 FY27": "4.12%",
+            "Q-o-Q": "+34 bps",
+            "Q2 FY26": "4.33%",
+            "YoY": "+13 bps",
+            "H1 FY27": "4.30%",
+            "H1 FY26": "4.30%",
+            "YoY_1": "(1 bps)"
+          },
+          {
+            "Particulars (Rs. In Mn)": "Finance Cost",
+            "Q2 FY27": "119.12",
+            "Q1 FY27": "170.73",
+            "Q-o-Q": "",
+            "Q2 FY26": "112.12",
+            "YoY": "",
+            "H1 FY27": "289.85",
+            "H1 FY26": "219.96",
+            "YoY_1": ""
+          },
+          {
+            "Particulars (Rs. In Mn)": "Depreciation",
+            "Q2 FY27": "46.24",
+            "Q1 FY27": "44.14",
+            "Q-o-Q": "",
+            "Q2 FY26": "42.41",
+            "YoY": "",
+            "H1 FY27": "90.38",
+            "H1 FY26": "84.64",
+            "YoY_1": ""
+          },
+          {
+            "Particulars (Rs. In Mn)": "Other Income",
+            "Q2 FY27": "51.61",
+            "Q1 FY27": "86.38",
+            "Q-o-Q": "",
+            "Q2 FY26": "80.24",
+            "YoY": "",
+            "H1 FY27": "138",
+            "H1 FY26": "125.15",
+            "YoY_1": ""
+          },
+          {
+            "Particulars (Rs. In Mn)": "Profit Before Tax",
+            "Q2 FY27": "470.97",
+            "Q1 FY27": "372.76",
+            "Q-o-Q": "26.3%",
+            "Q2 FY26": "224.03",
+            "YoY": "110.2%",
+            "H1 FY27": "843.74",
+            "H1 FY26": "392.03",
+            "YoY_1": "115.2%"
+          },
+          {
+            "Particulars (Rs. In Mn)": "Tax",
+            "Q2 FY27": "139.19",
+            "Q1 FY27": "104.86",
+            "Q-o-Q": "",
+            "Q2 FY26": "79.5",
+            "YoY": "",
+            "H1 FY27": "244.05",
+            "H1 FY26": "137.41",
+            "YoY_1": ""
+          },
+          {
+            "Particulars (Rs. In Mn)": "Profit After Tax",
+            "Q2 FY27": "331.78",
+            "Q1 FY27": "267.89",
+            "Q-o-Q": "23.8%",
+            "Q2 FY26": "144.53",
+            "YoY": "129.6%",
+            "H1 FY27": "599.68",
+            "H1 FY26": "254.62",
+            "YoY_1": "135.5%"
+          },
+          {
+            "Particulars (Rs. In Mn)": "Profit After Tax Margin",
+            "Q2 FY27": "2.53%",
+            "Q1 FY27": "2.20%",
+            "Q-o-Q": "+33 bps",
+            "Q2 FY26": "2.10%",
+            "YoY": "+43 bps",
+            "H1 FY27": "2.37%",
+            "H1 FY26": "1.92%",
+            "YoY_1": "+46 bps"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "table_index": 0,
+        "row_count": 23,
+        "rows": [
+          {
+            "Particulars (INR Mn)": "EQUITY AND LIABILITIES",
+            "30 Sep 2026": "",
+            "31 Mar 2026": ""
+          },
+          {
+            "Particulars (INR Mn)": "Equity Share Capital",
+            "30 Sep 2026": "1,453.43",
+            "31 Mar 2026": "1,164.45"
+          },
+          {
+            "Particulars (INR Mn)": "Other Equity",
+            "30 Sep 2026": "5,816.47",
+            "31 Mar 2026": "2,161.97"
+          },
+          {
+            "Particulars (INR Mn)": "Shareholders' Fund",
+            "30 Sep 2026": "7,269.91",
+            "31 Mar 2026": "3,326.42"
+          },
+          {
+            "Particulars (INR Mn)": "Non-controlling Interest",
+            "30 Sep 2026": "1,727.17",
+            "31 Mar 2026": "1,620.93"
+          },
+          {
+            "Particulars (INR Mn)": "Total Equity",
+            "30 Sep 2026": "8,997.07",
+            "31 Mar 2026": "4,947.35"
+          },
+          {
+            "Particulars (INR Mn)": "Non-Current Liabilities",
+            "30 Sep 2026": "",
+            "31 Mar 2026": ""
+          },
+          {
+            "Particulars (INR Mn)": "Borrowings",
+            "30 Sep 2026": "521.85",
+            "31 Mar 2026": "1,071.77"
+          },
+          {
+            "Particulars (INR Mn)": "Lease Liabilities",
+            "30 Sep 2026": "7.02",
+            "31 Mar 2026": "4.71"
+          },
+          {
+            "Particulars (INR Mn)": "Other Financial Liabilities",
+            "30 Sep 2026": "6.00",
+            "31 Mar 2026": "5.33"
+          },
+          {
+            "Particulars (INR Mn)": "Provisions",
+            "30 Sep 2026": "81.35",
+            "31 Mar 2026": "64.23"
+          },
+          {
+            "Particulars (INR Mn)": "Total Non-current Liabilities",
+            "30 Sep 2026": "616.22",
+            "31 Mar 2026": "1,146.04"
+          },
+          {
+            "Particulars (INR Mn)": "Current Liabilities",
+            "30 Sep 2026": "",
+            "31 Mar 2026": ""
+          },
+          {
+            "Particulars (INR Mn)": "Borrowings",
+            "30 Sep 2026": "4,719.15",
+            "31 Mar 2026": "5,168.80"
+          },
+          {
+            "Particulars (INR Mn)": "Lease Liabilities",
+            "30 Sep 2026": "18.86",
+            "31 Mar 2026": "19.85"
+          },
+          {
+            "Particulars (INR Mn)": "Trade Payables",
+            "30 Sep 2026": "4,568.19",
+            "31 Mar 2026": "3,445.14"
+          },
+          {
+            "Particulars (INR Mn)": "Other Financial Liabilities",
+            "30 Sep 2026": "277.78",
+            "31 Mar 2026": "110.23"
+          },
+          {
+            "Particulars (INR Mn)": "Provisions",
+            "30 Sep 2026": "12.67",
+            "31 Mar 2026": "11.13"
+          },
+          {
+            "Particulars (INR Mn)": "Other Current Liabilities",
+            "30 Sep 2026": "480.47",
+            "31 Mar 2026": "216.11"
+          },
+          {
+            "Particulars (INR Mn)": "Current Tax Liabilities (Net)",
+            "30 Sep 2026": "56.57",
+            "31 Mar 2026": "17.73"
+          },
+          {
+            "Particulars (INR Mn)": "Total Current Liabilities",
+            "30 Sep 2026": "10,133.69",
+            "31 Mar 2026": "8,989.00"
+          },
+          {
+            "Particulars (INR Mn)": "Total Liabilities",
+            "30 Sep 2026": "10,749.91",
+            "31 Mar 2026": "10,135.04"
+          },
+          {
+            "Particulars (INR Mn)": "Total Equity and Liabilities",
+            "30 Sep 2026": "19,746.98",
+            "31 Mar 2026": "15,082.39"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "table_index": 1,
+        "row_count": 24,
+        "rows": [
+          {
+            "Particulars (INR Mn)": "ASSETS",
+            "30 Sep 2026": "",
+            "31 Mar 2026": ""
+          },
+          {
+            "Particulars (INR Mn)": "Non-Current Assets",
+            "30 Sep 2026": "",
+            "31 Mar 2026": ""
+          },
+          {
+            "Particulars (INR Mn)": "Property, Plant and Equipment",
+            "30 Sep 2026": "1,817.37",
+            "31 Mar 2026": "1,215.32"
+          },
+          {
+            "Particulars (INR Mn)": "Capital WIP",
+            "30 Sep 2026": "661.27",
+            "31 Mar 2026": "751.28"
+          },
+          {
+            "Particulars (INR Mn)": "Right-of-use Assets",
+            "30 Sep 2026": "23.71",
+            "31 Mar 2026": "22.68"
+          },
+          {
+            "Particulars (INR Mn)": "Goodwill",
+            "30 Sep 2026": "986.68",
+            "31 Mar 2026": "986.60"
+          },
+          {
+            "Particulars (INR Mn)": "Other Intangible Assets",
+            "30 Sep 2026": "306.40",
+            "31 Mar 2026": "295.05"
+          },
+          {
+            "Particulars (INR Mn)": "Investments",
+            "30 Sep 2026": "17.23",
+            "31 Mar 2026": "10.14"
+          },
+          {
+            "Particulars (INR Mn)": "Other Financial Assets",
+            "30 Sep 2026": "625.17",
+            "31 Mar 2026": "580.76"
+          },
+          {
+            "Particulars (INR Mn)": "Income Tax Assets (Net)",
+            "30 Sep 2026": "160.10",
+            "31 Mar 2026": "197.04"
+          },
+          {
+            "Particulars (INR Mn)": "Deferred Tax Assets (Net)",
+            "30 Sep 2026": "78.56",
+            "31 Mar 2026": "67.98"
+          },
+          {
+            "Particulars (INR Mn)": "Other Non-current Assets",
+            "30 Sep 2026": "61.24",
+            "31 Mar 2026": "173.91"
+          },
+          {
+            "Particulars (INR Mn)": "Total Non-current Assets",
+            "30 Sep 2026": "4,737.73",
+            "31 Mar 2026": "4,300.76"
+          },
+          {
+            "Particulars (INR Mn)": "Current Assets",
+            "30 Sep 2026": "",
+            "31 Mar 2026": ""
+          },
+          {
+            "Particulars (INR Mn)": "Inventories",
+            "30 Sep 2026": "15.32",
+            "31 Mar 2026": "7.92"
+          },
+          {
+            "Particulars (INR Mn)": "Investments",
+            "30 Sep 2026": "290.74",
+            "31 Mar 2026": "282.39"
+          },
+          {
+            "Particulars (INR Mn)": "Trade Receivables",
+            "30 Sep 2026": "8,626.13",
+            "31 Mar 2026": "5,794.77"
+          },
+          {
+            "Particulars (INR Mn)": "Cash & Bank Balances",
+            "30 Sep 2026": "2,345.69",
+            "31 Mar 2026": "1,875.40"
+          },
+          {
+            "Particulars (INR Mn)": "Loans",
+            "30 Sep 2026": "102.59",
+            "31 Mar 2026": "11.71"
+          },
+          {
+            "Particulars (INR Mn)": "Other Financial Assets",
+            "30 Sep 2026": "2,257.75",
+            "31 Mar 2026": "1,668.82"
+          },
+          {
+            "Particulars (INR Mn)": "Other Current Assets",
+            "30 Sep 2026": "1,359.61",
+            "31 Mar 2026": "1,129.21"
+          },
+          {
+            "Particulars (INR Mn)": "Assets Held for Sale",
+            "30 Sep 2026": "11.41",
+            "31 Mar 2026": "11.41"
+          },
+          {
+            "Particulars (INR Mn)": "Total Current Assets",
+            "30 Sep 2026": "15,009.25",
+            "31 Mar 2026": "10,781.63"
+          },
+          {
+            "Particulars (INR Mn)": "Total Assets",
+            "30 Sep 2026": "19,746.98",
+            "31 Mar 2026": "15,082.39"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "194315c5-d799-4479-9d52-45266c6f50ca",
+    "SCRIP_CD": 543712,
+    "XML_NAME": "ANN_543712_194315C5-D799-4479-9D52-45266C6F50CA",
+    "NEWSSUB": "Abans Financial Services Ltd - 543712 - Announcement under Regulation 30 (LODR)-Change in Management",
+    "DT_TM": "2026-12-07T22:43:39.033",
+    "NEWS_DT": "2026-12-07T22:43:39.033",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "2e1002ca-3a44-434b-839d-36e1b9f74b4d.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation for change in Management",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/abans-financial-services-ltd/afsl/543712/",
+    "SLONGNAME": "Abans Financial Services Ltd",
+    "AGENDA_ID": 124,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-07T22:43:39",
+    "DissemDT": "2026-12-07T22:43:39.033",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1557862,
+    "SUBCATNAME": "Change in Management",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- Mr. Vinod Sagar, Manager – Commodities and designated Senior Management Personnel of Abans Financial Services Ltd., submitted his resignation on 8 September 2026; the company accepted it and the resignation became effective at the close of business on 7 December 2026.  \n- The announcement is a regulatory filing under SEBI LODR Regulation 30 (with Annexure A) and contains no financial figures, transactions, or monetary decisions.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "76955861-60a4-4fed-a11b-cd0c9bc1cd5f",
+    "SCRIP_CD": 532847,
+    "XML_NAME": "ANN_532847_76955861-60A4-4FED-A11B-CD0C9BC1CD5F",
+    "NEWSSUB": "Hilton Metal Forging Ltd - 532847 - Revision Of Outcome Of Board Meeting Dated 7Th December 2026",
+    "DT_TM": "2026-12-07T22:40:00.99",
+    "NEWS_DT": "2026-12-07T22:40:00.99",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "18f99d32-9615-402a-9d0e-b3856ebec3eb.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find enclosed",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/hilton-metal-forging-ltd/hilton/532847/",
+    "SLONGNAME": "Hilton Metal Forging Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-07T22:40:00",
+    "DissemDT": "2026-12-07T22:40:00.99",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 374132,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The Board approved a preferential issue of **2,86,20,000 warrants** (each convertible into one equity share of ₹10 face value) at **₹17.40 per warrant** (including a ₹7.40 premium), amounting to **₹49,79,88,000** in total. Payment terms: **25% upfront (₹4.35 per warrant, ₹12,44,97,000)** payable before allotment and **75% on conversion (₹13.05 per warrant, ₹37,34,91,000)**; the warrants are exercisable in one or more tranches within **18 months** of",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 10,
+        "rows": [
+          {
+            "col_1": "1",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Type of securities proposed to be issued",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "Warrants, each convertible into one Equity Share of face value Rs. 10/-",
+            "Details": "",
+            "col_9": ""
+          },
+          {
+            "col_1": "2",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Type of issuance",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "Preferential issue under Chapter V of the SEBI ICDR Regulations",
+            "Details": "",
+            "col_9": ""
+          },
+          {
+            "col_1": "3",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Total number of securities and total amount",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "2,86,20,000 Warrants aggregating to Rs. 49,79,88,000/-",
+            "Details": "",
+            "col_9": ""
+          },
+          {
+            "col_1": "4",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Names of investors, number of investors and post-allotment holding",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "16 proposed allottees, as per Annexure B",
+            "Details": "",
+            "col_9": ""
+          },
+          {
+            "col_1": "5",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Issue price",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "Rs. 17.40/- per Warrant (including premium of Rs. 7.40/-)",
+            "Details": "",
+            "col_9": ""
+          },
+          {
+            "col_1": "6",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Upfront payment",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "At least 25% of the issue price, i.e. Rs. 4.35/- per Warrant (Rs. 12,44,97,000/- in aggregate), payable on or before allotment",
+            "Details": "",
+            "col_9": ""
+          },
+          {
+            "col_1": "7",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Balance payment",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "75%, i.e. Rs. 13.05/- per Warrant (Rs. 37,34,91,000/- in aggregate), payable on exercise of the conversion right",
+            "Details": "",
+            "col_9": ""
+          },
+          {
+            "col_1": "8",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Conversion ratio and tenure",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "One Equity Share per Warrant, exercisable in one or more tranches within 18 months from the date of allotment of Warrants",
+            "Details": "",
+            "col_9": ""
+          },
+          {
+            "col_1": "9",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Lapse and forfeiture",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "Warrants not exercised within 18 months shall lapse and the amount paid on them shall be forfeited",
+            "Details": "",
+            "col_9": ""
+          },
+          {
+            "col_1": "10",
+            "Sr.": "",
+            "col_3": "",
+            "col_4": "Lock-in",
+            "Particulars": "",
+            "col_6": "",
+            "col_7": "As specified under Chapter V of the SEBI ICDR Regulations",
+            "Details": "",
+            "col_9": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "30e9dd9c-3024-4cb7-b620-c397c17bc7bf",
+    "SCRIP_CD": 544579,
+    "XML_NAME": "ANN_544579_30E9DD9C-3024-4CB7-B620-C397C17BC7BF",
+    "NEWSSUB": "Anantam Highways Trust - 544579 - Reg 23(5)(i): Disclosure of material issue",
+    "DT_TM": "2026-12-07T22:38:46.08",
+    "NEWS_DT": "2026-12-07T22:38:46.08",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "c69eff73-71ce-4a18-ba97-e0626773a06d.pdf",
+    "MORE": "",
+    "HEADLINE": "Anantam Highways Trust has informed the Exchange regarding Disclosure of material issue",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/anantam-highways-trust/anantam/544579/",
+    "SLONGNAME": "Anantam Highways Trust",
+    "AGENDA_ID": null,
+    "TotalPageCnt": 13,
+    "News_submission_dt": "2026-12-07T22:38:46",
+    "DissemDT": "2026-12-07T22:38:46.08",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 450314,
+    "SUBCATNAME": null,
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "99af1452-3d3e-43c5-a6d7-4b90f61f41a5",
     "SCRIP_CD": 540699,
     "XML_NAME": "ANN_540699_99AF1452-3D3E-43C5-A6D7-4B90F61F41A5",
@@ -16618,2577 +17384,5 @@
         ]
       }
     ]
-  },
-  {
-    "NEWSID": "b070a6ef-a433-4b2b-9046-ba20ab8385c1",
-    "SCRIP_CD": 500413,
-    "XML_NAME": "ANN_500413_B070A6EF-A433-4B2B-9046-BA20AB8385C1",
-    "NEWSSUB": "Thomas Cook (India) Ltd - 500413 - Intimation Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-    "DT_TM": "2026-12-07T19:21:39.333",
-    "NEWS_DT": "2026-12-07T19:21:39.333",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "f4f5a28d-9e00-43f5-b6cc-abd5c59b7fc7.pdf",
-    "MORE": "",
-    "HEADLINE": "We hereby enclose the Corrigendum to the notice of the NCLT convened meeting of Equity Shareholders of Thomas Cook (India) Limited.",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/thomas-cook-(india)-ltd/thomascook/500413/",
-    "SLONGNAME": "Thomas Cook (India) Ltd",
-    "AGENDA_ID": 48,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:21:39",
-    "DissemDT": "2026-12-07T19:21:39.333",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 392144,
-    "SUBCATNAME": "Court Convened Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "368ce86b-14a8-48f9-a786-91bd15fbf25c",
-    "SCRIP_CD": 544553,
-    "XML_NAME": "ANN_544553_368CE86B-14A8-48F9-A786-91BD15FBF25C",
-    "NEWSSUB": "M P K Steels (I) Ltd - 544553 - Notice Of The 22Nd Annual General Meeting And Annual Report For The Financial Year 2025-26",
-    "DT_TM": "2026-12-07T19:21:16.27",
-    "NEWS_DT": "2026-12-07T19:21:16.27",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "0791904e-58ac-44cc-b4dc-9afecbb12d4c.pdf",
-    "MORE": "",
-    "HEADLINE": "Notice of the 22nd Annual General Meeting and Annual Report for the Financial Year 2025-26",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/m-p-k-steels-(i)-ltd/mpksteels/544553/",
-    "SLONGNAME": "M P K Steels (I) Ltd",
-    "AGENDA_ID": 3,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:21:16",
-    "DissemDT": "2026-12-07T19:21:16.27",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 23686792,
-    "SUBCATNAME": "AGM",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "25879.71",
-      "net_profit": "605.85",
-      "operating_profit": "252.93",
-      "total_assets": "3566.75",
-      "total_equity": "1090.12",
-      "total_debt": "1",
-      "eps": "2021",
-      "dividend": "",
-      "face_value": "10",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 18,
-        "table_index": 1,
-        "row_count": 2,
-        "rows": [
-          {
-            "Total Income": "Expenses",
-            "25,944.35": "",
-            "20,802.79": ""
-          },
-          {
-            "Total Income": "Operating Expenses",
-            "25,944.35": "24,816.09",
-            "20,802.79": "19,809.23"
-          }
-        ]
-      },
-      {
-        "page": 18,
-        "table_index": 2,
-        "row_count": 2,
-        "rows": [
-          {
-            "Finance Cost": "Total Expenses",
-            "165.90": "25,051.34",
-            "178.04": "20,031.33"
-          },
-          {
-            "Finance Cost": "Profit before Exceptional items",
-            "165.90": "893.01",
-            "178.04": "771.46"
-          }
-        ]
-      },
-      {
-        "page": 18,
-        "table_index": 5,
-        "row_count": 2,
-        "rows": [
-          {
-            "Deferred tax": "Total Tax Expense",
-            "21.90": "287.16",
-            "168.31": "257.32"
-          },
-          {
-            "Deferred tax": "Profit/(Loss) After Tax",
-            "21.90": "605.85",
-            "168.31": "573.58"
-          }
-        ]
-      },
-      {
-        "page": 59,
-        "table_index": 1,
-        "row_count": 2,
-        "rows": [
-          {
-            "Other Income": "Total Revenue",
-            "120.71": "7,076.00",
-            "47.71": "13,802.38",
-            "256.72": "18,917.26",
-            "144.59": "20,802.79",
-            "64.64": "25,944.35"
-          },
-          {
-            "Other Income": "EBITDA",
-            "120.71": "252.93",
-            "47.71": "272.44",
-            "256.72": "698.26",
-            "144.59": "993.56",
-            "64.64": "1,128.26"
-          }
-        ]
-      },
-      {
-        "page": 68,
-        "table_index": 2,
-        "row_count": 2,
-        "rows": [
-          {
-            "col_1": "",
-            "Name of the Shareholder": "",
-            "col_3": "",
-            "Class of": "Shares",
-            "31.03.2026": "% held",
-            "col_6": "No. of Shares held",
-            "31.03.2025": "% held",
-            "col_8": "No. of Shares held"
-          },
-          {
-            "col_1": "",
-            "Name of the Shareholder": "Manoj Upadhayay",
-            "col_3": "",
-            "Class of": "Equity Shares",
-            "31.03.2026": "31.95%",
-            "col_6": "32.53",
-            "31.03.2025": "46.98%",
-            "col_8": "32.53"
-          }
-        ]
-      },
-      {
-        "page": 78,
-        "table_index": 5,
-        "row_count": 3,
-        "rows": [
-          {
-            "col_1": "",
-            "(Amount in Lakhs)": "Sr. No.",
-            "col_3": "Particulars",
-            "col_4": "Amount Proposed as per Prospectus",
-            "col_5": "Amount Utilised up to 31 March 2026",
-            "col_6": "Unutilised Amount"
-          },
-          {
-            "col_1": "",
-            "(Amount in Lakhs)": "1",
-            "col_3": "Funding Capital Expenditure",
-            "col_4": "965.43",
-            "col_5": "855.41",
-            "col_6": "110.02"
-          },
-          {
-            "col_1": "",
-            "(Amount in Lakhs)": "2",
-            "col_3": "Working Capital Requirement",
-            "col_4": "1,608.07",
-            "col_5": "1,608.07",
-            "col_6": "-"
-          }
-        ]
-      },
-      {
-        "page": 84,
-        "table_index": 0,
-        "row_count": 13,
-        "rows": [
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Elements of Ratio",
-            "19.43%": "",
-            "24.31%": "",
-            "-20%": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Ratios",
-            "19.43%": "Numerator",
-            "24.31%": "Denominator",
-            "-20%": "As at 31st March, 2026",
-            "col_6": "",
-            "col_7": "As at 31st March, 2025",
-            "col_8": ""
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "",
-            "19.43%": "",
-            "24.31%": "",
-            "-20%": "Numerator",
-            "col_6": "Denominator",
-            "col_7": "Numerator",
-            "col_8": "Denominator"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Current Ratio",
-            "19.43%": "Current Assets",
-            "24.31%": "Current Liability",
-            "-20%": "10,173.04",
-            "col_6": "5,647.75",
-            "col_7": "5,816.22",
-            "col_8": "2,742.21"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Debt-Equity Ratio",
-            "19.43%": "Debt (Borrowing)",
-            "24.31%": "Total Equity",
-            "-20%": "1,690.34",
-            "col_6": "5,208.04",
-            "col_7": "1,848.42",
-            "col_8": "2,427.25"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Debt Service Coverage Ratio",
-            "19.43%": "Profit for the year + Finance cost +Depreciation",
-            "24.31%": "Principle Repayment",
-            "-20%": "1,128.25",
-            "col_6": "273.83",
-            "col_7": "1,053.00",
-            "col_8": "256.85"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Return on Equity Ratio",
-            "19.43%": "Profit for the year",
-            "24.31%": "Average Total Equity",
-            "-20%": "605.85",
-            "col_6": "3,817.65",
-            "col_7": "573.58",
-            "col_8": "2,140.46"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Inventory turnover ratio",
-            "19.43%": "Revenue from operation",
-            "24.31%": "Average Inventory",
-            "-20%": "25,879.71",
-            "col_6": "2,967.48",
-            "col_7": "20,658.20",
-            "col_8": "3,164.31"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Trade Receivables turnover ratio",
-            "19.43%": "Revenue from operation",
-            "24.31%": "Average trade receivable",
-            "-20%": "25,879.71",
-            "col_6": "3,208.38",
-            "col_7": "20,658.20",
-            "col_8": "1,203.68"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Trade payables turnover ratio",
-            "19.43%": "Total Purchase",
-            "24.31%": "Average trade payable",
-            "-20%": "22,708.93",
-            "col_6": "3,128.70",
-            "col_7": "18,679.68",
-            "col_8": "1,934.16"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Net capital turnover ratio",
-            "19.43%": "Revenue from operation",
-            "24.31%": "Average working capital = current assets- Current liabilities",
-            "-20%": "25,879.71",
-            "col_6": "3,799.65",
-            "col_7": "20,658.20",
-            "col_8": "2,502.32"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Net profit ratio",
-            "19.43%": "Profit for the year",
-            "24.31%": "Revenue from operation",
-            "-20%": "605.85",
-            "col_6": "25,879.71",
-            "col_7": "573.58",
-            "col_8": "20,658.20"
-          },
-          {
-            "col_1": "",
-            "Return on Capital employed (in %)": "Return on Capital employed",
-            "19.43%": "Profit Before Tax + Finance cost",
-            "24.31%": "Total Equity + Debt (Borrowings) Cash and cash equivalents",
-            "-20%": "1,058.90",
-            "col_6": "5,449.40",
-            "col_7": "1,008.94",
-            "col_8": "4,149.93"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "6e79f5c3-02f4-41db-9d17-262d1771ada3",
-    "SCRIP_CD": 531065,
-    "XML_NAME": "ANN_531065_6E79F5C3-02F4-41DB-9D17-262D1771ADA3",
-    "NEWSSUB": "Oswal Overseas Ltd - 531065 - Intimation Of 42Nd Annual General Meeting Of The Company, Book Closure, Cut -Off Date For E-Voting And Period Of E-Voting",
-    "DT_TM": "2026-12-07T19:20:27.167",
-    "NEWS_DT": "2026-12-07T19:20:27.167",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "972fa272-680c-4e22-aa7e-d6496e3a124b.pdf",
-    "MORE": "",
-    "HEADLINE": "Letter Attached",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/oswal-overseas-ltd/oswalor/531065/",
-    "SLONGNAME": "Oswal Overseas Ltd",
-    "AGENDA_ID": 3,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:20:27",
-    "DissemDT": "2026-12-07T19:20:27.167",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 3605651,
-    "SUBCATNAME": "AGM",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "400.94",
-      "total_debt": "",
-      "dividend": "",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 19,
-        "table_index": 0,
-        "row_count": 13,
-        "rows": [
-          {
-            "Particulars": "Revenue from operations",
-            "For the Financial year ended on 31st March, 2026": "400.94",
-            "For the Financial year ended on 31st March, 2025": "6762.63"
-          },
-          {
-            "Particulars": "Other Income",
-            "For the Financial year ended on 31st March, 2026": "59.92",
-            "For the Financial year ended on 31st March, 2025": "46.68"
-          },
-          {
-            "Particulars": "Total Income",
-            "For the Financial year ended on 31st March, 2026": "460.85",
-            "For the Financial year ended on 31st March, 2025": "6809.31"
-          },
-          {
-            "Particulars": "Increase/Decrease in WIP and Finished Goods",
-            "For the Financial year ended on 31st March, 2026": "452.56",
-            "For the Financial year ended on 31st March, 2025": "2456.92"
-          },
-          {
-            "Particulars": "Profit/Loss before Depreciation, Finance Cost and Taxes",
-            "For the Financial year ended on 31st March, 2026": "(449.88)",
-            "For the Financial year ended on 31st March, 2025": "(739.26)"
-          },
-          {
-            "Particulars": "Financial Charges",
-            "For the Financial year ended on 31st March, 2026": "107.47",
-            "For the Financial year ended on 31st March, 2025": "137.13"
-          },
-          {
-            "Particulars": "Depreciation",
-            "For the Financial year ended on 31st March, 2026": "361.39",
-            "For the Financial year ended on 31st March, 2025": "362.81"
-          },
-          {
-            "Particulars": "Profit / Loss before tax",
-            "For the Financial year ended on 31st March, 2026": "(918.74)",
-            "For the Financial year ended on 31st March, 2025": "(1239.20)"
-          },
-          {
-            "Particulars": "Profit/Loss after Tax",
-            "For the Financial year ended on 31st March, 2026": "(916.99)",
-            "For the Financial year ended on 31st March, 2025": "(1238.43)"
-          },
-          {
-            "Particulars": "Other Comprehensive Income, net of tax",
-            "For the Financial year ended on 31st March, 2026": "4.97",
-            "For the Financial year ended on 31st March, 2025": "2.19"
-          },
-          {
-            "Particulars": "Total Comprehensive Income",
-            "For the Financial year ended on 31st March, 2026": "(912.03)",
-            "For the Financial year ended on 31st March, 2025": "(1236.24)"
-          },
-          {
-            "Particulars": "Earnings per Equity share of Rs. 5/- Basic (Rs.)",
-            "For the Financial year ended on 31st March, 2026": "(7.06)",
-            "For the Financial year ended on 31st March, 2025": "(9.57)"
-          },
-          {
-            "Particulars": "Earnings per Equity share of Rs. 5/- Diluted (Rs)",
-            "For the Financial year ended on 31st March, 2026": "(7.06)",
-            "For the Financial year ended on 31st March, 2025": "(9.57)"
-          }
-        ]
-      },
-      {
-        "page": 19,
-        "table_index": 1,
-        "row_count": 10,
-        "rows": [
-          {
-            "Particulars": "Sugar Division",
-            "For the Financial year ended on 31st March, 2026": "",
-            "For the Financial year ended on 31st March, 2025": ""
-          },
-          {
-            "Particulars": "Start of crushing season",
-            "For the Financial year ended on 31st March, 2026": "Not Started",
-            "For the Financial year ended on 31st March, 2025": "28/11/2024"
-          },
-          {
-            "Particulars": "Close of crushing season",
-            "For the Financial year ended on 31st March, 2026": "NA",
-            "For the Financial year ended on 31st March, 2025": "16/02/2025"
-          },
-          {
-            "Particulars": "Duration (Days)",
-            "For the Financial year ended on 31st March, 2026": "NA",
-            "For the Financial year ended on 31st March, 2025": "81"
-          },
-          {
-            "Particulars": "Recovery (%)",
-            "For the Financial year ended on 31st March, 2026": "NA",
-            "For the Financial year ended on 31st March, 2025": "8.75"
-          },
-          {
-            "Particulars": "Cane crushed (Qtls)",
-            "For the Financial year ended on 31st March, 2026": "NA",
-            "For the Financial year ended on 31st March, 2025": "1069417"
-          },
-          {
-            "Particulars": "Production (Qtls)",
-            "For the Financial year ended on 31st March, 2026": "",
-            "For the Financial year ended on 31st March, 2025": ""
-          },
-          {
-            "Particulars": "White Sugar (Qtls)",
-            "For the Financial year ended on 31st March, 2026": "NIL",
-            "For the Financial year ended on 31st March, 2025": "92100"
-          },
-          {
-            "Particulars": "BISS Sugar (Qtls)",
-            "For the Financial year ended on 31st March, 2026": "NIL",
-            "For the Financial year ended on 31st March, 2025": "1600"
-          },
-          {
-            "Particulars": "Molasses (Qtls)",
-            "For the Financial year ended on 31st March, 2026": "NIL",
-            "For the Financial year ended on 31st March, 2025": "65000"
-          }
-        ]
-      },
-      {
-        "page": 35,
-        "table_index": 0,
-        "row_count": 8,
-        "rows": [
-          {
-            "col_1": "",
-            "Sr": "No.",
-            "col_3": "",
-            "col_4": "",
-            "Key Financial": "Ratios",
-            "col_6": "",
-            "For the year ended": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "",
-            "col_14": ""
-          },
-          {
-            "col_1": "1",
-            "Sr": "1",
-            "col_3": "",
-            "col_4": "",
-            "Key Financial": "Ratio /",
-            "col_6": "",
-            "For the year ended": "",
-            "col_8": "31-",
-            "col_9": "",
-            "col_10": "",
-            "col_11": "31-Mar-",
-            "col_12": "",
-            "col_13": "Variance (%)",
-            "col_14": "Reasons for significant change"
-          },
-          {
-            "col_1": "",
-            "Sr": "",
-            "col_3": "",
-            "col_4": "",
-            "Key Financial": "Measures",
-            "col_6": "",
-            "For the year ended": "",
-            "col_8": "Mar-26",
-            "col_9": "",
-            "col_10": "",
-            "col_11": "25",
-            "col_12": "",
-            "col_13": "",
-            "col_14": ""
-          },
-          {
-            "col_1": "2",
-            "Sr": "",
-            "col_3": "",
-            "col_4": "Current Ratio",
-            "Key Financial": "Current Ratio",
-            "col_6": "",
-            "For the year ended": "0.087",
-            "col_8": "0.087",
-            "col_9": "",
-            "col_10": "0.17",
-            "col_11": "0.17",
-            "col_12": "",
-            "col_13": "(60.22)",
-            "col_14": "The Current Ratio deteriorated during the year primarily due to a significant increase in current liabilities coupled with a lower level of current assets, resulting in increased working capital constraints."
-          },
-          {
-            "col_1": "3",
-            "Sr": "",
-            "col_3": "",
-            "col_4": "Debt-Equity Ratio",
-            "Key Financial": "",
-            "col_6": "",
-            "For the year ended": "(2.74)",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "(54.78)",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "(2,877.09)",
-            "col_14": "The movement in the Debt-Equity Ratio is primarily attributable to the negative net worth of the Company and changes in its overall debt position during the year."
-          },
-          {
-            "col_1": "4",
-            "Sr": "",
-            "col_3": "",
-            "col_4": "Debt Service Coverage Ratio",
-            "Key Financial": "",
-            "col_6": "",
-            "For the year ended": "(4.12)",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "(1.29)",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "872.53",
-            "col_14": "The deterioration in the Debt Service Coverage Ratio is mainly due to continued cash losses and insufficient operating cash flows to adequately service the Company's debt obligations."
-          },
-          {
-            "col_1": "5",
-            "Sr": "",
-            "col_3": "",
-            "col_4": "Return on Equity Ratio (in %)",
-            "Key Financial": "",
-            "col_6": "",
-            "For the year ended": "(95.96)",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "(2842.95)",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "(6,328.44)",
-            "col_14": "The ratio has changed primarily due to the negative shareholders' funds and the losses incurred during the year."
-          },
-          {
-            "col_1": "6",
-            "Sr": "",
-            "col_3": "",
-            "col_4": "Inventory turnover ratio",
-            "Key Financial": "",
-            "col_6": "",
-            "For the year ended": "1.16",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "3.66",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "15.60",
-            "col_14": "The decrease in Inventory Turnover Ratio is attributable to lower consumption/sales in"
-          }
-        ]
-      },
-      {
-        "page": 36,
-        "table_index": 0,
-        "row_count": 4,
-        "rows": [
-          {
-            "7": "8",
-            "Trade Receivables turnover ratio": "Trade payables turnover ratio",
-            "30.05": "0.0005",
-            "153.07": "0.57",
-            "93.77": "(54.46)",
-            "The decrease in the Trade Receivables Turnover Ratio is primarily due to lower revenue from operations during the year and changes in the average trade receivables position.": "The movement in the ratio is mainly attributable to changes in purchases and the average trade payables outstanding during the year."
-          },
-          {
-            "7": "9",
-            "Trade Receivables turnover ratio": "Net capital turnover ratio",
-            "30.05": "(0.062)",
-            "153.07": "(0.50)",
-            "93.77": "(82.90)",
-            "The decrease in the Trade Receivables Turnover Ratio is primarily due to lower revenue from operations during the year and changes in the average trade receivables position.": "The negative ratio reflects the negative working capital position of the Company, wherein current liabilities substantially exceed current assets."
-          },
-          {
-            "7": "10",
-            "Trade Receivables turnover ratio": "Net profit ratio (in %)",
-            "30.05": "(2.27)",
-            "153.07": "(18.31)",
-            "93.77": "411.17",
-            "The decrease in the Trade Receivables Turnover Ratio is primarily due to lower revenue from operations during the year and changes in the average trade receivables position.": "The ratio improved during the year primarily due to a reduction in net losses as compared to the previous financial year."
-          },
-          {
-            "7": "11",
-            "Trade Receivables turnover ratio": "Return on Capital employed (in %)",
-            "30.05": "(61)",
-            "153.07": "(259.70)",
-            "93.77": "675.09",
-            "The decrease in the Trade Receivables Turnover Ratio is primarily due to lower revenue from operations during the year and changes in the average trade receivables position.": "The improvement in the ratio is mainly attributable to a reduction in losses during the year, although the Company continues to face operational and financial challenges."
-          }
-        ]
-      },
-      {
-        "page": 62,
-        "table_index": 0,
-        "row_count": 2,
-        "rows": [
-          {
-            "Particulars": "Principal",
-            "As at March 31, 2026": "8,06,328",
-            "As at March 31, 2025": "6,77,232"
-          },
-          {
-            "Particulars": "Interest on the MSME Dues",
-            "As at March 31, 2026": "2,92,385",
-            "As at March 31, 2025": "1,70,000"
-          }
-        ]
-      },
-      {
-        "page": 92,
-        "table_index": 0,
-        "row_count": 33,
-        "rows": [
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Particulars",
-            "col_2": "Freehold Land",
-            "col_3": "Freehold Buildings",
-            "col_4": "Plant& Machinery",
-            "col_5": "Furniture, Fitting & Equipments/ Installations",
-            "col_6": "Vehicles",
-            "col_7": "Others Equipments",
-            "col_8": "Total",
-            "col_9": "Capital Work-in- Progress",
-            "col_10": "Investment Property"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "",
-            "col_2": "INR",
-            "col_3": "INR",
-            "col_4": "INR",
-            "col_5": "INR",
-            "col_6": "INR",
-            "col_7": "INR",
-            "col_8": "INR",
-            "col_9": "INR",
-            "col_10": "INR"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Year ended 31 March 2025",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Gross Carrying Amount",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Opening Gross Carrying Amount",
-            "col_2": "1,532.14",
-            "col_3": "2,259.79",
-            "col_4": "6,220.57",
-            "col_5": "32.14",
-            "col_6": "4 20.38",
-            "col_7": "20.97",
-            "col_8": "10,485.99",
-            "col_9": "64.08",
-            "col_10": "62.86"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Additions",
-            "col_2": "",
-            "col_3": "-",
-            "col_4": "2.50",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "2.50",
-            "col_9": "-",
-            "col_10": "-"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Disposals of Sale",
-            "col_2": "-",
-            "col_3": "-",
-            "col_4": "-",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-",
-            "col_9": "-",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Disposals of adjustment of Zero WDV Items",
-            "col_2": "-",
-            "col_3": "-",
-            "col_4": "1.31",
-            "col_5": "-4.75",
-            "col_6": "-",
-            "col_7": "3.43",
-            "col_8": "-",
-            "col_9": "-",
-            "col_10": "-"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Closing Gross Carrying Amount as at 31 March 2025",
-            "col_2": "1,532.14",
-            "col_3": "2,259.79",
-            "col_4": "6,224.38",
-            "col_5": "27.39",
-            "col_6": "4 20.38",
-            "col_7": "24.41",
-            "col_8": "10,488.48",
-            "col_9": "64.08",
-            "col_10": "62.86"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Accumulated Depreciation",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Opening Accumulated Depreciation",
-            "col_2": "-",
-            "col_3": "5 71.11",
-            "col_4": "1,375.07",
-            "col_5": "9 .57",
-            "col_6": "1 84.29",
-            "col_7": "15.75",
-            "col_8": "2 ,155.80",
-            "col_9": "-",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Adjustment",
-            "col_2": "-",
-            "col_3": "-",
-            "col_4": "-",
-            "col_5": "",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Depreciation charge during the year",
-            "col_2": "-",
-            "col_3": "71.18",
-            "col_4": "2 51.36",
-            "col_5": "2 .64",
-            "col_6": "34.93",
-            "col_7": "2.70",
-            "col_8": "362.81",
-            "col_9": "-",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Disposals",
-            "col_2": "-",
-            "col_3": "-",
-            "col_4": "-",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-",
-            "col_9": "-",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Other Adjustments",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "-",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Closing Accumulated Depreciation as at 31 March 2025",
-            "col_2": "-",
-            "col_3": "6 42.29",
-            "col_4": "1,626.43",
-            "col_5": "12.21",
-            "col_6": "2 19.22",
-            "col_7": "18.45",
-            "col_8": "2 ,518.60",
-            "col_9": "-",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Net Carrying Amount as at 31 March 2025",
-            "col_2": "1,532.14",
-            "col_3": "1,617.50",
-            "col_4": "4,597.95",
-            "col_5": "15.18",
-            "col_6": "2 01.16",
-            "col_7": "5.96",
-            "col_8": "7 ,969.88",
-            "col_9": "64.08",
-            "col_10": "62.86"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Year ended 31 March 2026",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Gross Carrying Amount",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Opening Gross Carrying Amount",
-            "col_2": "1,532.14",
-            "col_3": "2,259.79",
-            "col_4": "6,224.38",
-            "col_5": "27.39",
-            "col_6": "4 20.38",
-            "col_7": "24.41",
-            "col_8": "10,488.48",
-            "col_9": "64.08",
-            "col_10": "62.86"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Additions",
-            "col_2": "",
-            "col_3": "-",
-            "col_4": "-",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Disposals of Sale",
-            "col_2": "-",
-            "col_3": "-",
-            "col_4": "",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-",
-            "col_9": "-",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Other Adjustments",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "-",
-            "col_5": "-",
-            "col_6": "",
-            "col_7": "-",
-            "col_8": "-",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Closing Gross Carrying Amount as at 31 March 2026",
-            "col_2": "1,532.14",
-            "col_3": "2,259.79",
-            "col_4": "6,224.38",
-            "col_5": "27.39",
-            "col_6": "4 20.38",
-            "col_7": "24.41",
-            "col_8": "10,488.48",
-            "col_9": "64.08",
-            "col_10": "62.86"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Accumulated Depreciation",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Opening Accumulated Depreciation",
-            "col_2": "-",
-            "col_3": "6 42.29",
-            "col_4": "1,626.43",
-            "col_5": "1 2.21",
-            "col_6": "2 19.22",
-            "col_7": "18.45",
-            "col_8": "2 ,518.60",
-            "col_9": "-",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Adjustment",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "-",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Depreciation charge during the year",
-            "col_2": "-",
-            "col_3": "71.18",
-            "col_4": "2 51.42",
-            "col_5": "2 .60",
-            "col_6": "34.24",
-            "col_7": "1.95",
-            "col_8": "361.39",
-            "col_9": "-",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Disposals",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "-",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Other Adjustments",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "-",
-            "col_9": "",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Closing Accumulated Depreciation as at 31 March 2026",
-            "col_2": "-",
-            "col_3": "7 13.46",
-            "col_4": "1,877.85",
-            "col_5": "14.81",
-            "col_6": "2 53.46",
-            "col_7": "20.40",
-            "col_8": "2 ,880.00",
-            "col_9": "-",
-            "col_10": ""
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "Net Carrying Amount as at 31 March. 2026",
-            "col_2": "1,532.14",
-            "col_3": "1,546.32",
-            "col_4": "4,346.52",
-            "col_5": "12.58",
-            "col_6": "1 66.92",
-            "col_7": "4.00",
-            "col_8": "7 ,608.48",
-            "col_9": "64.08",
-            "col_10": "62.86"
-          },
-          {
-            "Note: 3 Property, Plant and Equipment (PPE)": "No Borrowing cost are capitalized either on PPE or on Asset under construction (CWIP). - Investment Property includes freehold land recognised as per cost model under IND AS - 40. - Charge on PPE Entire PPE (except Vehicle) is subject to First Charge to secure bank Loans. Respective vehilces are also subject to charge to secure the Loan availed to acquire the same. A) Capital work-in-progress - Ageing Particulars Less than 1 year 1-2 Years 2-3 Years More than 3 Year Total -Projects In Progress - 6 4.08 - 64.08 -Projects temporarily suspended - - - - -",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": ""
-          }
-        ]
-      },
-      {
-        "page": 93,
-        "table_index": 0,
-        "row_count": 27,
-        "rows": [
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "4. Financial Assets - Loans",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "(Unsecured, considered good unless otherwise stated)",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Security Deposits",
-            "col_2": "6 .38",
-            "col_3": "6 .38"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "6.38",
-            "col_3": "6 .38"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Current Non-Current",
-            "col_2": "- 6.38",
-            "col_3": "- 6 .38"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "5. Other Non Current Assets",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Advances other than Capital Advances - Other Advances (includes advances for AMC services, insurance, fee and license) Tax and duties Recoverable Taxes under protest/appeal",
-            "col_2": "- - 0 .23 -",
-            "col_3": "- 3 .12 1 .78 -"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "0 .23",
-            "col_3": "4 .91"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Note: Based on a legal opinion received from Advocate Luv Agarwal stating that the pending demands are time-barred by limitation, the Company has written off the amount of ₹ 29,39,952 from Taxes under protest/appeal. The amount has been transferred to “Unclaimed Balances Written Off” and charged under the head “Other Expenses” in the Statement of Profit and Loss for the year ended 31st March 2025. In relation to an amount of ₹ 1,78,469 which was shown under “Other Current Assets” as “Amount Paid Under Protest”, during the current financial year, a favorable order has been received, and hence, the amount has been reclassified and transferred to “Tax and duties Recoverable”.",
-            "col_2": "",
-            "col_3": ""
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "6. Inventories (As taken,valued & certified by the Management)",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "(a) Raw Materials (at Cost) (b) Work-in-progress (at Cost including appropriate overhead) (c) Finished Goods (at lower of cost and Net realisable value) (d) Stores and spares (at Cost) (e) Power (Banked) (at Cost)",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "- - - 192.59 -",
-            "col_3": "- - 431.11 265.75 21.45"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "192.59",
-            "col_3": "718.32"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "7. Trade Receivables",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Trade Receivables considered good - Unsecured",
-            "col_2": "1 .96",
-            "col_3": "24.69"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "1 .96",
-            "col_3": "24.69"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "NotradeorotherreceivableareduefromdirectorsorotherofficersoftheCompanyeitherseverallyorjointlywithanyotherperson.Norany trade or other receivable are due from firms or private companies respectively in which any director is a partner, a director or a member. Trade receivables are non-interest bearing and are generally on terms of about 180 days. In the opinion of the Board of Directors, all the trade receivables are good for recovery.",
-            "col_2": "",
-            "col_3": ""
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Ageing Schedule",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "A) Undisputed Trade Receivables - Considered Good",
-            "col_2": "",
-            "col_3": ""
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Less than 6 Months",
-            "col_2": "1.96",
-            "col_3": "20.47"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "6 Months - 1 year",
-            "col_2": "-",
-            "col_3": "3.08"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "1-2 years",
-            "col_2": "-",
-            "col_3": "1.06"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "2- 3 years",
-            "col_2": "-",
-            "col_3": "0.08"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "More than 3 year",
-            "col_2": "-",
-            "col_3": "-"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "1.96",
-            "col_3": "24.69"
-          }
-        ]
-      },
-      {
-        "page": 95,
-        "table_index": 0,
-        "row_count": 21,
-        "rows": [
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Issued, subscribed and fully paid up",
-            "col_2": "No.",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "At 31 Mar 2026 Increase/(decrease) during the year",
-            "col_2": "129.22 -",
-            "col_3": "646.11 -"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "At 31 Mar 2026",
-            "col_2": "129.22",
-            "col_3": "646.11"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "The Company had split up its existing shares of Rs10/- each into Rs5/- each per equity shares",
-            "col_2": "",
-            "col_3": ""
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Equity Component of Redeemable Preference Shares of INR 10 each issued and fully paid",
-            "col_2": "No.",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "At 31 March 2026 Increase/(decrease) during the year",
-            "col_2": "150.00 -",
-            "col_3": "1,019.79 -"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "At 31 Mar 2026",
-            "col_2": "150.00",
-            "col_3": "1,019.79"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "This note covers the Equity Component of the issued Convertible Preference Shares. The Liability Component is reflected in financial Liabilities.",
-            "col_2": "",
-            "col_3": ""
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "11. Other Equity",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Securities Premium Reserve Retained Earnings",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "1,590.11 -4,211.59",
-            "col_3": "1,590.11 -3,299.57"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "-2,621.48",
-            "col_3": "-1,709.46"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Reserves and Surplus Other Reserve",
-            "col_2": "-4,211.59 1,590.11",
-            "col_3": "-3,299.57 1,590.11"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Securities Premium Reserve",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Opening Balance Appropriations during the year",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "1,590.11 -",
-            "col_3": "1,590.11 -"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Closing Balance",
-            "col_2": "1,590.11",
-            "col_3": "1,590.11"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Retained Earnings",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Opening Balance Net Profit for the period Items of other Comprehensive Income recognised directly in retained Earnings Appropriation for Molasses Storage Fund",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "-3,299.57 -916.99 4.97",
-            "col_3": "-2,062.35 -1,238.43 2 .19 -0.98 -"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Closing Balance",
-            "col_2": "-4,211.59",
-            "col_3": "-3,299.57"
-          }
-        ]
-      },
-      {
-        "page": 96,
-        "table_index": 0,
-        "row_count": 17,
-        "rows": [
-          {
-            "12. Borrowings": "",
-            "col_2": "Effective Interest rate",
-            "col_3": "Maturity",
-            "col_4": "Installment (No.)",
-            "col_5": "March 31, 2026",
-            "col_6": "March 31, 2025"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "INR",
-            "col_6": "INR"
-          },
-          {
-            "12. Borrowings": "Non-Current Borrowings Term Loan From Banks (i) Liability Component of compound financial instrument (Unsecured) (ii) Vehicle Loans (Secured)( Refer note no. 30) (iii) Soft Loan from SBI (SAFASU 2018) (iv) Liability Component of compound financial instrument (Unsecured) (v) GECL- EXTENTION 1.0 Unsecured Loans - From Directors (Unsecured) (Refer Note No. 25) - From Intercorporate (Unsecured) Total borrowings Less: Current maturities of debt Less: Current maturities of vehicle Loans Less: Interest accrued and due Non current borrowings Less: Debit balance of wc Non current borrowings",
-            "col_2": "0.17 As per notes 0.05 0.15 0.07",
-            "col_3": "January 2016- January 2036 February 2016-February 2036 Nov 2018- June 2024 December 2020- December 2040 / March 2021-March 2041 Jan 2022- Jan 2027",
-            "col_4": "Lumpsum As per notes 60.00 Lumpsum 36.00",
-            "col_5": "133.92 2 7.43 - 113.06 185.00 - 1 ,886.45 5 5.40 2,401.26 - 194.46 -24.02 -5.40",
-            "col_6": "1 11.41 56.35 - 1 01.83 2 61.76 - 1,534.89 55.40 2 ,121.64 -166.68 - 31.18 -5.40"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "2,177.38",
-            "col_6": "1 ,918.38"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "-",
-            "col_6": "-"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "2,177.38",
-            "col_6": "1 ,918.38"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "Effective Interest rate",
-            "col_3": "Maturity",
-            "col_4": "",
-            "col_5": "March 31, 2026",
-            "col_6": "March 31, 2025"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "INR",
-            "col_6": "INR"
-          },
-          {
-            "12. Borrowings": "Current borrowings (A) Loans repayable on demand Secured From SBI Total Current borrowings Add: Adjusted in Non Current Borrowings Current borrowings (B) Other financial liablities Current Current maturities of debt Current maturities of vehicle Loans Interest accrued and due",
-            "col_2": "0 .12",
-            "col_3": "On Demand",
-            "col_4": "",
-            "col_5": "441.98",
-            "col_6": "-25.94 467.92"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "441.98",
-            "col_6": "467.92"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "-",
-            "col_6": "-"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "4 41.98",
-            "col_6": "4 67.92"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "46,112.00",
-            "col_6": "4 5,747.00"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "INR",
-            "col_6": "INR"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "1 94.46 24.02 5 .40",
-            "col_6": "166.68 3 1.18 5.40"
-          },
-          {
-            "12. Borrowings": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "223.88",
-            "col_6": "203.26"
-          },
-          {
-            "12. Borrowings": "At31March2025therewere15000000no.ofredeemablepreferencesharesinissue.EachsharehasaparvalueofINR10.Preferenceshareswillberedeemedin2036:Rs.60000000andintheyear2040Rs.90000000atpar.Thepreferencesharescarryadividendof0.1%per annum,payableyearlyinarrearson31March.Thedividendrightsarenon-cumulative.ThepreferencesharesrankaheadoftheEquitysharesintheeventofaliquidation.ThepresentationoftheliabilityandEquityportionsofthesesharesisexplainedinthesummaryofsignificant Accounting policies. As at 31 March 2025, there is a GECL Looan of Rs. 5,00,00,000 Sanctioned on 13/01/2022 and disbursed on date 13/01/2022, is Payable in 60 Monthly installments",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": ""
-          }
-        ]
-      },
-      {
-        "page": 98,
-        "table_index": 0,
-        "row_count": 15,
-        "rows": [
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "15. Other Liabilities",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Statutory Dues Payables Revenue Received in Advance Security Received Other Liabilities and payables Molasses Storage Fund Deffered Interest Income (On SEFASU Loan 2018 and GECL 2022) Intercorporate Advance",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "- 1.47 8.54 24.80 167.72 22.11 23.34 225.00",
-            "col_3": "- 6 .83 8 .43 24.80 62.91 22.11 43.00 225.00"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "472.98",
-            "col_3": "393.07"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Current Non-Current",
-            "col_2": "402.73 70.24",
-            "col_3": "303.16 89.91"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Note: The Company has received an advance for Rs 2,25,00,000 from L.H. Sugar Factories Limited.",
-            "col_2": "",
-            "col_3": ""
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "16. Trade payables",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Trade Payables - MSME Trade Payables - Others",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "8 .06 5,974.97",
-            "col_3": "6 .77 6,373.27"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "5,983.03",
-            "col_3": "6,380.05"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "17. Revenue from Operations",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Revenue from Sale of products Less: Inter unit sales",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "422.39 -21.45",
-            "col_3": "6,796.92 -34.29"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "400.94",
-            "col_3": "6,762.63"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Sale of Products: Revenue from sale of goods is recognised when control of the products being sold is transferred to our customer and when there are no longer any unfulfilled obligations. The Performance Obligations in our contracts are fulfilled at the time of dispatch, delivery or upon formal customer acceptance depending on terms with customers. Revenue is measured on the basis of contracted price, after deduction of any trade discounts, volume rebates and any taxes or duties collected on behalf of the Government such as Goods and Services Tax, etc.Revenue is only recognised to the extent that it is highly probable a significant reversal will not occur.",
-            "col_2": "",
-            "col_3": ""
-          }
-        ]
-      },
-      {
-        "page": 99,
-        "table_index": 0,
-        "row_count": 21,
-        "rows": [
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "18. Other Income",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Interest Income Other Non-Operating Incomes",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "28.46 31.46",
-            "col_3": "31.81 14.87"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "59.92",
-            "col_3": "46.68"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "19. Cost of Raw Material and Components Consumed",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Inventory at the beginning of the year Add: Purchase Less: Inventory at the end of the year",
-            "col_2": "-",
-            "col_3": "- 4,142.09"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "- -",
-            "col_3": "4,142.09 -"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "-",
-            "col_3": "4,142.09"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "20. Changes in Inventories of Finished Goods, Work-in-Progress and Stock-in-Trade",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "OPENING INVENTORIES Work in Progress Finished Goods CLOSING INVENTORIES Work in Progress Finished Goods",
-            "col_2": "- 452.56 - - - -",
-            "col_3": "7 .79 2,901.70 - - - 452.56"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "INCREASE/(DECREASE) IN INVENTORIES",
-            "col_2": "-452.56",
-            "col_3": "-2,456.92"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "21. Employee Benefits Expenses",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Salaries, wages and bonus Contribution to provident and other funds Gratuity Expense Leave Encashment Staff welfare Expense",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "241.07 3 .29 4 .25 1.49 0 .13",
-            "col_3": "563.17 7 .77 4 .74 1 .31 2 .59"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "250.23",
-            "col_3": "579.57"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "22. Finance Costs (Refer to Note No. 30)",
-            "col_2": "March 31, 2026",
-            "col_3": "March 31, 2025"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Interest Expense Other borrowing cost",
-            "col_2": "INR",
-            "col_3": "INR"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "",
-            "col_2": "103.48 3 .99",
-            "col_3": "135.40 1 .73"
-          },
-          {
-            "OSWAL OVERSEAS LIMITED Notes forming integral part of financial statements": "Total",
-            "col_2": "107.47",
-            "col_3": "137.13"
-          }
-        ]
-      },
-      {
-        "page": 103,
-        "table_index": 1,
-        "row_count": 5,
-        "rows": [
-          {
-            "Particulars": "",
-            "Gratuity": "2026",
-            "col_3": "2025",
-            "Leave Encashment": "2026",
-            "col_5": "2025"
-          },
-          {
-            "Particulars": "Present value of DBO/LTEB",
-            "Gratuity": "27.00",
-            "col_3": "27.11",
-            "Leave Encashment": "7.19",
-            "col_5": "10.82"
-          },
-          {
-            "Particulars": "FV of plan assets",
-            "Gratuity": "-",
-            "col_3": "-",
-            "Leave Encashment": "-",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Unrecognized past service cost (Non vested)",
-            "Gratuity": "-",
-            "col_3": "-",
-            "Leave Encashment": "-",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Net Liability/(Asset) recognized in Balance Sheet",
-            "Gratuity": "27.00",
-            "col_3": "27.11",
-            "Leave Encashment": "7.19",
-            "col_5": "10.82"
-          }
-        ]
-      },
-      {
-        "page": 103,
-        "table_index": 2,
-        "row_count": 6,
-        "rows": [
-          {
-            "Particulars": "",
-            "Gratuity": "2026",
-            "col_3": "2025",
-            "Leave Encashment": "2026",
-            "col_5": "2025"
-          },
-          {
-            "Particulars": "Current Service Cost",
-            "Gratuity": "2.43",
-            "col_3": "2.88",
-            "Leave Encashment": "0.91",
-            "col_5": "1.45"
-          },
-          {
-            "Particulars": "Interest Cost",
-            "Gratuity": "-",
-            "col_3": "-",
-            "Leave Encashment": "-",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Actuarial (Gain)/Loss of obligations",
-            "Gratuity": "-",
-            "col_3": "-",
-            "Leave Encashment": "-",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Actuarial (Gain)/Loss of plan assets",
-            "Gratuity": "-",
-            "col_3": "-",
-            "Leave Encashment": "-",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Benefits paid directly by the employer",
-            "Gratuity": "-",
-            "col_3": "-",
-            "Leave Encashment": "-",
-            "col_5": "-"
-          }
-        ]
-      },
-      {
-        "page": 104,
-        "table_index": 0,
-        "row_count": 4,
-        "rows": [
-          {
-            "Expected Return on plan assets": "Net Interest Cost",
-            "-": "1.81",
-            "-_1": "1.85",
-            "-_2": "0.58",
-            "-_3": "0.74"
-          },
-          {
-            "Expected Return on plan assets": "Past Service Cost – Vested",
-            "-": "-",
-            "-_1": "-",
-            "-_2": "-",
-            "-_3": "-"
-          },
-          {
-            "Expected Return on plan assets": "Past Service Cost – Non-Vested",
-            "-": "-",
-            "-_1": "-",
-            "-_2": "-",
-            "-_3": "-"
-          },
-          {
-            "Expected Return on plan assets": "Total Expense Recognized in Profit or Loss Statement",
-            "-": "4.24",
-            "-_1": "4.73",
-            "-_2": "1.49",
-            "-_3": "2.19"
-          }
-        ]
-      },
-      {
-        "page": 104,
-        "table_index": 1,
-        "row_count": 7,
-        "rows": [
-          {
-            "Particulars": "",
-            "Gratuity": "2026",
-            "col_3": "2025",
-            "Leave Encashment": "2026",
-            "col_5": "2025"
-          },
-          {
-            "Particulars": "Actuarial (Gain)/Loss on obligations– Due to change in Financial Assumptions",
-            "Gratuity": "(0.77)",
-            "col_3": "0.74",
-            "Leave Encashment": "(0.27)",
-            "col_5": "0.20"
-          },
-          {
-            "Particulars": "Actuarial (Gain)/Loss on obligations – Due to change in demographic Assumptions",
-            "Gratuity": "-",
-            "col_3": "-",
-            "Leave Encashment": "-",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Actuarial (Gain)/Loss – Due to experience variance",
-            "Gratuity": "(2.00)",
-            "col_3": "(3.70)",
-            "Leave Encashment": "(3.67)",
-            "col_5": "(1.08)"
-          },
-          {
-            "Particulars": "Return on plan assets other than amounts included in net interest cost",
-            "Gratuity": "-",
-            "col_3": "-",
-            "Leave Encashment": "-",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Re-measurement arising from change in asset ceiling",
-            "Gratuity": "-",
-            "col_3": "-",
-            "Leave Encashment": "-",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Net (Income)/Expense for the period recognized in Other Comprehensive Income",
-            "Gratuity": "(2.77)",
-            "col_3": "(2.96)",
-            "Leave Encashment": "(3.94)",
-            "col_5": "(0.88)"
-          }
-        ]
-      },
-      {
-        "page": 104,
-        "table_index": 2,
-        "row_count": 3,
-        "rows": [
-          {
-            "Particulars": "Discount Rate",
-            "2026": "7.15%",
-            "2025": "6.70%"
-          },
-          {
-            "Particulars": "Estimated rate of increase in compensation levels",
-            "2026": "5.50%",
-            "2025": "5.50%"
-          },
-          {
-            "Particulars": "Expected rate of return on plan assets",
-            "2026": "NA",
-            "2025": "NA"
-          }
-        ]
-      },
-      {
-        "page": 105,
-        "table_index": 2,
-        "row_count": 7,
-        "rows": [
-          {
-            "Category": "",
-            "Carrying value": "31-Mar-26",
-            "col_3": "31-Mar-25",
-            "Fair Value": "31-Mar-26",
-            "col_5": "31-Mar-25"
-          },
-          {
-            "Category": "Financial asset at amortized cost",
-            "Carrying value": "",
-            "col_3": "",
-            "Fair Value": "",
-            "col_5": ""
-          },
-          {
-            "Category": "Loans",
-            "Carrying value": "94.40",
-            "col_3": "76.97",
-            "Fair Value": "94.40",
-            "col_5": "76.97"
-          },
-          {
-            "Category": "Other current financial assets",
-            "Carrying value": "1.96",
-            "col_3": "24.69",
-            "Fair Value": "1.96",
-            "col_5": "24.69"
-          },
-          {
-            "Category": "Financial liabilities at amortized cost",
-            "Carrying value": "",
-            "col_3": "",
-            "Fair Value": "",
-            "col_5": ""
-          },
-          {
-            "Category": "Non-Current borrowings including current maturities (refer note no 12)",
-            "Carrying value": "2,580.11",
-            "col_3": "2,121.64",
-            "Fair Value": "2,580.11",
-            "col_5": "2,121.64"
-          },
-          {
-            "Category": "Current borrowings (refer note no 12)",
-            "Carrying value": "441.98",
-            "col_3": "467.92",
-            "Fair Value": "441.98",
-            "col_5": "467.92"
-          }
-        ]
-      },
-      {
-        "page": 106,
-        "table_index": 0,
-        "row_count": 4,
-        "rows": [
-          {
-            "Particulars": "",
-            "Carrying value": "March 31, 2026",
-            "Fair value": "",
-            "col_4": "",
-            "col_5": ""
-          },
-          {
-            "Particulars": "",
-            "Carrying value": "",
-            "Fair value": "Level 1",
-            "col_4": "Level 2",
-            "col_5": "Level 3"
-          },
-          {
-            "Particulars": "Loans",
-            "Carrying value": "94.40",
-            "Fair value": "-",
-            "col_4": "94.40",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Other current financial assets",
-            "Carrying value": "1.96",
-            "Fair value": "-",
-            "col_4": "1.96",
-            "col_5": "-"
-          }
-        ]
-      },
-      {
-        "page": 106,
-        "table_index": 1,
-        "row_count": 4,
-        "rows": [
-          {
-            "Particulars": "",
-            "Carrying value": "March 31, 2025",
-            "Fair value": "",
-            "col_4": "",
-            "col_5": ""
-          },
-          {
-            "Particulars": "",
-            "Carrying value": "",
-            "Fair value": "Level 1",
-            "col_4": "Level 2",
-            "col_5": "Level 3"
-          },
-          {
-            "Particulars": "Loans",
-            "Carrying value": "76.97",
-            "Fair value": "-",
-            "col_4": "76.97",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Other current financial assets",
-            "Carrying value": "24.69",
-            "Fair value": "-",
-            "col_4": "24.69",
-            "col_5": "-"
-          }
-        ]
-      },
-      {
-        "page": 106,
-        "table_index": 2,
-        "row_count": 4,
-        "rows": [
-          {
-            "Particulars": "",
-            "Carrying value": "March 31, 2026",
-            "Fair value": "",
-            "col_4": "",
-            "col_5": ""
-          },
-          {
-            "Particulars": "",
-            "Carrying value": "",
-            "Fair value": "Level 1",
-            "col_4": "Level 2",
-            "col_5": "Level 3"
-          },
-          {
-            "Particulars": "Non-Current borrowings including current maturities (refer note no 12)",
-            "Carrying value": "2,580.11",
-            "Fair value": "-",
-            "col_4": "2,580.11",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Current borrowings (refer note no 12)",
-            "Carrying value": "441.98",
-            "Fair value": "-",
-            "col_4": "441.98",
-            "col_5": "-"
-          }
-        ]
-      },
-      {
-        "page": 107,
-        "table_index": 0,
-        "row_count": 4,
-        "rows": [
-          {
-            "Particulars": "",
-            "Carrying value": "March 31, 2025",
-            "Fair value": "",
-            "col_4": "",
-            "col_5": ""
-          },
-          {
-            "Particulars": "",
-            "Carrying value": "",
-            "Fair value": "Level 1",
-            "col_4": "Level 2",
-            "col_5": "Level 3"
-          },
-          {
-            "Particulars": "Non-Current borrowings including c urrent maturities (refer note no 12)",
-            "Carrying value": "2,121.64",
-            "Fair value": "-",
-            "col_4": "2,121.63",
-            "col_5": "-"
-          },
-          {
-            "Particulars": "Current borrowings (refer note no 12)",
-            "Carrying value": "467.92",
-            "Fair value": "-",
-            "col_4": "467.92",
-            "col_5": "-"
-          }
-        ]
-      },
-      {
-        "page": 107,
-        "table_index": 1,
-        "row_count": 7,
-        "rows": [
-          {
-            "Particulars": "",
-            "(Rs.)": "As at March 31, 2026",
-            "(Rs.)_1": "As at March 31, 2025"
-          },
-          {
-            "Particulars": "Borrowings",
-            "(Rs.)": "2,177.38",
-            "(Rs.)_1": "1,918.37"
-          },
-          {
-            "Particulars": "Other financial liabilities",
-            "(Rs.)": "223.87",
-            "(Rs.)_1": "203.26"
-          },
-          {
-            "Particulars": "Trade payables",
-            "(Rs.)": "5,983.03",
-            "(Rs.)_1": "6,380.04"
-          },
-          {
-            "Particulars": "Less: Cash and Cash equivalents",
-            "(Rs.)": "(1.12)",
-            "(Rs.)_1": "(34.61)"
-          },
-          {
-            "Particulars": "Less: Other bank balances",
-            "(Rs.)": "(181.41)",
-            "(Rs.)_1": "(236.52)"
-          },
-          {
-            "Particulars": "Net Debt",
-            "(Rs.)": "8,201.75",
-            "(Rs.)_1": "8,230.54"
-          }
-        ]
-      },
-      {
-        "page": 107,
-        "table_index": 2,
-        "row_count": 4,
-        "rows": [
-          {
-            "Equity share capital": "Other equity",
-            "646.11": "(1,601.69)",
-            "646.11_1": "(689.67)"
-          },
-          {
-            "Equity share capital": "Total Equity",
-            "646.11": "(955.59)",
-            "646.11_1": "(43.56)"
-          },
-          {
-            "Equity share capital": "Total Capital and net debt",
-            "646.11": "7,246.16",
-            "646.11_1": "8,186.98"
-          },
-          {
-            "Equity share capital": "Gearing ratio",
-            "646.11": "(0.1318%)",
-            "646.11_1": "(0.5320 %)"
-          }
-        ]
-      },
-      {
-        "page": 108,
-        "table_index": 1,
-        "row_count": 7,
-        "rows": [
-          {
-            "Particulars": "Interest on CC Limit, Vehicle Loan, etc.",
-            "March 31,2026 (in₹)": "37.57",
-            "March 31,2025 (in₹)": "44.11"
-          },
-          {
-            "Particulars": "Interest on Debt Component of Pref. Shares",
-            "March 31,2026 (in₹)": "33.74",
-            "March 31,2025 (in₹)": "29.11"
-          },
-          {
-            "Particulars": "Interest on TL SAFASU 2018 (Fair Valuation)",
-            "March 31,2026 (in₹)": "-",
-            "March 31,2025 (in₹)": "2.34"
-          },
-          {
-            "Particulars": "Interest on Term Loan SBI",
-            "March 31,2026 (in₹)": "32.05",
-            "March 31,2025 (in₹)": "53.66"
-          },
-          {
-            "Particulars": "Other Borrowing Cost",
-            "March 31,2026 (in₹)": "0.10",
-            "March 31,2025 (in₹)": "0.16"
-          },
-          {
-            "Particulars": "Interest on Unsecured Loans",
-            "March 31,2026 (in₹)": "-",
-            "March 31,2025 (in₹)": "6.00"
-          },
-          {
-            "Particulars": "TOTAL",
-            "March 31,2026 (in₹)": "103.46",
-            "March 31,2025 (in₹)": "135.38"
-          }
-        ]
-      },
-      {
-        "page": 109,
-        "table_index": 0,
-        "row_count": 26,
-        "rows": [
-          {
-            "Segment Reporting": "Particulars",
-            "(Rs. In lakhs)": "Year ended 31.03.2026 (Audited)"
-          },
-          {
-            "Segment Reporting": "Segment Revenue",
-            "(Rs. In lakhs)": ""
-          },
-          {
-            "Segment Reporting": "a. Sugar Division",
-            "(Rs. In lakhs)": "400.94"
-          },
-          {
-            "Segment Reporting": "b. Power Division",
-            "(Rs. In lakhs)": "21.45"
-          },
-          {
-            "Segment Reporting": "Total",
-            "(Rs. In lakhs)": "422.39"
-          },
-          {
-            "Segment Reporting": "Less - Inter segment revenue",
-            "(Rs. In lakhs)": "21.45"
-          },
-          {
-            "Segment Reporting": "Revenue from Operations",
-            "(Rs. In lakhs)": "400.94"
-          },
-          {
-            "Segment Reporting": "Segment Results (Profit/ (Loss) before tax, finance costs and un-allocable items from each segment)",
-            "(Rs. In lakhs)": ""
-          },
-          {
-            "Segment Reporting": "a. Sugar Division",
-            "(Rs. In lakhs)": "(629.50)"
-          },
-          {
-            "Segment Reporting": "b. Power Division",
-            "(Rs. In lakhs)": "(81.59)"
-          },
-          {
-            "Segment Reporting": "Total Profit before Tax",
-            "(Rs. In lakhs)": "(711.08)"
-          },
-          {
-            "Segment Reporting": "Less - i. Finance cost",
-            "(Rs. In lakhs)": "107.47"
-          },
-          {
-            "Segment Reporting": "ii. Other Unallocable Expenditure net off Unallocable Income",
-            "(Rs. In lakhs)": "100.18"
-          },
-          {
-            "Segment Reporting": "Profit Before Tax",
-            "(Rs. In lakhs)": "(918.74)"
-          },
-          {
-            "Segment Reporting": "Segment Assets",
-            "(Rs. In lakhs)": ""
-          },
-          {
-            "Segment Reporting": "a. Sugar Division",
-            "(Rs. In lakhs)": "6601.38"
-          },
-          {
-            "Segment Reporting": "b. Power Division",
-            "(Rs. In lakhs)": "1409.12"
-          },
-          {
-            "Segment Reporting": "Toal Segment Assets",
-            "(Rs. In lakhs)": "8010.50"
-          },
-          {
-            "Segment Reporting": "Un-allocable Assets",
-            "(Rs. In lakhs)": "1,595.00"
-          },
-          {
-            "Segment Reporting": "Net Segment Assets",
-            "(Rs. In lakhs)": "9605.50"
-          },
-          {
-            "Segment Reporting": "Segment Liabilities",
-            "(Rs. In lakhs)": ""
-          },
-          {
-            "Segment Reporting": "a. Sugar Division",
-            "(Rs. In lakhs)": "12333.49"
-          },
-          {
-            "Segment Reporting": "b. Power Division",
-            "(Rs. In lakhs)": "-"
-          },
-          {
-            "Segment Reporting": "Total Segment Liabilities",
-            "(Rs. In lakhs)": "12333.49"
-          },
-          {
-            "Segment Reporting": "Un-allocable Liabilities",
-            "(Rs. In lakhs)": "1590.29"
-          },
-          {
-            "Segment Reporting": "Net Segment Liabilities",
-            "(Rs. In lakhs)": "13923.77"
-          }
-        ]
-      },
-      {
-        "page": 110,
-        "table_index": 0,
-        "row_count": 18,
-        "rows": [
-          {
-            "Key Financial Ratios": "Ratio / Measures",
-            "col_2": "",
-            "col_3": "",
-            "For the year ended": "31-Mar-26",
-            "col_5": "31-Mar-25",
-            "col_6": "Variance (%)",
-            "col_7": "Remarks on Ratio of Current F.Y."
-          },
-          {
-            "Key Financial Ratios": "Current Ratio",
-            "col_2": "",
-            "col_3": "",
-            "For the year ended": "0.087",
-            "col_5": "0.17",
-            "col_6": "(48.82)",
-            "col_7": "Not beneficial – indicates severe liquidity issues."
-          },
-          {
-            "Key Financial Ratios": "Debt-Equity Ratio",
-            "col_2": "",
-            "col_3": "",
-            "For the year ended": "(2.74)",
-            "col_5": "(54.78)",
-            "col_6": "(95)",
-            "col_7": "Not beneficial – highly negative net worth; extreme financial risk."
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "Debt Service",
-            "col_3": "",
-            "For the year ended": "(4.12)",
-            "col_5": "(1.29)",
-            "col_6": "219.38",
-            "col_7": "Not beneficial – Company cannot service its debt."
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "Coverage Ratio",
-            "col_3": "",
-            "For the year ended": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "Return on Equity",
-            "col_3": "",
-            "For the year ended": "95.96",
-            "col_5": "2842.95",
-            "col_6": "(96.62)",
-            "col_7": "Misleading – due to negative net worth; not a real sign of profitability."
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "Ratio (in %)",
-            "col_3": "",
-            "For the year ended": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "Inventory turnover",
-            "col_3": "",
-            "For the year ended": "1.16",
-            "col_5": "3.66",
-            "col_6": "(68.31)",
-            "col_7": "Moderate – indicates average inventory movement"
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "ratio",
-            "col_3": "",
-            "For the year ended": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "Trade Receivables",
-            "col_3": "",
-            "For the year ended": "30.05",
-            "col_5": "153.07",
-            "col_6": "(80.37)",
-            "col_7": "Not beneficial – higher inventory holding period."
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "turnover ratio",
-            "col_3": "",
-            "For the year ended": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "Trade payables",
-            "col_3": "",
-            "For the year ended": "0.0005",
-            "col_5": "0.57",
-            "col_6": "(99.91)",
-            "col_7": "Not beneficial – indicates delayed payments"
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "turnover ratio",
-            "col_3": "",
-            "For the year ended": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "Net capital turnover",
-            "col_3": "",
-            "For the year ended": "(0.062)",
-            "col_5": "(0.50)",
-            "col_6": "(87.60)",
-            "col_7": "Not beneficial – negative working capital affecting operations."
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "ratio",
-            "col_3": "",
-            "For the year ended": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Key Financial Ratios": "Net profit ratio (in %)",
-            "col_2": "Net profit ratio (in %)",
-            "col_3": "",
-            "For the year ended": "(2.27)",
-            "col_5": "(18.31)",
-            "col_6": "(87.60)",
-            "col_7": "Not beneficial – indicates operational losses."
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "Return on Capital",
-            "col_3": "",
-            "For the year ended": "(61)",
-            "col_5": "(259.70)",
-            "col_6": "(76.51)",
-            "col_7": "Not beneficial – indicates poor return on capital."
-          },
-          {
-            "Key Financial Ratios": "",
-            "col_2": "employed (in %)",
-            "col_3": "",
-            "For the year ended": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "9b60b2ad-c1f7-471b-a62d-fdd3c99c3c31",
-    "SCRIP_CD": 544732,
-    "XML_NAME": "ANN_544732_9B60B2AD-C1F7-471B-A62D-FDD3C99C3C31",
-    "NEWSSUB": "Innovision Ltd - 544732 - Shareholder Meeting / Postal Ballot-Scrutinizer''s Report",
-    "DT_TM": "2026-12-07T19:20:00.83",
-    "NEWS_DT": "2026-12-07T19:20:00.83",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "80fee0ac-6e28-47d3-9d22-1473ba3a338e.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation under reg-44(3)- Scruitnizer report and voting results for Annual General Meeting of the Company held on 05.12.2026",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/innovision-ltd/innovision/544732/",
-    "SLONGNAME": "Innovision Ltd",
-    "AGENDA_ID": 3,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:20:00",
-    "DissemDT": "2026-12-07T19:20:00.83",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1279809,
-    "SUBCATNAME": "AGM",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "1a0023c1-a37c-44fa-b5f3-29d5977472da",
-    "SCRIP_CD": 543235,
-    "XML_NAME": "ANN_543235_1A0023C1-A37C-44FA-B5F3-29D5977472DA",
-    "NEWSSUB": "Angel One Ltd - 543235 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-    "DT_TM": "2026-12-07T19:19:25.27",
-    "NEWS_DT": "2026-12-07T19:19:25.27",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "2a82793f-ff6f-4bb1-b93b-77ac6bd90c93.pdf",
-    "MORE": "",
-    "HEADLINE": "Angel One Limited has informed the Exchange about Schedule of meet",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/angel-one-ltd/angelone/543235/",
-    "SLONGNAME": "Angel One Ltd",
-    "AGENDA_ID": 80,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:19:25",
-    "DissemDT": "2026-12-07T19:19:25.27",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 232290,
-    "SUBCATNAME": "Analyst / Investor Meet",
-    "BSENEWSID": "1a0023c1-a37c-44fa-b5f3-29d5977472da",
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": 15079458,
-    "DataInsDate": "2026-12-07T19:19:25.19",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
   }
 ]
