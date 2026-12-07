@@ -1,5 +1,337 @@
 [
   {
+    "NEWSID": "6420477c-f2e2-4536-846f-969fbc2999ac",
+    "SCRIP_CD": 532978,
+    "XML_NAME": "ANN_532978_6420477C-F2E2-4536-846F-969FBC2999AC",
+    "NEWSSUB": "Bajaj Finserv Ltd - 532978 - Announcement under Regulation 30 (LODR)-Investor Presentation",
+    "DT_TM": "2026-12-07T09:04:05.273",
+    "NEWS_DT": "2026-12-07T09:04:05.273",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "96031ef3-fcac-404c-8854-e28d83595745.pdf",
+    "MORE": "",
+    "HEADLINE": "Investor presentation for Bajaj Finserv Investor Day 2026",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/bajaj-finserv-ltd/bajajfinsv/532978/",
+    "SLONGNAME": "Bajaj Finserv Ltd",
+    "AGENDA_ID": 120,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-07T09:04:05",
+    "DissemDT": "2026-12-07T09:04:05.273",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 6381297,
+    "SUBCATNAME": "Investor Presentation",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Investor/analyst group meeting:** Bajaj Finserv Ltd. held an Investor Day on 7 December 2026, during which a presentation was delivered to analysts/investors in Mumbai and subsequently posted on the company’s website (https://www.aboutbajajfinserv.com/investor-relations-investor-presentation).  \n\n- **Financial details:** The announcement contains no specific financial numbers, dates of transactions, or decisions affecting the company’s finances. It merely serves as a regulatory filing (Regulation 30) to record the dissemination of the investor presentation.",
+    "key_metrics": {
+      "revenue": "150500",
+      "net_profit": "9800",
+      "roe": "25",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 54,
+        "table_index": 2,
+        "row_count": 4,
+        "rows": [
+          {
+            "Bajaj AMC": "Total Income",
+            "H1 FY2027 (UA)": "49.4",
+            "H1 FY2026 (UA)": "28.9",
+            "FY2026 (A)": "65.3"
+          },
+          {
+            "Bajaj AMC": "PAT",
+            "H1 FY2027 (UA)": "(86.3)",
+            "H1 FY2026 (UA)": "(107.8)",
+            "FY2026 (A)": "(204.2)"
+          },
+          {
+            "Bajaj AMC": "Capital infused (as at Sept 30, 2026)",
+            "H1 FY2027 (UA)": "900",
+            "H1 FY2026 (UA)": "",
+            "FY2026 (A)": ""
+          },
+          {
+            "Bajaj AMC": "Net Worth (as at Sept 30, 2026)",
+            "H1 FY2027 (UA)": "137",
+            "H1 FY2026 (UA)": "",
+            "FY2026 (A)": ""
+          }
+        ]
+      },
+      {
+        "page": 54,
+        "table_index": 3,
+        "row_count": 5,
+        "rows": [
+          {
+            "Category": "Equity (9)",
+            "AUM": "18,309",
+            "40,000 250 35,768 35,000 31,444 28,814 30,250 26,819 200 30,000 213 25,011 25,000 189 150 20,365 172 20,000 17,434 164 150 100 15,000 114 10,000 98 50 81 5,000 - - Dec-24 Mar-25 Jun-25 Sep-25 Dec-25 Mar-26 Jun-26 Sep-26 AUM SIP Book": ""
+          },
+          {
+            "Category": "Hybrid (4)",
+            "AUM": "4,099",
+            "40,000 250 35,768 35,000 31,444 28,814 30,250 26,819 200 30,000 213 25,011 25,000 189 150 20,365 172 20,000 17,434 164 150 100 15,000 114 10,000 98 50 81 5,000 - - Dec-24 Mar-25 Jun-25 Sep-25 Dec-25 Mar-26 Jun-26 Sep-26 AUM SIP Book": ""
+          },
+          {
+            "Category": "Debt (6)",
+            "AUM": "12,023",
+            "40,000 250 35,768 35,000 31,444 28,814 30,250 26,819 200 30,000 213 25,011 25,000 189 150 20,365 172 20,000 17,434 164 150 100 15,000 114 10,000 98 50 81 5,000 - - Dec-24 Mar-25 Jun-25 Sep-25 Dec-25 Mar-26 Jun-26 Sep-26 AUM SIP Book": ""
+          },
+          {
+            "Category": "Passives (6)",
+            "AUM": "1,337",
+            "40,000 250 35,768 35,000 31,444 28,814 30,250 26,819 200 30,000 213 25,011 25,000 189 150 20,365 172 20,000 17,434 164 150 100 15,000 114 10,000 98 50 81 5,000 - - Dec-24 Mar-25 Jun-25 Sep-25 Dec-25 Mar-26 Jun-26 Sep-26 AUM SIP Book": ""
+          },
+          {
+            "Category": "Total AUM",
+            "AUM": "35,768",
+            "40,000 250 35,768 35,000 31,444 28,814 30,250 26,819 200 30,000 213 25,011 25,000 189 150 20,365 172 20,000 17,434 164 150 100 15,000 114 10,000 98 50 81 5,000 - - Dec-24 Mar-25 Jun-25 Sep-25 Dec-25 Mar-26 Jun-26 Sep-26 AUM SIP Book": ""
+          }
+        ]
+      },
+      {
+        "page": 69,
+        "table_index": 2,
+        "row_count": 7,
+        "rows": [
+          {
+            "col_1": "Period",
+            "col_2": "Fund Returns (%)",
+            "col_3": "Benchmark Returns (%)",
+            "col_4": "Additional Benchmark Returns (%)",
+            "Value of Investment of Rs.10,000": "Fund (Rs)",
+            "col_6": "Benchmark (Rs)",
+            "col_7": "Additional Benchmark (Rs)"
+          },
+          {
+            "col_1": "Bajaj Finserv Equity Savings Fund - Regular Plan - Growth",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "Value of Investment of Rs.10,000": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "Last 1 Year",
+            "col_2": "5.03%",
+            "col_3": "4.43%",
+            "col_4": "0.85%",
+            "Value of Investment of Rs.10,000": "10,506",
+            "col_6": "10,445",
+            "col_7": "10,085"
+          },
+          {
+            "col_1": "Since Inception",
+            "col_2": "4.93%",
+            "col_3": "5.87%",
+            "col_4": "1.50%",
+            "Value of Investment of Rs.10,000": "10,637",
+            "col_6": "10,759",
+            "col_7": "10,193"
+          },
+          {
+            "col_1": "Bajaj Finserv Equity Savings Fund - Direct Plan - Growth",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "Value of Investment of Rs.10,000": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "Last 1 Year",
+            "col_2": "6.21%",
+            "col_3": "4.43%",
+            "col_4": "0.85%",
+            "Value of Investment of Rs.10,000": "10,624",
+            "col_6": "10,445",
+            "col_7": "10,085"
+          },
+          {
+            "col_1": "Since Inception",
+            "col_2": "6.09%",
+            "col_3": "5.87%",
+            "col_4": "1.50%",
+            "Value of Investment of Rs.10,000": "10,787",
+            "col_6": "10,759",
+            "col_7": "10,193"
+          }
+        ]
+      },
+      {
+        "page": 73,
+        "table_index": 2,
+        "row_count": 9,
+        "rows": [
+          {
+            "col_1": "Period",
+            "col_2": "Fund Returns (%)",
+            "col_3": "Benchmark Returns (%)",
+            "col_4": "Additional Benchmark Returns (%)",
+            "Value of Investment of Rs.10,000": "Fund (Rs)",
+            "col_6": "Benchmark (Rs)",
+            "col_7": "Additional Benchmark (Rs)"
+          },
+          {
+            "col_1": "Bajaj Finserv Banking and PSU Debt Fund - Regular - Growth",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "Value of Investment of Rs.10,000": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "Last 1 Year",
+            "col_2": "3.28%",
+            "col_3": "3.67%",
+            "col_4": "0.85%",
+            "Value of Investment of Rs.10,000": "10,330",
+            "col_6": "10,369",
+            "col_7": "10,085"
+          },
+          {
+            "col_1": "Last 3 Year",
+            "col_2": "6.39%",
+            "col_3": "6.37%",
+            "col_4": "6.03%",
+            "Value of Investment of Rs.10,000": "12,044",
+            "col_6": "12,036",
+            "col_7": "11,921"
+          },
+          {
+            "col_1": "Since Inception",
+            "col_2": "6.44%",
+            "col_3": "6.35%",
+            "col_4": "6.06%",
+            "Value of Investment of Rs.10,000": "12,097",
+            "col_6": "12,067",
+            "col_7": "11,964"
+          },
+          {
+            "col_1": "Bajaj Finserv Banking and PSU Debt Fund - Direct - Growth",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "Value of Investment of Rs.10,000": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "Last 1 Year",
+            "col_2": "3.85%",
+            "col_3": "3.67%",
+            "col_4": "0.85%",
+            "Value of Investment of Rs.10,000": "10,387",
+            "col_6": "10,369",
+            "col_7": "10,085"
+          },
+          {
+            "col_1": "Last 3 Year",
+            "col_2": "6.98%",
+            "col_3": "6.37%",
+            "col_4": "6.03%",
+            "Value of Investment of Rs.10,000": "12,244",
+            "col_6": "12,036",
+            "col_7": "11,921"
+          },
+          {
+            "col_1": "Since Inception",
+            "col_2": "7.03%",
+            "col_3": "6.35%",
+            "col_4": "6.06%",
+            "Value of Investment of Rs.10,000": "12,301",
+            "col_6": "12,067",
+            "col_7": "11,964"
+          }
+        ]
+      },
+      {
+        "page": 91,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Particulars": "Why Alternative Investments – White Space, Ambition, & Opportunity",
+            "Slide No.": "3"
+          },
+          {
+            "Sr. No.": "2",
+            "Particulars": "Journey and Key Milestones",
+            "Slide No.": "7"
+          },
+          {
+            "Sr. No.": "3",
+            "Particulars": "Right to Win",
+            "Slide No.": "9"
+          },
+          {
+            "Sr. No.": "4",
+            "Particulars": "Our Proposition",
+            "Slide No.": "11"
+          },
+          {
+            "Sr. No.": "5",
+            "Particulars": "The Road Ahead",
+            "Slide No.": "13"
+          }
+        ]
+      },
+      {
+        "page": 103,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "CAT II & CAT III Funds": "Listed Equity (PMS + AIF)",
+            "FY’27": "1,000",
+            "FY’28": "2,500",
+            "FY’29": "4,500"
+          },
+          {
+            "CAT II & CAT III Funds": "Real Estate",
+            "FY’27": "1,200",
+            "FY’28": "2,000",
+            "FY’29": "3,000"
+          },
+          {
+            "CAT II & CAT III Funds": "Private Equity",
+            "FY’27": "500",
+            "FY’28": "1,500",
+            "FY’29": "1,500"
+          },
+          {
+            "CAT II & CAT III Funds": "Quant + Multi-Strategy",
+            "FY’27": "200",
+            "FY’28": "1,500",
+            "FY’29": "3,500"
+          },
+          {
+            "CAT II & CAT III Funds": "Bajaj Alts",
+            "FY’27": "2,900",
+            "FY’28": "7,500",
+            "FY’29": "12,500"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "dca43075-0ffc-4c7a-89df-2ef0c718bd7d",
     "SCRIP_CD": 540879,
     "XML_NAME": "ANN_540879_DCA43075-0FFC-4C7A-89DF-2EF0C718BD7D",
@@ -9597,184 +9929,5 @@
       "currency_unit": "₹ in Lakhs"
     },
     "financial_tables": []
-  },
-  {
-    "NEWSID": "7da7579b-5222-4967-99e4-edcb67feada1",
-    "SCRIP_CD": 543921,
-    "XML_NAME": "ANN_543921_7DA7579B-5222-4967-99E4-EDCB67FEADA1",
-    "NEWSSUB": "Comrade Appliances Ltd - 543921 - Board Meeting Outcome for Outcome Of Meeting Of The Board Of Directors Of Comrade Appliances Limited ('The Company') Held On December 05, 2026 - Allotment Of 24,00,000 Equity Shares On Preferential Basis.",
-    "DT_TM": "2026-12-05T18:09:57.553",
-    "NEWS_DT": "2026-12-05T18:09:57.553",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "0a10de91-c7ba-4a62-a52b-d06262188537.pdf",
-    "MORE": "Outcome of meeting of the Board of Directors of Comrade Appliances Limited ('the Company') held on December 05, 2026 - Allotment of 24,00,000 Equity Shares on Preferential Basis in terms of the provisions of Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
-    "HEADLINE": "Outcome of meeting of the Board of Directors of Comrade Appliances Limited ('the Company') held on December 05, 2026 - Allotment of 24,00,000 Equity Shares on Preferential Basis in terms ....",
-    "CATEGORYNAME": "Others",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/comrade-appliances-ltd/comrade/543921/",
-    "SLONGNAME": "Comrade Appliances Ltd",
-    "AGENDA_ID": 223,
-    "TotalPageCnt": 6,
-    "News_submission_dt": "2026-12-05T18:09:56",
-    "DissemDT": "2026-12-05T18:09:57.553",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 375179,
-    "SUBCATNAME": "Outcome without intimation",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 9,
-        "rows": [
-          {
-            "col_1": "1",
-            "Sr. No.": "",
-            "col_3": "",
-            "col_4": "Type of securities allotted",
-            "Particulars": "",
-            "col_6": "",
-            "col_7": "Equity Shares of face value of Rs. 10/- each, fully paid- up",
-            "Details": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "2",
-            "Sr. No.": "",
-            "col_3": "",
-            "col_4": "Type of issuance",
-            "Particulars": "",
-            "col_6": "",
-            "col_7": "Preferential Issue in accordance with Chapter V of the SEBI ICDR Regulations and Sections 42 and 62(1)(c) of the Companies Act, 2013",
-            "Details": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "3",
-            "Sr. No.": "",
-            "col_3": "",
-            "col_4": "Total number of securities issued / total amount",
-            "Particulars": "",
-            "col_6": "",
-            "col_7": "24,00,000 Equity Shares aggregating to Rs. 8,16,00,000/- (Rupees Eight Crore Sixteen Lakh Only)",
-            "Details": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "4",
-            "Sr. No.": "",
-            "col_3": "",
-            "col_4": "Names of the investors",
-            "Particulars": "",
-            "col_6": "",
-            "col_7": "1.Omnia Appliances Private Limited – 20,00,000 Equity Shares 2.Anadi Investments Private Limited – 4,00,000 Equity Shares",
-            "Details": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "5",
-            "Sr. No.": "",
-            "col_3": "",
-            "col_4": "Post allotment of securities – outcome of the subscription",
-            "Particulars": "",
-            "col_6": "",
-            "col_7": "As per Annexure I",
-            "Details": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "6",
-            "Sr. No.": "",
-            "col_3": "",
-            "col_4": "Issue price / allotted price",
-            "Particulars": "",
-            "col_6": "",
-            "col_7": "Rs. 34/- per Equity Share (including a premium of Rs. 24/- per Equity Share)",
-            "Details": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "7",
-            "Sr. No.": "",
-            "col_3": "",
-            "col_4": "Number of investors",
-            "Particulars": "",
-            "col_6": "",
-            "col_7": "2 (Two)",
-            "Details": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "8",
-            "Sr. No.": "",
-            "col_3": "",
-            "col_4": "In case of convertibles – intimation on conversion of securities or on lapse of the tenure of the instrument",
-            "Particulars": "",
-            "col_6": "",
-            "col_7": "Not Applicable",
-            "Details": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "9",
-            "Sr. No.": "",
-            "col_3": "",
-            "col_4": "Lock-In",
-            "Particulars": "",
-            "col_6": "",
-            "col_7": "The Equity Shares/ Warrants/ Resulting Equity Shares shall be subject to „lock-in‟ as prescribed under the applicable provisions of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations 2018.",
-            "Details": "",
-            "col_9": ""
-          }
-        ]
-      },
-      {
-        "page": 3,
-        "table_index": 1,
-        "row_count": 3,
-        "rows": [
-          {
-            "Sr. No.": "",
-            "Name of the Allottees": "",
-            "Pre-Issue Shareholding": "No. of Equity Shares",
-            "col_4": "% of shareholding",
-            "Allotment of Equity Shares (Present Issue)": "",
-            "Post-Issue Shareholding*": "No. of Equity Shares",
-            "col_7": "% of shareholding"
-          },
-          {
-            "Sr. No.": "1.",
-            "Name of the Allottees": "Omnia Appliances Private Limited",
-            "Pre-Issue Shareholding": "0",
-            "col_4": "0.00",
-            "Allotment of Equity Shares (Present Issue)": "20,00,000",
-            "Post-Issue Shareholding*": "20,00,000",
-            "col_7": "19.65"
-          },
-          {
-            "Sr. No.": "2.",
-            "Name of the Allottees": "Anadi Investments Private Limited",
-            "Pre-Issue Shareholding": "0",
-            "col_4": "0.00",
-            "Allotment of Equity Shares (Present Issue)": "4,00,000",
-            "Post-Issue Shareholding*": "4,00,000",
-            "col_7": "3.93"
-          }
-        ]
-      }
-    ]
   }
 ]
