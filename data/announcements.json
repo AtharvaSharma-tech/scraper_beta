@@ -1,5 +1,41 @@
 [
   {
+    "NEWSID": "7f6275e5-9851-4c36-b9c4-646005cf5b87",
+    "SCRIP_CD": 526371,
+    "XML_NAME": "ANN_526371_7F6275E5-9851-4C36-B9C4-646005CF5B87",
+    "NEWSSUB": "NMDC Ltd - 526371 - Prices Of Iron Ore W.E.F. 08.12.2026.",
+    "DT_TM": "2026-12-08T00:33:04.017",
+    "NEWS_DT": "2026-12-08T00:33:04.017",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "4d460291-d812-487a-8bcf-7c97dd5acbda.pdf",
+    "MORE": "",
+    "HEADLINE": "As per attachment.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/nmdc-ltd/nmdc/526371/",
+    "SLONGNAME": "NMDC Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T00:33:04",
+    "DissemDT": "2026-12-08T00:33:04.017",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 393405,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- Effective 08 December 2026, NMDC Ltd fixed its FOB (exclusive of royalty, DMF, NMEDT, cess, forest permit fee, transit fee, GST, environmental cess and other taxes) iron‑ore prices at **₹ 5,400 per ton for Lump Ore (65.5 %, 10‑40 mm)** and **₹ 4,500 per ton for Fines (64 %, < 10 mm)**.  \n\n- The announcement provides only these price details; no additional financial figures, earnings, or corporate actions are disclosed.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "5df1dc0a-7e12-4c06-ac78-7d6c187306c1",
     "SCRIP_CD": 532454,
     "XML_NAME": "ANN_532454_5DF1DC0A-7E12-4C06-AC78-7D6C187306C1",
@@ -19452,104 +19488,5 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
-  },
-  {
-    "NEWSID": "f1ee9993-12d4-4178-82d4-d24f79c1e0ac",
-    "SCRIP_CD": 531358,
-    "XML_NAME": "ANN_531358_F1EE9993-12D4-4178-82D4-D24F79C1E0AC",
-    "NEWSSUB": "Choice International Ltd - 531358 - Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
-    "DT_TM": "2026-12-07T19:23:08.853",
-    "NEWS_DT": "2026-12-07T19:23:08.853",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "48eb9cb5-948b-4572-b458-6047c481b1de.pdf",
-    "MORE": "",
-    "HEADLINE": "Voting Results along with the Scrutinizer''s Report of the Extra Ordinary General Meeting of the Company held on December 05, 2026.",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/choice-international-ltd/choicein/531358/",
-    "SLONGNAME": "Choice International Ltd",
-    "AGENDA_ID": 28,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:23:08",
-    "DissemDT": "2026-12-07T19:23:08.853",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 5842173,
-    "SUBCATNAME": "EGM",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 6,
-        "table_index": 0,
-        "row_count": 4,
-        "rows": [
-          {
-            "Particulars": "Voted in favour of the resolution",
-            "Number of members voted": "229",
-            "Number of shares for votes cast by them": "14,79,85,868",
-            "% of total number of valid votes cast": "99.98"
-          },
-          {
-            "Particulars": "Voted against the resolution",
-            "Number of members voted": "4",
-            "Number of shares for votes cast by them": "34,856",
-            "% of total number of valid votes cast": "0.02"
-          },
-          {
-            "Particulars": "Invalid votes",
-            "Number of members voted": "-",
-            "Number of shares for votes cast by them": "-",
-            "% of total number of valid votes cast": "-"
-          },
-          {
-            "Particulars": "Total",
-            "Number of members voted": "233",
-            "Number of shares for votes cast by them": "14,80,20,724",
-            "% of total number of valid votes cast": "100"
-          }
-        ]
-      },
-      {
-        "page": 6,
-        "table_index": 1,
-        "row_count": 4,
-        "rows": [
-          {
-            "Particulars": "Voted in favour of the resolution",
-            "Number of members voted": "219",
-            "Number of shares for votes cast by them": "14,70,16,779",
-            "% of total number of valid votes cast": "99.32"
-          },
-          {
-            "Particulars": "Voted against the resolution",
-            "Number of members voted": "13",
-            "Number of shares for votes cast by them": "10,03,945",
-            "% of total number of valid votes cast": "0.68"
-          },
-          {
-            "Particulars": "Invalid votes",
-            "Number of members voted": "-",
-            "Number of shares for votes cast by them": "-",
-            "% of total number of valid votes cast": "-"
-          },
-          {
-            "Particulars": "Total",
-            "Number of members voted": "232",
-            "Number of shares for votes cast by them": "14,80,20,724",
-            "% of total number of valid votes cast": "100"
-          }
-        ]
-      }
-    ]
   }
 ]
