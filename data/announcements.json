@@ -1,5 +1,2049 @@
 [
   {
+    "NEWSID": "58456d0b-952f-49ef-a491-a93e48f14b2f",
+    "SCRIP_CD": 543214,
+    "XML_NAME": "ANN_543214_58456D0B-952F-49EF-A491-A93E48F14B2F",
+    "NEWSSUB": "NDR Auto Components Ltd - 543214 - Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+    "DT_TM": "2026-12-08T09:59:58.677",
+    "NEWS_DT": "2026-12-08T09:59:58.677",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "cb0db51b-52fd-42b4-a1ff-140a1ec2c49c.pdf",
+    "MORE": "",
+    "HEADLINE": "as per attachment.",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/ndr-auto-components-ltd/ndrauto/543214/",
+    "SLONGNAME": "NDR Auto Components Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T09:59:58",
+    "DissemDT": "2026-12-08T09:59:58.677",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1619203,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Shareholder Postal Ballot Schedule:**  \n  - Cut‑off (voting‑rights reckoning) date: **4 Dec 2026**  \n  - Postal ballot notice dispatched: **8 Dec 2026**  \n  - e‑voting period: **9 Dec 2026 (09:00 IST) – 7 Jan 2027 (17:00 IST)**  \n  - Scrutinizer’s report & results announcement due **by 9 Jan 2027**  \n\n- **Resolutions to be voted on:**  \n  1. **Amendment of Object Clause 3(a)** of the Special Memorandum of Association.  \n  2. **Approval of material related‑party transactions** with **Bharat Seats Limited**.  \n\n*No specific monetary amounts or other financial details are disclosed in the notice.*",
+    "key_metrics": {
+      "revenue": "1950.95",
+      "total_equity": "229.66",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Event": "Voting rights reckoning date/ Cut-off date",
+            "Date": "Friday, December 04, 2026"
+          },
+          {
+            "Sr. No.": "2",
+            "Event": "Last date of Completion of dispatch of Postal Ballot Notice",
+            "Date": "Tuesday, December 08, 2026"
+          },
+          {
+            "Sr. No.": "3",
+            "Event": "Commencement of e-voting",
+            "Date": "Wednesday, December 09, 2026; Time: 9:00 AM(IST)"
+          },
+          {
+            "Sr. No.": "4",
+            "Event": "Conclusion of e-voting",
+            "Date": "Thursday, January 07, 2027; Time: 5:00 PM(IST)"
+          },
+          {
+            "Sr. No.": "5",
+            "Event": "Date of Submission of Scrutinizer’s Report",
+            "Date": "On or before Saturday, January 09, 2027"
+          },
+          {
+            "Sr. No.": "6",
+            "Event": "Date of Announcement of Results of Postal Ballot",
+            "Date": "On or before Saturday, January 09, 2027"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Sl. No.": "1",
+            "Particulars": "Sale of products, goods, materials, assets or services",
+            "Proposed limits (Rs. in crores)": "1200"
+          },
+          {
+            "Sl. No.": "2",
+            "Particulars": "Purchase of goods, tools or any asset",
+            "Proposed limits (Rs. in crores)": "50"
+          },
+          {
+            "Sl. No.": "3",
+            "Particulars": "Lease Rent to be paid",
+            "Proposed limits (Rs. in crores)": "2"
+          },
+          {
+            "Sl. No.": "4",
+            "Particulars": "Reimbursement of expenses",
+            "Proposed limits (Rs. in crores)": "10"
+          },
+          {
+            "Sl. No.": "",
+            "Particulars": "Total",
+            "Proposed limits (Rs. in crores)": "1262"
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "S. No.": "1.",
+            "Name of Related Party": "Bharat Seats Limited (‘BSL’)",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "Sr. no",
+            "col_5": "Particulars",
+            "col_6": "Existing limits (Rs. in crores)",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "1",
+            "col_5": "Sale of products, goods, materials, assets or services",
+            "col_6": "650",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "2",
+            "col_5": "Purchase of goods, tools or any asset",
+            "col_6": "50",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "3",
+            "col_5": "Lease Rent to be paid",
+            "col_6": "2",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "4",
+            "col_5": "Reimbursement of expenses",
+            "col_6": "10",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "",
+            "col_5": "Total",
+            "col_6": "712",
+            "col_7": ""
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Sl. No.": "1",
+            "Particulars": "Sale of products, goods, materials, assets or services",
+            "Proposed limits (Rs. in crores)": "1200"
+          },
+          {
+            "Sl. No.": "2",
+            "Particulars": "Purchase of goods, tools or any asset",
+            "Proposed limits (Rs. in crores)": "50"
+          },
+          {
+            "Sl. No.": "3",
+            "Particulars": "Lease Rent to be paid",
+            "Proposed limits (Rs. in crores)": "2"
+          },
+          {
+            "Sl. No.": "4",
+            "Particulars": "Reimbursement of expenses",
+            "Proposed limits (Rs. in crores)": "10"
+          },
+          {
+            "Sl. No.": "",
+            "Particulars": "Total",
+            "Proposed limits (Rs. in crores)": "1262"
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 1,
+        "row_count": 9,
+        "rows": [
+          {
+            "Basic details of the related party as per Part A of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "S. No.",
+            "col_2": "Par(cid:415)culars of the informa(cid:415)on",
+            "col_3": "Informa(cid:415)on provided by the management"
+          },
+          {
+            "Basic details of the related party as per Part A of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "Part A: Minimum informa(cid:415)on of the proposed RPT",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "Basic details of the related party as per Part A of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "A (1) Basic details of the related party",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "Basic details of the related party as per Part A of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "1",
+            "col_2": "Name of the related party",
+            "col_3": "Bharat Seats Limited (BSL)"
+          },
+          {
+            "Basic details of the related party as per Part A of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "2",
+            "col_2": "Country of incorpora(cid:415)on of the related party",
+            "col_3": "India"
+          },
+          {
+            "Basic details of the related party as per Part A of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "3",
+            "col_2": "Nature of business of the related party",
+            "col_3": "Auto Components"
+          },
+          {
+            "Basic details of the related party as per Part A of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "A (2) Rela(cid:415)onship and ownership of the related party",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "Basic details of the related party as per Part A of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "1",
+            "col_2": "Rela(cid:415)onship between the listed en(cid:415)ty and the related party – including nature of its concern (financial or otherwise) and the following:",
+            "col_3": "BSL is an associate company of NDR Auto Components Limited (‘NDR’). NDR is a promoter en(cid:415)ty of BSL and holds 28.66% Equity Share Capital of BSL. Nature of its concern- Financial"
+          },
+          {
+            "Basic details of the related party as per Part A of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "",
+            "col_2": "Shareholding of the listed en(cid:415)ty/ subsidiary (in case of transac(cid:415)on involving the subsidiary), whether direct or indirect, in the related party.",
+            "col_3": "28.66%"
+          }
+        ]
+      },
+      {
+        "page": 17,
+        "table_index": 1,
+        "row_count": 8,
+        "rows": [
+          {
+            "Sr. no.": "1",
+            "Nature of transac(cid:415)ons for FY 2025-26": "Purchase of products, goods, materials, assets or services",
+            "Amount (Rs. in crores)": "2.82"
+          },
+          {
+            "Sr. no.": "2",
+            "Nature of transac(cid:415)ons for FY 2025-26": "Sale of products, goods, tools or any asset",
+            "Amount (Rs. in crores)": "486.63"
+          },
+          {
+            "Sr. no.": "3",
+            "Nature of transac(cid:415)ons for FY 2025-26": "Lease Rent paid",
+            "Amount (Rs. in crores)": "1.26"
+          },
+          {
+            "Sr. no.": "4",
+            "Nature of transac(cid:415)ons for FY 2025-26": "Reimbursement of expenses",
+            "Amount (Rs. in crores)": "0.06"
+          },
+          {
+            "Sr. no.": "5",
+            "Nature of transac(cid:415)ons for FY 2025-26": "Dividend received",
+            "Amount (Rs. in crores)": "1.98"
+          },
+          {
+            "Sr. no.": "6",
+            "Nature of transac(cid:415)ons for FY 2025-26": "Interest income",
+            "Amount (Rs. in crores)": "0.08"
+          },
+          {
+            "Sr. no.": "7",
+            "Nature of transac(cid:415)ons for FY 2025-26": "Other Expenses",
+            "Amount (Rs. in crores)": "2.48"
+          },
+          {
+            "Sr. no.": "",
+            "Nature of transac(cid:415)ons for FY 2025-26": "Total",
+            "Amount (Rs. in crores)": "495.31"
+          }
+        ]
+      },
+      {
+        "page": 18,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "2": "3",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "Any default, if any, made by a related party concerning any obliga(cid:415)on undertaken by it under a transac(cid:415)on or arrangement entered into with the listed en(cid:415)ty or its subsidiary during the last financial year.",
+            "Rs. 274.78 crores": "None`",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "2": "A (4) Amount of the proposed transac(cid:415)on(s)",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 274.78 crores": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "2": "1",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "Amount of the proposed transac(cid:415)ons being placed for approval in the mee(cid:415)ng of the Audit Commi(cid:425)ee/ shareholders.",
+            "Rs. 274.78 crores": "",
+            "col_4": "Sr. no",
+            "col_5": "Nature of transac(cid:415)on",
+            "col_6": "Amount (Rs. in crores)",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 274.78 crores": "",
+            "col_4": "1",
+            "col_5": "Sale of products, Goods, materials, assets or services",
+            "col_6": "1200",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 274.78 crores": "",
+            "col_4": "2",
+            "col_5": "Purchase of goods, tools or any asset",
+            "col_6": "50",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 274.78 crores": "",
+            "col_4": "3",
+            "col_5": "Lease Rent to be paid",
+            "col_6": "2",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 274.78 crores": "",
+            "col_4": "4",
+            "col_5": "Reimbursement of expenses",
+            "col_6": "10",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 274.78 crores": "",
+            "col_4": "",
+            "col_5": "Total",
+            "col_6": "1262",
+            "col_7": ""
+          },
+          {
+            "2": "2",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "Whether the proposed transac(cid:415)ons taken together with the transac(cid:415)ons undertaken with the related party during the current financial year would render the proposed transac(cid:415)on a material RPT?",
+            "Rs. 274.78 crores": "Yes",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          }
+        ]
+      },
+      {
+        "page": 19,
+        "table_index": 0,
+        "row_count": 8,
+        "rows": [
+          {
+            "3": "4",
+            "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025-26 Rs. 822.54 Crores) for the immediately preceding financial year": "Value of the proposed transac(cid:415)ons as a percentage of subsidiary’s annual standalone turnover for the immediately preceding financial year (in case of a transac(cid:415)on involving the subsidiary and where the listed en(cid:415)ty is not a party to the transac(cid:415)on)",
+            "153.43%": "Not Applicable",
+            "col_4": "",
+            "col_5": "",
+            "col_6": ""
+          },
+          {
+            "3": "5",
+            "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025-26 Rs. 822.54 Crores) for the immediately preceding financial year": "Value of the proposed transac(cid:415)ons as a percentage of the related party’s annual consolidated turnover (if consolidated turnover is not available, calcula(cid:415)on to be made on standalone turnover of related party) for the immediately preceding financial year, if available.",
+            "153.43%": "64.68%",
+            "col_4": "",
+            "col_5": "",
+            "col_6": ""
+          },
+          {
+            "3": "6",
+            "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025-26 Rs. 822.54 Crores) for the immediately preceding financial year": "Financial performance of the related party for the immediately preceding financial year:",
+            "153.43%": "",
+            "col_4": "Par(cid:415)culars for FY 2025-26",
+            "col_5": "Amount (Rs. In crores)",
+            "col_6": ""
+          },
+          {
+            "3": "",
+            "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025-26 Rs. 822.54 Crores) for the immediately preceding financial year": "",
+            "153.43%": "",
+            "col_4": "Turnover",
+            "col_5": "1950.95",
+            "col_6": ""
+          },
+          {
+            "3": "",
+            "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025-26 Rs. 822.54 Crores) for the immediately preceding financial year": "",
+            "153.43%": "",
+            "col_4": "Profit A(cid:332)er Tax",
+            "col_5": "42.23",
+            "col_6": ""
+          },
+          {
+            "3": "",
+            "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025-26 Rs. 822.54 Crores) for the immediately preceding financial year": "",
+            "153.43%": "",
+            "col_4": "Net Worth",
+            "col_5": "229.66",
+            "col_6": ""
+          },
+          {
+            "3": "A (5) Basic details of the proposed transac(cid:415)on",
+            "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025-26 Rs. 822.54 Crores) for the immediately preceding financial year": "",
+            "153.43%": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": ""
+          },
+          {
+            "3": "1",
+            "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025-26 Rs. 822.54 Crores) for the immediately preceding financial year": "Specific type of the proposed transac(cid:415)on (e.g. sale of goods/services, purchase of goods/services, giving loan, borrowing etc.)",
+            "153.43%": "Sr. no Nature of transac(cid:415)on Amount (Rs. In crores)",
+            "col_4": "",
+            "col_5": "",
+            "col_6": ""
+          }
+        ]
+      },
+      {
+        "page": 20,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "col_1": "",
+            "col_2": "",
+            "col_3": "",
+            "1": "2",
+            "Sale of products, Goods, materials, assets or services": "Purchase of goods, tools or any asset",
+            "1200": "50",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "col_2": "",
+            "col_3": "",
+            "1": "3",
+            "Sale of products, Goods, materials, assets or services": "Lease Rent to be paid",
+            "1200": "2",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "col_2": "",
+            "col_3": "",
+            "1": "4",
+            "Sale of products, Goods, materials, assets or services": "Reimbursement of expenses",
+            "1200": "10",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "col_2": "",
+            "col_3": "",
+            "1": "",
+            "Sale of products, Goods, materials, assets or services": "Total",
+            "1200": "1262",
+            "col_7": ""
+          },
+          {
+            "col_1": "2",
+            "col_2": "Details of each type of the proposed transac(cid:415)on",
+            "col_3": "Proposed enhancement: Sale of products, Goods, materials, assets or services Exis(cid:415)ng with no enhancement: Purchase of goods, tools or any asset, Lease Rent to be paid, Reimbursement of expenses",
+            "1": "",
+            "Sale of products, Goods, materials, assets or services": "",
+            "1200": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "3",
+            "col_2": "Tenure of the proposed transac(cid:415)on (tenure in number of years or months to be specified)",
+            "col_3": "Ongoing and perpetual transac(cid:415)on",
+            "1": "",
+            "Sale of products, Goods, materials, assets or services": "",
+            "1200": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "4",
+            "col_2": "Whether omnibus approval is being sought?",
+            "col_3": "Yes",
+            "1": "",
+            "Sale of products, Goods, materials, assets or services": "",
+            "1200": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "5",
+            "col_2": "Value of the proposed transac(cid:415)on during a financial year. If the proposed transac(cid:415)on will be executed over more than one financial year, provide es(cid:415)mated break-up financial year-wise.",
+            "col_3": "Rs.1262 crores",
+            "1": "",
+            "Sale of products, Goods, materials, assets or services": "",
+            "1200": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "6",
+            "col_2": "Jus(cid:415)fica(cid:415)on as to why the RPTs proposed to be entered into are in the interest of the listed en(cid:415)ty",
+            "col_3": "With increase in business ac(cid:415)vi(cid:415)es of the Company, there are / will be more orders from BSL. The transac(cid:415)ons not only help smoothen business opera(cid:415)ons for both Company and BSL but also ensure consistent flow of desired quality and quan(cid:415)ty of facili(cid:415)es without interrup(cid:415)on and genera(cid:415)on of revenue and business for both the companies to cater to their business requirement. BSL is an associate company of NDR and the transac(cid:415)ons are in the ordinary course of business and on an arm’s length basis.",
+            "1": "",
+            "Sale of products, Goods, materials, assets or services": "",
+            "1200": "",
+            "col_7": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "d413891a-239e-444f-896f-7e5acd8dc373",
+    "SCRIP_CD": 500285,
+    "XML_NAME": "ANN_500285_D413891A-239E-444F-896F-7E5ACD8DC373",
+    "NEWSSUB": "Spicejet Ltd - 500285 - Rumour verification - Regulation 30(11)",
+    "DT_TM": "2026-12-08T09:51:06.827",
+    "NEWS_DT": "2026-12-08T09:51:06.827",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "cf55904a-40a5-4700-8763-4d302f8cbae0.pdf",
+    "MORE": "",
+    "HEADLINE": "Please see attached Intimation.",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/spicejet-ltd/spicejet/500285/",
+    "SLONGNAME": "Spicejet Ltd",
+    "AGENDA_ID": null,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T09:51:06",
+    "DissemDT": "2026-12-08T09:51:06.827",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 322458,
+    "SUBCATNAME": null,
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Auditor resignation & replacement process** – On 7 December 2026, SpiceJet disclosed that its statutory auditor, Kalyaniwalla & Mistry LLP, had tendered its resignation. The company has filed its audited standalone and consolidated financial statements for the FY ended 31 March 2026 and is now in talks with a new chartered‑accountancy firm to fill the vacancy, with the appointment to be approved by the Board, Audit Committee, and shareholders per Companies Act 139(8).  \n\n- **Share‑price movement & disclosure status** – The same day (7 December 2026",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "b3cfa9c8-d46d-4a9b-8881-9da1eb24e323",
+    "SCRIP_CD": 500510,
+    "XML_NAME": "ANN_500510_B3CFA9C8-D46D-4A9B-8881-9DA1EB24E323",
+    "NEWSSUB": "Larsen & Toubro Ltd - 500510 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+    "DT_TM": "2026-12-08T09:45:32.05",
+    "NEWS_DT": "2026-12-08T09:45:32.05",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "562c1c30-eb18-4f03-b867-3dfe8d7b463a.pdf",
+    "MORE": "",
+    "HEADLINE": "L&T Wins Orders (Significant*) for Residential, Commercial Buildings & Factories Business",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/larsen--toubro-ltd/lt/500510/",
+    "SLONGNAME": "Larsen & Toubro Ltd",
+    "AGENDA_ID": null,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T09:45:32",
+    "DissemDT": "2026-12-08T09:45:32.05",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 2265520,
+    "SUBCATNAME": null,
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Date & Projects:** On December 8 2026, L&T’s Residential, Commercial Buildings & Factories (RCF) vertical announced winning two residential construction orders in the Mumbai Metropolitan Region – one in Thane for eight towers (2 basements + ground + 39‑41 floors each) and another in Mumbai’s eastern suburbs for two towers (ground + 47 floors each).  \n\n- **Financial details:** The announcement does not disclose any monetary values, contract amounts, or other financial figures for the orders.",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "98e6ddbc-eebd-4b33-a726-ce0cf33b964a",
+    "SCRIP_CD": 523229,
+    "XML_NAME": "ANN_523229_98E6DDBC-EEBD-4B33-A726-CE0CF33B964A",
+    "NEWSSUB": "Bharat Seats Ltd-$ - 523229 - Disclosure Of Events Or Information Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Postal Ballot Notice, Cut-Off Date And E-Voting",
+    "DT_TM": "2026-12-08T09:45:23.263",
+    "NEWS_DT": "2026-12-08T09:45:23.263",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "b3ea0820-4124-4aab-9d95-150d9ede1caf.pdf",
+    "MORE": "",
+    "HEADLINE": "as per attachment.",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/bharat-seats-ltd/bharatse/523229/",
+    "SLONGNAME": "Bharat Seats Ltd-$",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T09:45:23",
+    "DissemDT": "2026-12-08T09:45:23.263",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1722107,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Resolution:** Bharat Seats Ltd. is calling a postal ballot (e‑voting) to obtain shareholder approval for “material related‑party transactions” with NDR Ordinary Auto Components Limited. No monetary amounts or financial terms of the transactions are disclosed in the notice.  \n\n- **Key dates & timeline:**",
+    "key_metrics": {
+      "revenue": "822.54",
+      "total_equity": "161.81",
+      "dividend": "1.98",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Event": "Voting rights reckoning date/ Cut-off date",
+            "Date": "Friday, December 04, 2026"
+          },
+          {
+            "Sr. No.": "2",
+            "Event": "Last date of Completion of dispatch of Postal Ballot Notice",
+            "Date": "Tuesday, December 08, 2026"
+          },
+          {
+            "Sr. No.": "3",
+            "Event": "Commencement of e-voting",
+            "Date": "Wednesday, December 09, 2026"
+          },
+          {
+            "Sr. No.": "4",
+            "Event": "Conclusion of e-voting",
+            "Date": "Thursday, January 07, 2027"
+          },
+          {
+            "Sr. No.": "5",
+            "Event": "Date of Submission of Scrutinizer’s Report",
+            "Date": "On or before Saturday, January 09, 2027"
+          },
+          {
+            "Sr. No.": "6",
+            "Event": "Date of Announcement of Results of Postal Ballot",
+            "Date": "On or before Saturday, January 09, 2027"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Sr. no": "1",
+            "Particulars": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "Proposed limits (Rs. in crores)": "1200"
+          },
+          {
+            "Sr. no": "2",
+            "Particulars": "Sale of goods, tools or any asset",
+            "Proposed limits (Rs. in crores)": "50"
+          },
+          {
+            "Sr. no": "3",
+            "Particulars": "Lease Rent to be received",
+            "Proposed limits (Rs. in crores)": "2"
+          },
+          {
+            "Sr. no": "4",
+            "Particulars": "Reimbursement of expenses",
+            "Proposed limits (Rs. in crores)": "10"
+          },
+          {
+            "Sr. no": "",
+            "Particulars": "Total",
+            "Proposed limits (Rs. in crores)": "1262"
+          }
+        ]
+      },
+      {
+        "page": 13,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "S. No.": "1.",
+            "Name of Related Party": "NDR Auto Components Limited (NDR)",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "Sr. no",
+            "col_5": "Particulars",
+            "col_6": "Existing limits (Rs. in crores)",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "1",
+            "col_5": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "col_6": "650",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "2",
+            "col_5": "Sale of goods, tools or any asset",
+            "col_6": "50",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "3",
+            "col_5": "Lease Rent to be received",
+            "col_6": "2",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "4",
+            "col_5": "Reimbursement of expenses",
+            "col_6": "10",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "",
+            "col_5": "Total",
+            "col_6": "712",
+            "col_7": ""
+          }
+        ]
+      },
+      {
+        "page": 14,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Sr. no": "1",
+            "Particulars": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "Proposed limits (Rs. in crores)": "1200"
+          },
+          {
+            "Sr. no": "2",
+            "Particulars": "Sale of goods, tools or any asset",
+            "Proposed limits (Rs. in crores)": "50"
+          },
+          {
+            "Sr. no": "3",
+            "Particulars": "Lease Rent to be received",
+            "Proposed limits (Rs. in crores)": "2"
+          },
+          {
+            "Sr. no": "4",
+            "Particulars": "Reimbursement of expenses",
+            "Proposed limits (Rs. in crores)": "10"
+          },
+          {
+            "Sr. no": "",
+            "Particulars": "Total",
+            "Proposed limits (Rs. in crores)": "1262"
+          }
+        ]
+      },
+      {
+        "page": 14,
+        "table_index": 1,
+        "row_count": 9,
+        "rows": [
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "S. No.",
+            "col_2": "Par(cid:415)culars of the informa(cid:415)on",
+            "col_3": "Informa(cid:415)on provided by the management"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "Part A: Minimum informa(cid:415)on of the proposed RPT",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "A (1) Basic details of the related party",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "1",
+            "col_2": "Name of the related party",
+            "col_3": "NDR Auto Components Limited (NDR)"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "2",
+            "col_2": "Country of incorpora(cid:415)on of the related party",
+            "col_3": "India"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "3",
+            "col_2": "Nature of business of the related party",
+            "col_3": "Auto Components"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "A (2) Rela(cid:415)onship and ownership of the related party",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "1",
+            "col_2": "Rela(cid:415)onship between the listed en(cid:415)ty and the related party – including nature of its concern (financial or otherwise) and the following:",
+            "col_3": "Company is an associate of NDR. NDR is promoter en(cid:415)ty of the Company and holds 28.66% Equity Share Capital of the Company. Nature of its concern- Financial"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "",
+            "col_2": "Shareholding of the listed en(cid:415)ty/ subsidiary (in case of transac(cid:415)on involving the subsidiary), whether direct or indirect, in the related party.",
+            "col_3": "NONE"
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 1,
+        "row_count": 7,
+        "rows": [
+          {
+            "Sr. no.": "1",
+            "Nature of transac(cid:415)on for FY 2025-26": "Sale of goods, tools or any asset",
+            "Amount (Rs. In crores)": "2.81"
+          },
+          {
+            "Sr. no.": "2",
+            "Nature of transac(cid:415)on for FY 2025-26": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "Amount (Rs. In crores)": "580.51"
+          },
+          {
+            "Sr. no.": "3",
+            "Nature of transac(cid:415)on for FY 2025-26": "Lease Rent Received",
+            "Amount (Rs. In crores)": "1.26"
+          },
+          {
+            "Sr. no.": "4",
+            "Nature of transac(cid:415)on for FY 2025-26": "Reimbursement of expenses",
+            "Amount (Rs. In crores)": "2.43"
+          },
+          {
+            "Sr. no.": "5",
+            "Nature of transac(cid:415)on for FY 2025-26": "Dividend Paid",
+            "Amount (Rs. In crores)": "1.98"
+          },
+          {
+            "Sr. no.": "6",
+            "Nature of transac(cid:415)on for FY 2025-26": "Interest expense",
+            "Amount (Rs. In crores)": "0.08"
+          },
+          {
+            "Sr. no.": "",
+            "Nature of transac(cid:415)on for FY 2025-26": "Total",
+            "Amount (Rs. In crores)": "589.07"
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "2": "3",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "Any default, if any, made by a related party concerning any obliga(cid:415)on undertaken by it under a transac(cid:415)on or arrangement entered into with the listed en(cid:415)ty or its subsidiary during the last financial year.",
+            "Rs. 327.96 crores": "None",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "2": "A (4) Amount of the proposed transac(cid:415)on(s)",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "2": "1",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "Amount of the proposed transac(cid:415)ons being placed for approval in the mee(cid:415)ng of the Audit Commi(cid:425)ee/ shareholders.",
+            "Rs. 327.96 crores": "",
+            "col_4": "Sr. no",
+            "col_5": "Nature of transac(cid:415)on",
+            "col_6": "Amount (Rs. In crores)",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "1",
+            "col_5": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "col_6": "1200",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "2",
+            "col_5": "Sale of goods, tools or any asset",
+            "col_6": "50",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "3",
+            "col_5": "Lease Rent to be received",
+            "col_6": "2",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "4",
+            "col_5": "Reimbursement of expenses",
+            "col_6": "10",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "",
+            "col_5": "Total",
+            "col_6": "1262",
+            "col_7": ""
+          },
+          {
+            "2": "2",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "Whether the proposed transac(cid:415)ons taken together with the transac(cid:415)ons undertaken with the related party",
+            "Rs. 327.96 crores": "Yes",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          }
+        ]
+      },
+      {
+        "page": 17,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "col_1": "3",
+            "during the current financial year would render the proposed transac(cid:415)on a material RPT?": "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025- 26 Rs. 1951 Crores) for the immediately preceding financial year",
+            "col_3": "64.68%"
+          },
+          {
+            "col_1": "4",
+            "during the current financial year would render the proposed transac(cid:415)on a material RPT?": "Value of the proposed transac(cid:415)ons as a percentage of subsidiary’s annual standalone turnover for the immediately preceding financial year (in case of a transac(cid:415)on involving the subsidiary and where the listed en(cid:415)ty is not a party to the transac(cid:415)on)",
+            "col_3": "Not Applicable"
+          },
+          {
+            "col_1": "5",
+            "during the current financial year would render the proposed transac(cid:415)on a material RPT?": "Value of the proposed transac(cid:415)ons as a percentage of the related party’s annual consolidated turnover (if consolidated turnover is not available, calcula(cid:415)on to be",
+            "col_3": "153.43%"
+          }
+        ]
+      },
+      {
+        "page": 18,
+        "table_index": 0,
+        "row_count": 12,
+        "rows": [
+          {
+            "col_1": "6",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Financial performance of the related party for the immediately preceding financial year:",
+            "col_3": "Par(cid:415)culars for FY 2025-26 Amount (Rs. In crores) Turnover 822.54 Profit A(cid:332)er Tax 53.05 Net Worth 161.81",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "A (5) Basic details of the proposed transac(cid:415)on",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "1",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Specific type of the proposed transac(cid:415)on (e.g. sale of goods/services, purchase of goods/services, giving loan, borrowing etc.)",
+            "col_3": "",
+            "col_4": "Sr. no",
+            "col_5": "Nature of transac(cid:415)on",
+            "col_6": "Amount (Rs. In crores)",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "1",
+            "col_5": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "col_6": "1200",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "2",
+            "col_5": "Sale of goods, tools or any asset",
+            "col_6": "50",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "3",
+            "col_5": "Lease Rent to be received",
+            "col_6": "2",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "4",
+            "col_5": "Reimbursement of expenses",
+            "col_6": "10",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "Total",
+            "col_6": "1262",
+            "col_7": ""
+          },
+          {
+            "col_1": "2",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Details of each type of the proposed transac(cid:415)on",
+            "col_3": "Proposed enhancement: Purchase, transfer or receipt of products, Goods, tools, materials, assets or services Exis(cid:415)ng with no enhancement: Sale of goods, tools or any asset, Lease Rent to be received, R eimbursement of expenses",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "3",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Tenure of the proposed transac(cid:415)on (tenure in number of years or months to be specified)",
+            "col_3": "Ongoing and perpetual transac(cid:415)on",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "4",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Whether omnibus approval is being sought?",
+            "col_3": "Yes",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "5",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Value of the proposed transac(cid:415)on during a financial year. If the proposed",
+            "col_3": "Rs.1262 crores",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          }
+        ]
+      },
+      {
+        "page": 20,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "b.": "8",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "A copy of the valua(cid:415)on or other external party report, if any, shall be placed before the Audit Commi(cid:425)ee.",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "The Related party transac(cid:415)ons will be in line with the Company’s Policy on dealing with Related Party Transac(cid:415)ons. These transac(cid:415)ons are on arm’s length basis and in the ordinary course of business. These transac(cid:415)ons are purely opera(cid:415)onal / integral part of Company’s opera(cid:415)ons, given the nature of its business As per Related Party Transac(cid:415)ons compliance process adopted by the Company, this related party transac(cid:415)on has been verified by an independent third-party consultant (transfer pricing consultant) for compliance with arm’s length pricing principle and approved by the Audit Commi(cid:425)ee of the Board."
+          },
+          {
+            "b.": "9",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "Other informa(cid:415)on relevant for decision making",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "-"
+          },
+          {
+            "b.": "Details of the related party as per PART B of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": ""
+          },
+          {
+            "b.": "1",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "Bidding or other process, if any, applied for choosing a party for sale, purchase or supply of goods or services.",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "-"
+          },
+          {
+            "b.": "2",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "Basis of determina(cid:415)on of price.",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "As per rate approved by end customer and subsequent discussion with Company"
+          },
+          {
+            "b.": "3",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "In case of Trade advance (of upto 365 days or such period for which such advances are extended as per normal trade prac(cid:415)ce) , if any, proposed to be",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "-"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "735697c6-3ee5-427b-b806-5718da6786a8",
+    "SCRIP_CD": 541299,
+    "XML_NAME": "ANN_541299_735697C6-3EE5-427B-B806-5718DA6786A8",
+    "NEWSSUB": "Dr Lalchandani Labs Ltd - 541299 - Notice Of 08Th Annual General Meeting Of The Company",
+    "DT_TM": "2026-12-08T09:44:46.37",
+    "NEWS_DT": "2026-12-08T09:44:46.37",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "6fd3377a-fdb6-408e-a857-4a75509f8e54.pdf",
+    "MORE": "",
+    "HEADLINE": "Notice of 08th AGM of the Company to be held on Wednesday, December 30, 2026 at 03:00 P.M. at   Gulmohar Club, Block C, Gulmohar Park, First Floor, New Delhi-110049",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/dr-lalchandani-labs-ltd/dlcl/541299/",
+    "SLONGNAME": "Dr Lalchandani Labs Ltd",
+    "AGENDA_ID": 3,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T09:44:46",
+    "DissemDT": "2026-12-08T09:44:46.37",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 845309,
+    "SUBCATNAME": "AGM",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **AGM Details & Financial Approval:** The 8th Annual General Meeting of Dr Lalchandani Labs Ltd will be held on **Wednesday, 30 December 2026 at 3:00 PM (IST)** at Gulmohar Club, New Delhi. The meeting’s primary financial agenda is to **adopt the audited standalone financial statements for the fiscal year ended 31 March 2026**, together with the Board’s and auditors’ reports.  \n\n- **Director Re‑appointment & Key Dates:** The AGM will also consider the **re‑appointment of Mrs. Anchal Gupta (DIN 07873466)** as a director",
+    "key_metrics": {
+      "currency_unit": "₹ in Lakhs"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "4359d168-1285-4aea-a428-3c893197b376",
+    "SCRIP_CD": 500285,
+    "XML_NAME": "ANN_500285_4359D168-1285-4AEA-A428-3C893197B376",
+    "NEWSSUB": "Spicejet Ltd - 500285 - Rumour verification - Regulation 30(11)",
+    "DT_TM": "2026-12-08T09:41:51.84",
+    "NEWS_DT": "2026-12-08T09:41:51.84",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "838daed3-14f1-4422-9062-d8ce7a08931e.pdf",
+    "MORE": "",
+    "HEADLINE": "Please see attached Intimation.",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/spicejet-ltd/spicejet/500285/",
+    "SLONGNAME": "Spicejet Ltd",
+    "AGENDA_ID": null,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T09:41:51",
+    "DissemDT": "2026-12-08T09:41:51.84",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 324318,
+    "SUBCATNAME": null,
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "-",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "a46259fc-c045-4bfa-84d0-5ec923928cfb",
+    "SCRIP_CD": 541299,
+    "XML_NAME": "ANN_541299_A46259FC-C045-4BFA-84D0-5EC923928CFB",
+    "NEWSSUB": "Dr Lalchandani Labs Ltd - 541299 - Reg. 34 (1) Annual Report.",
+    "DT_TM": "2026-12-08T09:40:31.987",
+    "NEWS_DT": "2026-12-08T09:40:31.987",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "3c870aba-fe24-43a7-b276-a9bef46dabe2.pdf",
+    "MORE": "",
+    "HEADLINE": "Annual Report of the Company for the Financial year 2025-26",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/dr-lalchandani-labs-ltd/dlcl/541299/",
+    "SLONGNAME": "Dr Lalchandani Labs Ltd",
+    "AGENDA_ID": 176,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T09:40:31",
+    "DissemDT": "2026-12-08T09:40:31.987",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 16447581,
+    "SUBCATNAME": "Reg. 34 (1) Annual Report",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The company’s Annual Report for FY 2025‑26 is being circulated for adoption at its 8th Annual General Meeting, scheduled for **30 December 2026 at 3:00 PM (IST)** at Gulmohar Club, New Delhi.  \n- The announcement contains **no specific financial figures, performance metrics, or monetary decisions**—it only informs shareholders of the AGM date and the distribution of the FY 2025‑26 annual report.",
+    "key_metrics": {
+      "revenue": "418.58 lakh",
+      "net_profit": "6.35 lakh",
+      "face_value": "10",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 24,
+        "table_index": 0,
+        "row_count": 23,
+        "rows": [
+          {
+            "col_1": "1",
+            "Particulars": "Revenue from operations",
+            "As on March 2026": "418.58",
+            "As on March 2025": "445.38"
+          },
+          {
+            "col_1": "",
+            "Particulars": "Other income",
+            "As on March 2026": "0.17",
+            "As on March 2025": "0.74"
+          },
+          {
+            "col_1": "",
+            "Particulars": "Total Income",
+            "As on March 2026": "418.75",
+            "As on March 2025": "446.13"
+          },
+          {
+            "col_1": "2",
+            "Particulars": "Expenses",
+            "As on March 2026": "",
+            "As on March 2025": ""
+          },
+          {
+            "col_1": "(a)",
+            "Particulars": "Cost of materials consumed",
+            "As on March 2026": "168.63",
+            "As on March 2025": "95.61"
+          },
+          {
+            "col_1": "(b)",
+            "Particulars": "Purchases of stock-in-trade",
+            "As on March 2026": "0",
+            "As on March 2025": "0"
+          },
+          {
+            "col_1": "(c)",
+            "Particulars": "Changes in inventories of finished goods, work-in-progress and stock-in- trade",
+            "As on March 2026": "0",
+            "As on March 2025": "0"
+          },
+          {
+            "col_1": "(d)",
+            "Particulars": "Employee benefit expense",
+            "As on March 2026": "79.12",
+            "As on March 2025": "82.74"
+          },
+          {
+            "col_1": "(e)",
+            "Particulars": "Finance costs",
+            "As on March 2026": "1.73",
+            "As on March 2025": "8.54"
+          },
+          {
+            "col_1": "(f)",
+            "Particulars": "Depreciation and amortisation expense",
+            "As on March 2026": "56.88",
+            "As on March 2025": "56.45"
+          },
+          {
+            "col_1": "(g)",
+            "Particulars": "Other Expenses",
+            "As on March 2026": "",
+            "As on March 2025": ""
+          },
+          {
+            "col_1": "1",
+            "Particulars": "Other Expenses",
+            "As on March 2026": "163.69",
+            "As on March 2025": "174.69"
+          },
+          {
+            "col_1": "",
+            "Particulars": "Total other expenses",
+            "As on March 2026": "163.69",
+            "As on March 2025": "174.69"
+          },
+          {
+            "col_1": "",
+            "Particulars": "Total expenses",
+            "As on March 2026": "470.05",
+            "As on March 2025": "418.04"
+          },
+          {
+            "col_1": "3",
+            "Particulars": "Profit before exceptional and extraordinary items and tax",
+            "As on March 2026": "-51.3",
+            "As on March 2025": "28.08"
+          },
+          {
+            "col_1": "4",
+            "Particulars": "Exceptional items",
+            "As on March 2026": "61.08",
+            "As on March 2025": "12.13"
+          },
+          {
+            "col_1": "5",
+            "Particulars": "Profit before extraordinary items and tax",
+            "As on March 2026": "9.78",
+            "As on March 2025": "40.22"
+          },
+          {
+            "col_1": "6",
+            "Particulars": "Extraordinary items",
+            "As on March 2026": "0",
+            "As on March 2025": "0"
+          },
+          {
+            "col_1": "7",
+            "Particulars": "Profit before tax",
+            "As on March 2026": "9.78",
+            "As on March 2025": "40.22"
+          },
+          {
+            "col_1": "8",
+            "Particulars": "Tax Expense",
+            "As on March 2026": "",
+            "As on March 2025": ""
+          },
+          {
+            "col_1": "",
+            "Particulars": "Current tax",
+            "As on March 2026": "7.25",
+            "As on March 2025": "1.5"
+          },
+          {
+            "col_1": "",
+            "Particulars": "Deferred tax",
+            "As on March 2026": "-3.83",
+            "As on March 2025": "-3"
+          },
+          {
+            "col_1": "9",
+            "Particulars": "Net Profit Loss for the period from continuing operations",
+            "As on March 2026": "6.36",
+            "As on March 2025": "41.72"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "bce2f60a-9dc6-4e70-aeec-7743a6f842b9",
+    "SCRIP_CD": 523229,
+    "XML_NAME": "ANN_523229_BCE2F60A-9DC6-4E70-AEEC-7743A6F842B9",
+    "NEWSSUB": "Bharat Seats Ltd-$ - 523229 - Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+    "DT_TM": "2026-12-08T09:39:43.943",
+    "NEWS_DT": "2026-12-08T09:39:43.943",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "6cb7da5e-c9d8-4dbd-b18a-134f5cd546e4.pdf",
+    "MORE": "",
+    "HEADLINE": "as per attachment",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/bharat-seats-ltd/bharatse/523229/",
+    "SLONGNAME": "Bharat Seats Ltd-$",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T09:39:43",
+    "DissemDT": "2026-12-08T09:39:43.943",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1722107,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Purpose & Resolution:** The company is seeking shareholder approval, via a postal ballot, to **enhance the limit on material related‑party transactions with NDR Auto Components Limited** (the only substantive financial decision mentioned; no monetary amounts are disclosed).\n\n- **Key Dates & Timeline:**  \n  - **Cut‑off (voting‑rights reckoning) date:** 4 Dec 2026  \n  - **Postal ballot notice dispatched:** 8 Dec 2026  \n  - **e‑voting period:** 9 Dec 2026 (09:00 IST) to 7 Jan 2027 (17:00 IST)  \n  - **Scrutinizer’s report & results announcement:** by 9",
+    "key_metrics": {
+      "revenue": "822.54",
+      "total_equity": "161.81",
+      "dividend": "1.98",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Event": "Voting rights reckoning date/ Cut-off date",
+            "Date": "Friday, December 04, 2026"
+          },
+          {
+            "Sr. No.": "2",
+            "Event": "Last date of Completion of dispatch of Postal Ballot Notice",
+            "Date": "Tuesday, December 08, 2026"
+          },
+          {
+            "Sr. No.": "3",
+            "Event": "Commencement of e-voting",
+            "Date": "Wednesday, December 09, 2026"
+          },
+          {
+            "Sr. No.": "4",
+            "Event": "Conclusion of e-voting",
+            "Date": "Thursday, January 07, 2027"
+          },
+          {
+            "Sr. No.": "5",
+            "Event": "Date of Submission of Scrutinizer’s Report",
+            "Date": "On or before Saturday, January 09, 2027"
+          },
+          {
+            "Sr. No.": "6",
+            "Event": "Date of Announcement of Results of Postal Ballot",
+            "Date": "On or before Saturday, January 09, 2027"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Sr. no": "1",
+            "Particulars": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "Proposed limits (Rs. in crores)": "1200"
+          },
+          {
+            "Sr. no": "2",
+            "Particulars": "Sale of goods, tools or any asset",
+            "Proposed limits (Rs. in crores)": "50"
+          },
+          {
+            "Sr. no": "3",
+            "Particulars": "Lease Rent to be received",
+            "Proposed limits (Rs. in crores)": "2"
+          },
+          {
+            "Sr. no": "4",
+            "Particulars": "Reimbursement of expenses",
+            "Proposed limits (Rs. in crores)": "10"
+          },
+          {
+            "Sr. no": "",
+            "Particulars": "Total",
+            "Proposed limits (Rs. in crores)": "1262"
+          }
+        ]
+      },
+      {
+        "page": 13,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "S. No.": "1.",
+            "Name of Related Party": "NDR Auto Components Limited (NDR)",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "Sr. no",
+            "col_5": "Particulars",
+            "col_6": "Existing limits (Rs. in crores)",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "1",
+            "col_5": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "col_6": "650",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "2",
+            "col_5": "Sale of goods, tools or any asset",
+            "col_6": "50",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "3",
+            "col_5": "Lease Rent to be received",
+            "col_6": "2",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "4",
+            "col_5": "Reimbursement of expenses",
+            "col_6": "10",
+            "col_7": ""
+          },
+          {
+            "S. No.": "",
+            "Name of Related Party": "",
+            "Related Party Transac(cid:415)ons": "",
+            "col_4": "",
+            "col_5": "Total",
+            "col_6": "712",
+            "col_7": ""
+          }
+        ]
+      },
+      {
+        "page": 14,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Sr. no": "1",
+            "Particulars": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "Proposed limits (Rs. in crores)": "1200"
+          },
+          {
+            "Sr. no": "2",
+            "Particulars": "Sale of goods, tools or any asset",
+            "Proposed limits (Rs. in crores)": "50"
+          },
+          {
+            "Sr. no": "3",
+            "Particulars": "Lease Rent to be received",
+            "Proposed limits (Rs. in crores)": "2"
+          },
+          {
+            "Sr. no": "4",
+            "Particulars": "Reimbursement of expenses",
+            "Proposed limits (Rs. in crores)": "10"
+          },
+          {
+            "Sr. no": "",
+            "Particulars": "Total",
+            "Proposed limits (Rs. in crores)": "1262"
+          }
+        ]
+      },
+      {
+        "page": 14,
+        "table_index": 1,
+        "row_count": 9,
+        "rows": [
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "S. No.",
+            "col_2": "Par(cid:415)culars of the informa(cid:415)on",
+            "col_3": "Informa(cid:415)on provided by the management"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "Part A: Minimum informa(cid:415)on of the proposed RPT",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "A (1) Basic details of the related party",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "1",
+            "col_2": "Name of the related party",
+            "col_3": "NDR Auto Components Limited (NDR)"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "2",
+            "col_2": "Country of incorpora(cid:415)on of the related party",
+            "col_3": "India"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "3",
+            "col_2": "Nature of business of the related party",
+            "col_3": "Auto Components"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "A (2) Rela(cid:415)onship and ownership of the related party",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "1",
+            "col_2": "Rela(cid:415)onship between the listed en(cid:415)ty and the related party – including nature of its concern (financial or otherwise) and the following:",
+            "col_3": "Company is an associate of NDR. NDR is promoter en(cid:415)ty of the Company and holds 28.66% Equity Share Capital of the Company. Nature of its concern- Financial"
+          },
+          {
+            "Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons (Rs. in crores)": "",
+            "col_2": "Shareholding of the listed en(cid:415)ty/ subsidiary (in case of transac(cid:415)on involving the subsidiary), whether direct or indirect, in the related party.",
+            "col_3": "NONE"
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 1,
+        "row_count": 7,
+        "rows": [
+          {
+            "Sr. no.": "1",
+            "Nature of transac(cid:415)on for FY 2025-26": "Sale of goods, tools or any asset",
+            "Amount (Rs. In crores)": "2.81"
+          },
+          {
+            "Sr. no.": "2",
+            "Nature of transac(cid:415)on for FY 2025-26": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "Amount (Rs. In crores)": "580.51"
+          },
+          {
+            "Sr. no.": "3",
+            "Nature of transac(cid:415)on for FY 2025-26": "Lease Rent Received",
+            "Amount (Rs. In crores)": "1.26"
+          },
+          {
+            "Sr. no.": "4",
+            "Nature of transac(cid:415)on for FY 2025-26": "Reimbursement of expenses",
+            "Amount (Rs. In crores)": "2.43"
+          },
+          {
+            "Sr. no.": "5",
+            "Nature of transac(cid:415)on for FY 2025-26": "Dividend Paid",
+            "Amount (Rs. In crores)": "1.98"
+          },
+          {
+            "Sr. no.": "6",
+            "Nature of transac(cid:415)on for FY 2025-26": "Interest expense",
+            "Amount (Rs. In crores)": "0.08"
+          },
+          {
+            "Sr. no.": "",
+            "Nature of transac(cid:415)on for FY 2025-26": "Total",
+            "Amount (Rs. In crores)": "589.07"
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "2": "3",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "Any default, if any, made by a related party concerning any obliga(cid:415)on undertaken by it under a transac(cid:415)on or arrangement entered into with the listed en(cid:415)ty or its subsidiary during the last financial year.",
+            "Rs. 327.96 crores": "None",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "2": "A (4) Amount of the proposed transac(cid:415)on(s)",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "2": "1",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "Amount of the proposed transac(cid:415)ons being placed for approval in the mee(cid:415)ng of the Audit Commi(cid:425)ee/ shareholders.",
+            "Rs. 327.96 crores": "",
+            "col_4": "Sr. no",
+            "col_5": "Nature of transac(cid:415)on",
+            "col_6": "Amount (Rs. In crores)",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "1",
+            "col_5": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "col_6": "1200",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "2",
+            "col_5": "Sale of goods, tools or any asset",
+            "col_6": "50",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "3",
+            "col_5": "Lease Rent to be received",
+            "col_6": "2",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "4",
+            "col_5": "Reimbursement of expenses",
+            "col_6": "10",
+            "col_7": ""
+          },
+          {
+            "2": "",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "",
+            "Rs. 327.96 crores": "",
+            "col_4": "",
+            "col_5": "Total",
+            "col_6": "1262",
+            "col_7": ""
+          },
+          {
+            "2": "2",
+            "Total amount of all the transac(cid:415)ons undertaken by the listed en(cid:415)ty or subsidiary with the related party in the current financial year up to the quarter immediately preceding the quarter in which the approval is sought.": "Whether the proposed transac(cid:415)ons taken together with the transac(cid:415)ons undertaken with the related party",
+            "Rs. 327.96 crores": "Yes",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          }
+        ]
+      },
+      {
+        "page": 17,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "col_1": "3",
+            "during the current financial year would render the proposed transac(cid:415)on a material RPT?": "Value of the proposed transac(cid:415)ons as a percentage of the listed en(cid:415)ty’s annual consolidated turnover (2025- 26 Rs. 1951 Crores) for the immediately preceding financial year",
+            "col_3": "64.68%"
+          },
+          {
+            "col_1": "4",
+            "during the current financial year would render the proposed transac(cid:415)on a material RPT?": "Value of the proposed transac(cid:415)ons as a percentage of subsidiary’s annual standalone turnover for the immediately preceding financial year (in case of a transac(cid:415)on involving the subsidiary and where the listed en(cid:415)ty is not a party to the transac(cid:415)on)",
+            "col_3": "Not Applicable"
+          },
+          {
+            "col_1": "5",
+            "during the current financial year would render the proposed transac(cid:415)on a material RPT?": "Value of the proposed transac(cid:415)ons as a percentage of the related party’s annual consolidated turnover (if consolidated turnover is not available, calcula(cid:415)on to be",
+            "col_3": "153.43%"
+          }
+        ]
+      },
+      {
+        "page": 18,
+        "table_index": 0,
+        "row_count": 12,
+        "rows": [
+          {
+            "col_1": "6",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Financial performance of the related party for the immediately preceding financial year:",
+            "col_3": "Par(cid:415)culars for FY 2025-26 Amount (Rs. In crores) Turnover 822.54 Profit A(cid:332)er Tax 53.05 Net Worth 161.81",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "A (5) Basic details of the proposed transac(cid:415)on",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "1",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Specific type of the proposed transac(cid:415)on (e.g. sale of goods/services, purchase of goods/services, giving loan, borrowing etc.)",
+            "col_3": "",
+            "col_4": "Sr. no",
+            "col_5": "Nature of transac(cid:415)on",
+            "col_6": "Amount (Rs. In crores)",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "1",
+            "col_5": "Purchase, transfer or receipt of products, Goods, tools, materials, assets or services",
+            "col_6": "1200",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "2",
+            "col_5": "Sale of goods, tools or any asset",
+            "col_6": "50",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "3",
+            "col_5": "Lease Rent to be received",
+            "col_6": "2",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "4",
+            "col_5": "Reimbursement of expenses",
+            "col_6": "10",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "Total",
+            "col_6": "1262",
+            "col_7": ""
+          },
+          {
+            "col_1": "2",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Details of each type of the proposed transac(cid:415)on",
+            "col_3": "Proposed enhancement: Purchase, transfer or receipt of products, Goods, tools, materials, assets or services Exis(cid:415)ng with no enhancement: Sale of goods, tools or any asset, Lease Rent to be received, R eimbursement of expenses",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "3",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Tenure of the proposed transac(cid:415)on (tenure in number of years or months to be specified)",
+            "col_3": "Ongoing and perpetual transac(cid:415)on",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "4",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Whether omnibus approval is being sought?",
+            "col_3": "Yes",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "5",
+            "made on standalone turnover of related party) for the immediately preceding financial year, if available.": "Value of the proposed transac(cid:415)on during a financial year. If the proposed",
+            "col_3": "Rs.1262 crores",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          }
+        ]
+      },
+      {
+        "page": 20,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "b.": "8",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "A copy of the valua(cid:415)on or other external party report, if any, shall be placed before the Audit Commi(cid:425)ee.",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "The Related party transac(cid:415)ons will be in line with the Company’s Policy on dealing with Related Party Transac(cid:415)ons. These transac(cid:415)ons are on arm’s length basis and in the ordinary course of business. These transac(cid:415)ons are purely opera(cid:415)onal / integral part of Company’s opera(cid:415)ons, given the nature of its business As per Related Party Transac(cid:415)ons compliance process adopted by the Company, this related party transac(cid:415)on has been verified by an independent third-party consultant (transfer pricing consultant) for compliance with arm’s length pricing principle and approved by the Audit Commi(cid:425)ee of the Board."
+          },
+          {
+            "b.": "9",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "Other informa(cid:415)on relevant for decision making",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "-"
+          },
+          {
+            "b.": "Details of the related party as per PART B of Industry Standards on “Minimum informa(cid:415)on to be provided to the Audit Commi(cid:425)ee and Shareholders for approval of Related Party Transac(cid:415)ons",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": ""
+          },
+          {
+            "b.": "1",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "Bidding or other process, if any, applied for choosing a party for sale, purchase or supply of goods or services.",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "-"
+          },
+          {
+            "b.": "2",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "Basis of determina(cid:415)on of price.",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "As per rate approved by end customer and subsequent discussion with Company"
+          },
+          {
+            "b.": "3",
+            "Shareholding of the director / KMP, whether direct or indirect, in the related party": "In case of Trade advance (of upto 365 days or such period for which such advances are extended as per normal trade prac(cid:415)ce) , if any, proposed to be",
+            "Mr. Rohit Relan, Chairman and Managing Director of the Company, individually holds 13,924 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rishabh Relan, Whole Time Director of the Company, individually holds 13,282 equity shares of Rs.10/- each (0.06% of the share capital) of the Related party. Mr. Rohit Relan is the Managing trustee and Mr. Rishabh Relan is member of the trust, and they are beneficiaries of Rohit Relan Family Trust which holds 1,73,95,361 equity shares of Rs. 10/- each (73.13% of the share capital) of the Related party.": "-"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "1eaf61d2-fa7e-431e-a7fe-c720835f275b",
+    "SCRIP_CD": 541299,
+    "XML_NAME": "ANN_541299_1EAF61D2-FA7E-431E-A7FE-C720835F275B",
+    "NEWSSUB": "Dr Lalchandani Labs Ltd - 541299 - Board Meeting Outcome for Outcome Of Board Meeting Held Today I.E. December 08, 2026",
+    "DT_TM": "2026-12-08T09:33:52.067",
+    "NEWS_DT": "2026-12-08T09:33:52.067",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "9507800b-f63d-423c-a5e7-f0b7b232494d.pdf",
+    "MORE": "",
+    "HEADLINE": "Outcome of Board meeting held today i.e. December 08, 2026",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/dr-lalchandani-labs-ltd/dlcl/541299/",
+    "SLONGNAME": "Dr Lalchandani Labs Ltd",
+    "AGENDA_ID": 223,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-08T09:33:50",
+    "DissemDT": "2026-12-08T09:33:52.067",
+    "TimeDiff": "00:00:02",
+    "Fld_Attachsize": 465562,
+    "SUBCATNAME": "Outcome without intimation",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The Board met on December 8, 2026 (09:00 – 09:30 hrs) and approved the company’s 8th Annual Report and set the 8th Annual General Meeting for **December 30, 2026 at 3:00 pm** (Gulmohar Club, New Delhi).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "4d84c417-1893-40be-98e8-a7214675c22a",
     "SCRIP_CD": 538556,
     "XML_NAME": "ANN_538556_4D84C417-1893-40BE-98E8-A7214675C22A",
@@ -16564,900 +18608,5 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
-  },
-  {
-    "NEWSID": "7b521dc2-6692-4ccb-9f97-75ab858a46f1",
-    "SCRIP_CD": 542665,
-    "XML_NAME": "ANN_542665_7B521DC2-6692-4CCB-9F97-75AB858A46F1",
-    "NEWSSUB": "Neogen Chemicals Ltd - 542665 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
-    "DT_TM": "2026-12-07T19:36:32.283",
-    "NEWS_DT": "2026-12-07T19:36:32.283",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "d7648545-8f37-46cd-b1e6-9aeb2361690e.pdf",
-    "MORE": "",
-    "HEADLINE": "Voting results and scrutinizer''s report in respect of postal ballot",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/neogen-chemicals-ltd/neogen/542665/",
-    "SLONGNAME": "Neogen Chemicals Ltd",
-    "AGENDA_ID": 34,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-07T19:36:32",
-    "DissemDT": "2026-12-07T19:36:32.283",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1979496,
-    "SUBCATNAME": "Postal Ballot",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "815b10e5-dfad-48df-aa4e-bceb8f18c94a",
-    "SCRIP_CD": 542728,
-    "XML_NAME": "ANN_542728_815B10E5-DFAD-48DF-AA4E-BCEB8F18C94A",
-    "NEWSSUB": "SK International Export Ltd - 542728 - Open Offer",
-    "DT_TM": "2026-12-07T19:35:58.647",
-    "NEWS_DT": "2026-12-07T19:35:58.647",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "815B10E5-DFAD-48DF-AA4E-BCEB8F18C94A-193551.pdf",
-    "MORE": "Saffron Capital Advisors Pvt Ltd (\"Manager to the Open Offer\") has submitted to BSE a copy of Public Announcement under Regulations 3(1) and 4 read with Regulations 13, 14 and 15(1) of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended for the attention of the Public Shareholders of SK International Export Ltd (\"Target Company\").",
-    "HEADLINE": "Saffron Capital Advisors Pvt Ltd (\"Manager to the Open Offer\") has submitted to BSE a copy of Public Announcement under Regulations 3(1) and 4 read with Regulations 13, 14 and 15(1) of ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/sk-international-export-ltd/skiel/542728/",
-    "SLONGNAME": "SK International Export Ltd",
-    "AGENDA_ID": 33,
-    "TotalPageCnt": 12,
-    "News_submission_dt": null,
-    "DissemDT": "2026-12-07T19:35:58.647",
-    "TimeDiff": null,
-    "Fld_Attachsize": 779334,
-    "SUBCATNAME": "Open Offer",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "face_value": "10",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 5,
-        "table_index": 0,
-        "row_count": 6,
-        "rows": [
-          {
-            "col_1": "Name of the Group, if any, to which the Acquirers belongs to/ PAC belongs to",
-            "col_2": "",
-            "d) Pandav Pradipkumar Vijaybhai": "The Acquirers do not belong to any Group -",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          },
-          {
-            "col_1": "Pre Transaction shareholding",
-            "col_2": "No. of Equity Shares",
-            "d) Pandav Pradipkumar Vijaybhai": "-",
-            "col_4": "-",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-"
-          },
-          {
-            "col_1": "",
-            "col_2": "% of Voting Share Capital",
-            "d) Pandav Pradipkumar Vijaybhai": "-",
-            "col_4": "-",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-"
-          },
-          {
-            "col_1": "Proposed shareholding after acquisition of shares which triggered the Open Offer (excluding the shares acquired in the Open Offer)",
-            "col_2": "No. of Equity Shares",
-            "d) Pandav Pradipkumar Vijaybhai": "37,75,954",
-            "col_4": "2,88,000",
-            "col_5": "72,000",
-            "col_6": "72,000",
-            "col_7": "72,000",
-            "col_8": "52,87,954"
-          },
-          {
-            "col_1": "",
-            "col_2": "% of Voting Share Capital",
-            "d) Pandav Pradipkumar Vijaybhai": "51.50",
-            "col_4": "3.93",
-            "col_5": "0.98",
-            "col_6": "0.98",
-            "col_7": "0.98",
-            "col_8": "72.12%"
-          },
-          {
-            "col_1": "Any other interest in the Target Company",
-            "col_2": "",
-            "d) Pandav Pradipkumar Vijaybhai": "",
-            "col_4": "Save for the existing shareholding of the Acquirers in the Target Company and the Equity Shares proposed to be acquired by the Acquirers pursuant to the Share Purchase Agreement, the Acquirers do not have any other interest in the Target Company.",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          }
-        ]
-      },
-      {
-        "page": 7,
-        "table_index": 0,
-        "row_count": 2,
-        "rows": [
-          {
-            "Proposed shareholding after acquisition of shares which triggered the Open Offer (excluding the shares acquired in the Open Offer)": "",
-            "No. of Equity Shares": "% of Voting Share Capital",
-            "72,000": "0.98",
-            "1,44,000": "1.96",
-            "72,000_1": "0.98",
-            "72,000_2": "0.98",
-            "72,000_3": "0.98",
-            "52,87,954": "72.12%"
-          },
-          {
-            "Proposed shareholding after acquisition of shares which triggered the Open Offer (excluding the shares acquired in the Open Offer)": "Any other interest in the Target Company",
-            "No. of Equity Shares": "",
-            "72,000": "",
-            "1,44,000": "Save for the existing shareholding of the Acquirers in the Target Company and the Equity Shares proposed to be acquired by the Acquirers pursuant to the Share Purchase Agreement, the Acquirers do not have any other interest in the Target Company.",
-            "72,000_1": "",
-            "72,000_2": "",
-            "72,000_3": "",
-            "52,87,954": ""
-          }
-        ]
-      },
-      {
-        "page": 8,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Name of the Group, if any, to which the Acquirers belongs to/ PAC belongs to": "Pre Transaction shareholding",
-            "col_2": "No. of Equity Shares",
-            "The Acquirers do not belong to any Group -": "-",
-            "col_4": "-",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-"
-          },
-          {
-            "Name of the Group, if any, to which the Acquirers belongs to/ PAC belongs to": "",
-            "col_2": "% of Voting Share Capital",
-            "The Acquirers do not belong to any Group -": "-",
-            "col_4": "-",
-            "col_5": "-",
-            "col_6": "-",
-            "col_7": "-",
-            "col_8": "-"
-          },
-          {
-            "Name of the Group, if any, to which the Acquirers belongs to/ PAC belongs to": "Proposed shareholding after acquisition of shares which triggered the Open Offer (excluding the shares acquired in the Open Offer)",
-            "col_2": "No. of Equity Shares",
-            "The Acquirers do not belong to any Group -": "72,000",
-            "col_4": "72,000",
-            "col_5": "2,16,000",
-            "col_6": "1,44,000",
-            "col_7": "72,000",
-            "col_8": "52,87,954"
-          },
-          {
-            "Name of the Group, if any, to which the Acquirers belongs to/ PAC belongs to": "",
-            "col_2": "% of Voting Share Capital",
-            "The Acquirers do not belong to any Group -": "0.98",
-            "col_4": "0.98",
-            "col_5": "2.95",
-            "col_6": "1.96",
-            "col_7": "0.98",
-            "col_8": "72.12%"
-          },
-          {
-            "Name of the Group, if any, to which the Acquirers belongs to/ PAC belongs to": "Any other interest in the Target Company",
-            "col_2": "",
-            "The Acquirers do not belong to any Group -": "",
-            "col_4": "Save for the existing shareholding of the Acquirers in the Target Company and the Equity Shares proposed to be acquired by the Acquirers pursuant to the Share Purchase Agreement, the Acquirers do not have any other interest in the Target Company.",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          }
-        ]
-      },
-      {
-        "page": 9,
-        "table_index": 0,
-        "row_count": 13,
-        "rows": [
-          {
-            "Name of the Sellers": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "",
-            "col_8": "",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "Pre-Transaction",
-            "col_10": "",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "",
-            "col_14": "Post-Transaction",
-            "col_15": "",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "",
-            "col_8": "No. of Equity Shares",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "No. of Equity Shares",
-            "col_10": "",
-            "col_11": "% vis-à-vis Voting",
-            "col_12": "",
-            "col_13": "No. of Equity Shares",
-            "col_14": "No. of Equity Shares",
-            "col_15": "",
-            "col_16": "% vis-à-vis Voting Share",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "",
-            "col_8": "",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "",
-            "col_11": "Share Capital",
-            "col_12": "",
-            "col_13": "",
-            "col_14": "",
-            "col_15": "",
-            "col_16": "Capital",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "Shrawankumar Sadh (“Seller 1”)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "Yes",
-            "col_8": "19,89,077",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "27.13",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "Nil",
-            "col_14": "",
-            "col_15": "Nil",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "Sohit Sadh (“Seller 2”)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "Yes",
-            "col_8": "13,730",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "0.19",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "Nil",
-            "col_14": "",
-            "col_15": "Nil",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "Swarnalata Shravankumar Sadh",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "Yes",
-            "col_8": "7,99,125",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "10.90",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "Nil",
-            "col_14": "",
-            "col_15": "Nil",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "(“Seller 3”)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "",
-            "col_8": "",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "",
-            "col_14": "",
-            "col_15": "",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "Vijay Rakesh Sadh (“Seller 4”)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "Yes",
-            "col_8": "9,730",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "0.13",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "Nil",
-            "col_14": "",
-            "col_15": "Nil",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "Purti Hitesh Sadh (“Seller 5”)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "Yes",
-            "col_8": "25,730",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "0.35",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "Nil",
-            "col_14": "",
-            "col_15": "Nil",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "Shilpi Sadh (“Seller 6”)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "Yes",
-            "col_8": "13,730",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "0.19",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "Nil",
-            "col_14": "",
-            "col_15": "Nil",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "Hitesh Shrawankumar Sadh",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "Yes",
-            "col_8": "24,36,832",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "33.24",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "Nil",
-            "col_14": "",
-            "col_15": "Nil",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "",
-            "col_2": "(“Seller 7”)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "",
-            "col_8": "",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "",
-            "col_14": "",
-            "col_15": "",
-            "col_16": "",
-            "col_17": ""
-          },
-          {
-            "Name of the Sellers": "Total",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "Part of Promoter Group (Yes/ No)": "",
-            "col_8": "52,87,954",
-            "Details of Equity Shares / Voting Rights held by the Selling Shareholder": "",
-            "col_10": "72.12",
-            "col_11": "",
-            "col_12": "",
-            "col_13": "NIL",
-            "col_14": "",
-            "col_15": "Nil",
-            "col_16": "",
-            "col_17": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "d26d5b0d-fd76-4c7e-a4c4-36029de045cb",
-    "SCRIP_CD": 523550,
-    "XML_NAME": "ANN_523550_D26D5B0D-FD76-4C7E-A4C4-36029DE045CB",
-    "NEWSSUB": "Krypton Industries Ltd - 523550 - Board Meeting Intimation for The Board Of Director Of Krypton Industries Limited To Be Held On 14.12.2026",
-    "DT_TM": "2026-12-07T19:35:39.507",
-    "NEWS_DT": "2026-12-07T19:35:39.507",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "39d81521-ad6c-47b6-aae0-b6aa777a9bcd.pdf",
-    "MORE": "Krypton Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 14/12/2026 ,inter alia, to consider and approve  various strategic options and preliminary proposals for corporate restructuring to unlock shareholder value and authorize the appointment of external consultants/advisors to examine the feasibility thereof. This is for your information and record.",
-    "HEADLINE": "Krypton Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 14/12/2026 ,inter alia, to consider and approve  various strategic options ....",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/krypton-industries-ltd/kryptonq/523550/",
-    "SLONGNAME": "Krypton Industries Ltd",
-    "AGENDA_ID": 9,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-07T19:35:38",
-    "DissemDT": "2026-12-07T19:35:39.507",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 1018226,
-    "SUBCATNAME": "Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "42539527-b9b7-4095-bbfb-70793102d562",
-    "SCRIP_CD": 532432,
-    "XML_NAME": "ANN_532432_42539527-B9B7-4095-BBFB-70793102D562",
-    "NEWSSUB": "United Spirits Ltd - 532432 - Announcement under Regulation 30 (LODR)-Change in Management",
-    "DT_TM": "2026-12-07T19:35:18.067",
-    "NEWS_DT": "2026-12-07T19:35:18.067",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "4b5789d9-092a-47ba-8a5e-27963059ed11.pdf",
-    "MORE": "",
-    "HEADLINE": "Disclosure under Regulation 30 of SEBI Listing Regulations, 2015 - Change in Management",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/united-spirits-ltd/unitdspr/532432/",
-    "SLONGNAME": "United Spirits Ltd",
-    "AGENDA_ID": 124,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-07T19:35:18",
-    "DissemDT": "2026-12-07T19:35:18.067",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 442134,
-    "SUBCATNAME": "Change in Management",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "51a44f4b-fb1d-4273-80c2-07ed7407d93c",
-    "SCRIP_CD": 514414,
-    "XML_NAME": "ANN_514414_51A44F4B-FB1D-4273-80C2-07ED7407D93C",
-    "NEWSSUB": "Oxford Industries Ltd - 514414 - Announcement under Regulation 30 (LODR)-Change in Directorate",
-    "DT_TM": "2026-12-07T19:34:17.737",
-    "NEWS_DT": "2026-12-07T19:34:17.737",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "0a0f7655-089a-48dd-8000-04bdab55c192.pdf",
-    "MORE": "DISCLOSURE UNDER REGULATION 30 (LODR) FOR THE FOLLOWINGS APPOINTMENT OF DIRECTORS:\r\n\r\n1. APPOINTMENT OF MR. PRADYUMAN PATEL AS ADDITIONAL DIRECTOR DESIGNATED AS EXECUTIVE (MANAGING DIRECTOR)W.E.F. 07/12/2026.\r\n\r\n2. APPOINTMENT OF MR. HIREN SANGHVI AS AN ADDITIONAL DIRECTOR DESIGNATED AS EXECUTIVE (WHOLE TIME DIRECTOR) W.E.F. 07/12/2026\r\n\r\n3. APPOINTMENT OF MR. GAUTAM BHARATBHAI SACHAPARA AS AN ADDITIONAL DIRECTOR DESIGNATED AS NON-EXECUTIVE NON-INDEPENDENT DIRECTOR W.E.F. 07/12/2026",
-    "HEADLINE": "DISCLOSURE UNDER REGULATION 30 (LODR) FOR THE FOLLOWINGS APPOINTMENT OF DIRECTORS:\r\n\r\n1. APPOINTMENT OF MR. PRADYUMAN PATEL AS ADDITIONAL DIRECTOR DESIGNATED AS EXECUTIVE (MANAGING DIRECTOR)W.E.F. ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/oxford-industries-ltd/oxfordin/514414/",
-    "SLONGNAME": "Oxford Industries Ltd",
-    "AGENDA_ID": 15,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-07T19:34:17",
-    "DissemDT": "2026-12-07T19:34:17.737",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 590523,
-    "SUBCATNAME": "Change in Directorate",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr.no": "1",
-            "Particulars": "Name of the Director",
-            "Details": "Mr. Pradyuman Patel (DIN: 03289033)"
-          },
-          {
-            "Sr.no": "2",
-            "Particulars": "Reason for change viz appointment, re-appointment, resignation, removal, death or otherwise",
-            "Details": "Appointment as an Additional Director designated as Executive- Managing Director (Professional) of the company. Reason: For better corporate governance and to meet / comply provision of Companies Act, 2013 and SEBI (LODR) Regulations, 2015."
-          },
-          {
-            "Sr.no": "3",
-            "Particulars": "Date of Appointment & terms of appointment",
-            "Details": "With effect from December 07, 2026 Tenure: 3 years w.e.f. 07/12/2026 to 06/12/2029. As agreed between Board of Directors and Mr. Pradyuman Patel."
-          },
-          {
-            "Sr.no": "4",
-            "Particulars": "Brief Profile (in case of appointment of a director)",
-            "Details": "Mr. Pradyuman Patel is a Science Graduate, having over 35 years of experience as a serial entrepreneur, ventured into diverse business sectors, such as timber trading, real estate development, ship building, oxygen plant, chemical plant etc."
-          },
-          {
-            "Sr.no": "5",
-            "Particulars": "Disclosure of relationship between Directors (in case of appointment of a director)",
-            "Details": "No Relationship with Directors"
-          }
-        ]
-      },
-      {
-        "page": 5,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr.no": "1",
-            "Particulars": "Name of the Director",
-            "Details": "Mr. Hiren Sanghvi (DIN: 01310326)"
-          },
-          {
-            "Sr.no": "2",
-            "Particulars": "Reason for change viz appointment, re-appointment, resignation, removal, death or otherwise",
-            "Details": "Appointment as an Additional Director designated as Executive- Whole Time Director (Professional) of the company. Reason: For better corporate governance and to meet / comply provision of Companies Act, 2013 and SEBI (LODR) Regulations, 2015."
-          },
-          {
-            "Sr.no": "3",
-            "Particulars": "Date of Appointment & terms of appointment",
-            "Details": "With effect from December 07, 2026 Tenure: 3 years w.e.f. 07/12/2026 to 06/12/2029. As agreed between Board of Directors and Mr. Hiren Sanghvi."
-          },
-          {
-            "Sr.no": "4",
-            "Particulars": "Brief Profile (in case of appointment of a director)",
-            "Details": "Mr. Hiren Sanghvi is a commerce graduate from Mumbai University and an MBA from chetna’s institute of management studies specializing in finance from Mumbai. He has experience of 10 years in financial services industry and money management."
-          },
-          {
-            "Sr.no": "5",
-            "Particulars": "Disclosure of relationship between Directors (in case of appointment of a director)",
-            "Details": "No Relationship with Directors"
-          }
-        ]
-      },
-      {
-        "page": 6,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr.no": "1",
-            "Particulars": "Name of the Director",
-            "Details": "Mr. Gautam Bharatbhai Sachapara (DIN: 07892239)"
-          },
-          {
-            "Sr.no": "2",
-            "Particulars": "Reason for change viz appointment, re-appointment, resignation, removal, death or otherwise",
-            "Details": "Appointment as an Additional Director designated as Non- Executive- Non-Independent (Professional) of the company. Reason: For better corporate governance and to meet / comply provision of Companies Act, 2013 and SEBI (LODR) Regulations, 2015."
-          },
-          {
-            "Sr.no": "3",
-            "Particulars": "Date of Appointment & terms of appointment",
-            "Details": "With effect from December 07, 2026"
-          },
-          {
-            "Sr.no": "4",
-            "Particulars": "Brief Profile (in case of appointment of a director)",
-            "Details": "Mr. Gautam Bharatbhai Sachapara is a Fellow Member of the Institute of Company Secretaries of India (ICSI). He has extensive and diverse experience across key areas of corporate and securities laws, with particular expertise in the Companies Act, 2013 and the rules made under it, and in the SEBI Act, 1992 and the various regulations framed by the Securities and Exchange Board of India thereunder. His areas of practice include advising companies on corporate governance, statutory and regulatory compliance, and secretarial matters. He also conducts legal and secretarial due diligence for transactions and investments. In addition, he has worked on corporate restructuring exercises, including mergers, amalgamations, demergers and other schemes of arrangement, handling them from structuring and documentation through to regulatory approvals."
-          },
-          {
-            "Sr.no": "5",
-            "Particulars": "Disclosure of relationship between Directors (in case of appointment of a director)",
-            "Details": "No Relationship with Directors"
-          }
-        ]
-      },
-      {
-        "page": 7,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr.no": "1",
-            "Particulars": "Name of the Director",
-            "Details": "Mr. Saroj Kumar Choudhury (DIN: 11143083)"
-          },
-          {
-            "Sr.no": "2",
-            "Particulars": "Reason for change viz appointment, re-appointment, Resignation, removal, death or otherwise",
-            "Details": "Mr. Saroj Kumar Choudhury was appointed as Managing director of the Company on July 10, 2025 as Managing Director for the term of three financial years w.e.f. from July 10, 2025 till July 09, 2028, Due to other professional engagement he wishes to step down from Managing Director and Continues to be in designation of Non-Executive Non- Independent Director of the Company."
-          },
-          {
-            "Sr.no": "3",
-            "Particulars": "Date of Appointment/Cessation",
-            "Details": "w.e.f. December 07, 2026"
-          },
-          {
-            "Sr.no": "4",
-            "Particulars": "Brief Profile (in case of appointment)",
-            "Details": "Mr. Saroj Kumar Choudhury has a MBA degree and having experience of more than 25 years in the field of Finance."
-          },
-          {
-            "Sr.no": "5.",
-            "Particulars": "Disclosure of relationship between Directors (in case of appointment of a director)",
-            "Details": "No relation with other Directors on Board."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "75a4d17d-8617-4292-859f-53fe7439b5be",
-    "SCRIP_CD": 512062,
-    "XML_NAME": "ANN_512062_75A4D17D-8617-4292-859F-53FE7439B5BE",
-    "NEWSSUB": "Tandhan Industries Ltd - 512062 - Board Meeting Intimation for Appointment Of Statutory Auditor To Fill A Casual Vacancy",
-    "DT_TM": "2026-12-07T19:32:29.993",
-    "NEWS_DT": "2026-12-07T19:32:29.993",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "007b6f08-80e7-419d-8a3d-c13227604d81.pdf",
-    "MORE": "Tandhan Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 11/12/2026 ,inter alia, to consider and approve 1. The appointment of the Statutory Auditor of the Company to fill casual vacancy caused by resignation of previous auditor, pursuant to Section 139(8)(i) of the Companies Act, 2013, subject to approval of the shareholders at a general meeting to be convened within three months of the recommendation of the Board, to hold office till the conclusion of the next Annual General Meeting.\r\n 2. Any other business, if any, which may be placed before the Board with the permission of the Chairman.",
-    "HEADLINE": "Tandhan Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 11/12/2026 ,inter alia, to consider and approve 1. The appointment of the ....",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/tandhan-industries-ltd/tandhanin/512062/",
-    "SLONGNAME": "Tandhan Industries Ltd",
-    "AGENDA_ID": 9,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-07T19:32:28",
-    "DissemDT": "2026-12-07T19:32:29.993",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 321977,
-    "SUBCATNAME": "Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "5bc866c3-8f0e-4d7f-b6a3-3413be03f146",
-    "SCRIP_CD": 539978,
-    "XML_NAME": "ANN_539978_5BC866C3-8F0E-4D7F-B6A3-3413BE03F146",
-    "NEWSSUB": "Quess Corp Ltd - 539978 - ESG Ratings By CFC Finlease Private Limited",
-    "DT_TM": "2026-12-07T19:32:09.213",
-    "NEWS_DT": "2026-12-07T19:32:09.213",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "69e3a000-2047-4798-8efa-c0d2e705de27.pdf",
-    "MORE": "",
-    "HEADLINE": "ESG Ratings by CFC Finlease Private Limited",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/quess-corp-ltd/quess/539978/",
-    "SLONGNAME": "Quess Corp Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-07T19:32:09",
-    "DissemDT": "2026-12-07T19:32:09.213",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 308840,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "730f1728-5593-4637-90a3-51aa6acdb78a",
-    "SCRIP_CD": 543899,
-    "XML_NAME": "ANN_543899_730F1728-5593-4637-90A3-51AA6ACDB78A",
-    "NEWSSUB": "Cube Highways Trust - 543899 - Reg 23(5)(i): Disclosure of material issue",
-    "DT_TM": "2026-12-07T19:29:58.933",
-    "NEWS_DT": "2026-12-07T19:29:58.933",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "61da9171-e8bc-4cc4-840a-cb6482f66958.pdf",
-    "MORE": "",
-    "HEADLINE": "Cube Highways Trust has informed the Exchange regarding Disclosure of material issue",
-    "CATEGORYNAME": "Others",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/cube-highways-trust/cubeinvit/543899/",
-    "SLONGNAME": "Cube Highways Trust",
-    "AGENDA_ID": null,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:29:58",
-    "DissemDT": "2026-12-07T19:29:58.933",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 320279,
-    "SUBCATNAME": null,
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- A Board of Directors meeting of Cube Highways Fund Advisors Private Limited (the Investment Manager for Cube Highways Trust) is scheduled for **14 December 2026** to seek Unitholder approval for the **preferential issuance of InvIT units** (or other permissible issuance modes) as permitted under SEBI InvIT Regulations.  \n\n- The agenda also includes approving the notice to Unitholders for this proposed preferential issuance; the meeting follows earlier Board meetings on **30 January 2026** and **8 October 2026**, and a postal ballot result dated **20 February 2026**.  \n\n*No specific financial figures, amounts, or other quantitative details are disclosed in the announcement.*",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "d5f041aa-1ffd-4c0e-bea4-7a09a6d559a0",
-    "SCRIP_CD": 533295,
-    "XML_NAME": "ANN_533295_D5F041AA-1FFD-4C0E-BEA4-7A09A6D559A0",
-    "NEWSSUB": "Punjab & Sind Bank - 533295 - Announcement under Regulation 30 (LODR)-Change in Management",
-    "DT_TM": "2026-12-07T19:29:33.43",
-    "NEWS_DT": "2026-12-07T19:29:33.43",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "862cd0d0-4a93-4913-8828-49f642f96b9e.pdf",
-    "MORE": "",
-    "HEADLINE": "Appointment of Interim Chief Risk Officer",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/punjab--sind-bank/psb/533295/",
-    "SLONGNAME": "Punjab & Sind Bank",
-    "AGENDA_ID": 124,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-07T19:29:33",
-    "DissemDT": "2026-12-07T19:29:33.43",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 314754,
-    "SUBCATNAME": "Change in Management",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- Effective 07 December 2026, General Manager Pankaj Dwivedi (with 32 years of banking experience) was appointed as the Interim Chief Risk Officer of Punjab & Sind Bank, replacing Sanjay Prakash Srivastava.  \n\n- The announcement contains no financial figures, transactions, or monetary decisions.",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 2,
-        "table_index": 1,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sl No": "1",
-            "Particulars": "Name of the General Manager",
-            "Details": "Sh. Pankaj Dwivedi"
-          },
-          {
-            "Sl No": "2",
-            "Particulars": "Reason for change",
-            "Details": "Appointed as Interim Chief Risk Officer"
-          },
-          {
-            "Sl No": "3",
-            "Particulars": "Effective date of Appointment",
-            "Details": "07.12.2026"
-          },
-          {
-            "Sl No": "4",
-            "Particulars": "Brief Profile",
-            "Details": "Sh Pankaj Dwivedi, General Manager has overall experience of more than 32 years. He has completed B.Sc, Masters in Business Administration. He is also a Certified Associate of Indian Institute of Banking & Finance (CAIIB). In addition to the above, he has completed the Executive Certificate Programme on Applied Financial Risk Management and IIBF Certification on Risk in Financial Services."
-          },
-          {
-            "Sl No": "5",
-            "Particulars": "Disclosure of relationship between Directors",
-            "Details": "Not Applicable"
-          }
-        ]
-      }
-    ]
   }
 ]
