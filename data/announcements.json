@@ -1,5 +1,1035 @@
 [
   {
+    "NEWSID": "05d15dc9-0130-4777-923f-f9c36d6136dc",
+    "SCRIP_CD": 532051,
+    "XML_NAME": "ANN_532051_05D15DC9-0130-4777-923F-F9C36D6136DC",
+    "NEWSSUB": "Swelect Energy Systems Ltd-$ - 532051 - Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+    "DT_TM": "2026-12-10T21:28:09.76",
+    "NEWS_DT": "2026-12-10T21:28:09.76",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "fad1bb2a-023d-4a7c-b4fb-05c8d8acd840.pdf",
+    "MORE": "",
+    "HEADLINE": "The Company hereby submits the Postal Ballot Notice sent to the members of the company.",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/swelect-energy-systems-ltd/swelectes/532051/",
+    "SLONGNAME": "Swelect Energy Systems Ltd-$",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-10T21:28:09",
+    "DissemDT": "2026-12-10T21:28:09.76",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 969421,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "2025",
+      "total_equity": "3962.26",
+      "total_debt": "",
+      "dividend": "",
+      "currency_unit": "₹ in Lakhs"
+    },
+    "financial_tables": [
+      {
+        "page": 13,
+        "table_index": 3,
+        "row_count": 13,
+        "rows": [
+          {
+            "S. No.": "a.",
+            "Nature of transaction": "Sale of Goods or materials",
+            "Limit (Rs. in lakhs)": "100.00"
+          },
+          {
+            "S. No.": "b.",
+            "Nature of transaction": "Purchase of Goods or materials",
+            "Limit (Rs. in lakhs)": "132.00"
+          },
+          {
+            "S. No.": "c.",
+            "Nature of transaction": "Availing of services",
+            "Limit (Rs. in lakhs)": "5.94"
+          },
+          {
+            "S. No.": "d.",
+            "Nature of transaction": "Rendering of services",
+            "Limit (Rs. in lakhs)": "107.01"
+          },
+          {
+            "S. No.": "e.",
+            "Nature of transaction": "Leasing expense",
+            "Limit (Rs. in lakhs)": "59.40"
+          },
+          {
+            "S. No.": "f.",
+            "Nature of transaction": "Leasing income",
+            "Limit (Rs. in lakhs)": "106.95"
+          },
+          {
+            "S. No.": "g.",
+            "Nature of transaction": "Giving of loans / inter-corporate deposits",
+            "Limit (Rs. in lakhs)": "1,754.94"
+          },
+          {
+            "S. No.": "h.",
+            "Nature of transaction": "Availing of loans / inter-corporate deposits",
+            "Limit (Rs. in lakhs)": "198.00"
+          },
+          {
+            "S. No.": "i.",
+            "Nature of transaction": "Interest income",
+            "Limit (Rs. in lakhs)": "157.94"
+          },
+          {
+            "S. No.": "j.",
+            "Nature of transaction": "Interest expense",
+            "Limit (Rs. in lakhs)": "17.82"
+          },
+          {
+            "S. No.": "k.",
+            "Nature of transaction": "Investment",
+            "Limit (Rs. in lakhs)": "1,980.00"
+          },
+          {
+            "S. No.": "l.",
+            "Nature of transaction": "Corporate guarantee",
+            "Limit (Rs. in lakhs)": "5,280.00"
+          },
+          {
+            "S. No.": "",
+            "Nature of transaction": "Total",
+            "Limit (Rs. in lakhs)": "9,900.00"
+          }
+        ]
+      },
+      {
+        "page": 19,
+        "table_index": 2,
+        "row_count": 8,
+        "rows": [
+          {
+            "S. No.": "a.",
+            "Nature of transactions": "Purchase and Sale of goods and services",
+            "FY 2025- 26 (Rs. in lakhs)": "6,951.98"
+          },
+          {
+            "S. No.": "b.",
+            "Nature of transactions": "Management Fees",
+            "FY 2025- 26 (Rs. in lakhs)": "1.92"
+          },
+          {
+            "S. No.": "c.",
+            "Nature of transactions": "Leasing income",
+            "FY 2025- 26 (Rs. in lakhs)": "1.99"
+          },
+          {
+            "S. No.": "d.",
+            "Nature of transactions": "Giving of loans / inter-corporate deposits",
+            "FY 2025- 26 (Rs. in lakhs)": "134.07"
+          },
+          {
+            "S. No.": "e.",
+            "Nature of transactions": "Repayment of Loan by the Related Party",
+            "FY 2025- 26 (Rs. in lakhs)": "10.34"
+          },
+          {
+            "S. No.": "f.",
+            "Nature of transactions": "Interest income on loans / ICDs given",
+            "FY 2025- 26 (Rs. in lakhs)": "3.52"
+          },
+          {
+            "S. No.": "g.",
+            "Nature of transactions": "Investment in equity share capital",
+            "FY 2025- 26 (Rs. in lakhs)": "2,958.41"
+          },
+          {
+            "S. No.": "",
+            "Nature of transactions": "Total",
+            "FY 2025- 26 (Rs. in lakhs)": "10,041.55"
+          }
+        ]
+      },
+      {
+        "page": 20,
+        "table_index": 1,
+        "row_count": 9,
+        "rows": [
+          {
+            "S. No.": "a.",
+            "Nature of transactions": "Purchaser and Sale of goods and Ser- vices",
+            "FY 2026- 27 up to September 30, 2026 (Rs. in lakhs)": "7,104.88"
+          },
+          {
+            "S. No.": "b.",
+            "Nature of transactions": "Management Fees",
+            "FY 2026- 27 up to September 30, 2026 (Rs. in lakhs)": "0.96"
+          },
+          {
+            "S. No.": "c.",
+            "Nature of transactions": "Leasing income",
+            "FY 2026- 27 up to September 30, 2026 (Rs. in lakhs)": "5.00"
+          },
+          {
+            "S. No.": "d.",
+            "Nature of transactions": "Commission on Guarantee",
+            "FY 2026- 27 up to September 30, 2026 (Rs. in lakhs)": "43.72"
+          },
+          {
+            "S. No.": "e.",
+            "Nature of transactions": "Giving of loans / inter-corporate deposits",
+            "FY 2026- 27 up to September 30, 2026 (Rs. in lakhs)": "571.84"
+          },
+          {
+            "S. No.": "f.",
+            "Nature of transactions": "Repayment of Loan by the Related Party",
+            "FY 2026- 27 up to September 30, 2026 (Rs. in lakhs)": "57.27"
+          },
+          {
+            "S. No.": "g.",
+            "Nature of transactions": "Interest income on loans / ICDs given",
+            "FY 2026- 27 up to September 30, 2026 (Rs. in lakhs)": "17.82"
+          },
+          {
+            "S. No.": "h.",
+            "Nature of transactions": "Corporate guarantee",
+            "FY 2026- 27 up to September 30, 2026 (Rs. in lakhs)": "9,269.31"
+          },
+          {
+            "S. No.": "",
+            "Nature of transactions": "Total",
+            "FY 2026- 27 up to September 30, 2026 (Rs. in lakhs)": "16,956.26"
+          }
+        ]
+      },
+      {
+        "page": 21,
+        "table_index": 3,
+        "row_count": 13,
+        "rows": [
+          {
+            "S. No.": "a.",
+            "Nature of transaction": "Purchase of goods or materials",
+            "Limit (Rs. in lakhs)": "126.72"
+          },
+          {
+            "S. No.": "b.",
+            "Nature of transaction": "Sale of goods or materials",
+            "Limit (Rs. in lakhs)": "5,702.40"
+          },
+          {
+            "S. No.": "c.",
+            "Nature of transaction": "Availing of services",
+            "Limit (Rs. in lakhs)": "5.70"
+          },
+          {
+            "S. No.": "d.",
+            "Nature of transaction": "Rendering of services",
+            "Limit (Rs. in lakhs)": "102.64"
+          },
+          {
+            "S. No.": "e.",
+            "Nature of transaction": "Leasing expense",
+            "Limit (Rs. in lakhs)": "57.02"
+          },
+          {
+            "S. No.": "f.",
+            "Nature of transaction": "Leasing income",
+            "Limit (Rs. in lakhs)": "102.64"
+          },
+          {
+            "S. No.": "g.",
+            "Nature of transaction": "Giving of loans / inter-corporate deposits",
+            "Limit (Rs. in lakhs)": "1,818.43"
+          },
+          {
+            "S. No.": "h.",
+            "Nature of transaction": "Availing of loans / inter-corporate deposits",
+            "Limit (Rs. in lakhs)": "190.08"
+          },
+          {
+            "S. No.": "i.",
+            "Nature of transaction": "Interest income",
+            "Limit (Rs. in lakhs)": "163.66"
+          },
+          {
+            "S. No.": "j.",
+            "Nature of transaction": "Interest expense",
+            "Limit (Rs. in lakhs)": "17.11"
+          },
+          {
+            "S. No.": "k.",
+            "Nature of transaction": "Investment",
+            "Limit (Rs. in lakhs)": "1,900.80"
+          },
+          {
+            "S. No.": "l.",
+            "Nature of transaction": "Corporate guarantee",
+            "Limit (Rs. in lakhs)": "5,068.80"
+          },
+          {
+            "S. No.": "",
+            "Nature of transaction": "Total",
+            "Limit (Rs. in lakhs)": "15,256.00"
+          }
+        ]
+      },
+      {
+        "page": 28,
+        "table_index": 1,
+        "row_count": 6,
+        "rows": [
+          {
+            "S. No.": "a.",
+            "Nature of transactions": "Management Fees",
+            "FY 2025-26 (Rs. in lakhs)": "1.92"
+          },
+          {
+            "S. No.": "b.",
+            "Nature of transactions": "Leasing income",
+            "FY 2025-26 (Rs. in lakhs)": "1.36"
+          },
+          {
+            "S. No.": "c.",
+            "Nature of transactions": "Giving of loans / inter-corporate deposits",
+            "FY 2025-26 (Rs. in lakhs)": "Nil"
+          },
+          {
+            "S. No.": "d.",
+            "Nature of transactions": "Repayment of loan by the Related Party",
+            "FY 2025-26 (Rs. in lakhs)": "Nil"
+          },
+          {
+            "S. No.": "e.",
+            "Nature of transactions": "Interest income on loans / ICDs given",
+            "FY 2025-26 (Rs. in lakhs)": "0.42"
+          },
+          {
+            "S. No.": "",
+            "Nature of transactions": "Total",
+            "FY 2025-26 (Rs. in lakhs)": "3.70"
+          }
+        ]
+      },
+      {
+        "page": 28,
+        "table_index": 2,
+        "row_count": 6,
+        "rows": [
+          {
+            "S. No.": "a.",
+            "Nature of transactions": "Rendering of services",
+            "FY 2026-27 up to September 30, 2026 (Rs. in lakhs)": "0.96"
+          },
+          {
+            "S. No.": "b.",
+            "Nature of transactions": "Leasing income",
+            "FY 2026-27 up to September 30, 2026 (Rs. in lakhs)": "0.69"
+          },
+          {
+            "S. No.": "c.",
+            "Nature of transactions": "Giving of loans / inter-corporate deposits",
+            "FY 2026-27 up to September 30, 2026 (Rs. in lakhs)": "2.02"
+          },
+          {
+            "S. No.": "d.",
+            "Nature of transactions": "Repayment of loan by the Related Party",
+            "FY 2026-27 up to September 30, 2026 (Rs. in lakhs)": "Nil"
+          },
+          {
+            "S. No.": "e.",
+            "Nature of transactions": "Interest income on loans / ICDs given",
+            "FY 2026-27 up to September 30, 2026 (Rs. in lakhs)": "0.22"
+          },
+          {
+            "S. No.": "",
+            "Nature of transactions": "Total",
+            "FY 2026-27 up to September 30, 2026 (Rs. in lakhs)": "3.89"
+          }
+        ]
+      },
+      {
+        "page": 29,
+        "table_index": 3,
+        "row_count": 13,
+        "rows": [
+          {
+            "S. No.": "a.",
+            "Nature of transaction": "Purchase of goods or materials",
+            "Limit (Rs. in lakhs)": "345.00"
+          },
+          {
+            "S. No.": "b.",
+            "Nature of transaction": "Sale of goods or materials",
+            "Limit (Rs. in lakhs)": "15,525.00"
+          },
+          {
+            "S. No.": "c.",
+            "Nature of transaction": "Availing of services",
+            "Limit (Rs. in lakhs)": "15.53"
+          },
+          {
+            "S. No.": "d.",
+            "Nature of transaction": "Rendering of services",
+            "Limit (Rs. in lakhs)": "279.47"
+          },
+          {
+            "S. No.": "e.",
+            "Nature of transaction": "Leasing expense",
+            "Limit (Rs. in lakhs)": "155.25"
+          },
+          {
+            "S. No.": "f.",
+            "Nature of transaction": "Leasing income",
+            "Limit (Rs. in lakhs)": "279.45"
+          },
+          {
+            "S. No.": "g.",
+            "Nature of transaction": "Giving of loans / inter-corporate deposits",
+            "Limit (Rs. in lakhs)": "2,452.95"
+          },
+          {
+            "S. No.": "h.",
+            "Nature of transaction": "Availing of loans / inter-corporate deposits",
+            "Limit (Rs. in lakhs)": "517.50"
+          },
+          {
+            "S. No.": "i.",
+            "Nature of transaction": "Interest income",
+            "Limit (Rs. in lakhs)": "220.77"
+          },
+          {
+            "S. No.": "j.",
+            "Nature of transaction": "Interest expense",
+            "Limit (Rs. in lakhs)": "46.58"
+          },
+          {
+            "S. No.": "k.",
+            "Nature of transaction": "Investment",
+            "Limit (Rs. in lakhs)": "5,175.00"
+          },
+          {
+            "S. No.": "l.",
+            "Nature of transaction": "Corporate guarantee",
+            "Limit (Rs. in lakhs)": "13,800.00"
+          },
+          {
+            "S. No.": "",
+            "Nature of transaction": "Total",
+            "Limit (Rs. in lakhs)": "38,812.50"
+          }
+        ]
+      },
+      {
+        "page": 39,
+        "table_index": 3,
+        "row_count": 13,
+        "rows": [
+          {
+            "S. No.": "a.",
+            "Nature of transaction": "Purchase of goods or materials",
+            "Limit (Rs. in lakhs)": "840.00"
+          },
+          {
+            "S. No.": "b.",
+            "Nature of transaction": "Sale of goods or materials",
+            "Limit (Rs. in lakhs)": "37,800.00"
+          },
+          {
+            "S. No.": "c.",
+            "Nature of transaction": "Availing of services",
+            "Limit (Rs. in lakhs)": "37.80"
+          },
+          {
+            "S. No.": "d.",
+            "Nature of transaction": "Rendering of services",
+            "Limit (Rs. in lakhs)": "680.48"
+          },
+          {
+            "S. No.": "e.",
+            "Nature of transaction": "Leasing expense",
+            "Limit (Rs. in lakhs)": "378.00"
+          },
+          {
+            "S. No.": "f.",
+            "Nature of transaction": "Leasing income",
+            "Limit (Rs. in lakhs)": "680.40"
+          },
+          {
+            "S. No.": "g.",
+            "Nature of transaction": "Giving of loans / inter-corporate deposits",
+            "Limit (Rs. in lakhs)": "5,972.40"
+          },
+          {
+            "S. No.": "h.",
+            "Nature of transaction": "Availing of loans / inter-corporate deposits",
+            "Limit (Rs. in lakhs)": "1,260.00"
+          },
+          {
+            "S. No.": "i.",
+            "Nature of transaction": "Interest income",
+            "Limit (Rs. in lakhs)": "537.52"
+          },
+          {
+            "S. No.": "j.",
+            "Nature of transaction": "Interest expense",
+            "Limit (Rs. in lakhs)": "113.40"
+          },
+          {
+            "S. No.": "k.",
+            "Nature of transaction": "Investment",
+            "Limit (Rs. in lakhs)": "12,600.00"
+          },
+          {
+            "S. No.": "l.",
+            "Nature of transaction": "Corporate guarantee",
+            "Limit (Rs. in lakhs)": "33,600.00"
+          },
+          {
+            "S. No.": "",
+            "Nature of transaction": "Total",
+            "Limit (Rs. in lakhs)": "94,500.00"
+          }
+        ]
+      },
+      {
+        "page": 48,
+        "table_index": 0,
+        "row_count": 4,
+        "rows": [
+          {
+            "Sl. No.": "3",
+            "Particulars": "Identification of classes of employees entitled to participate in SWELECT ESOP Scheme 2026",
+            "Details": "The CC shall, from time to time, determine the criteria to ascertain the employees eligible for benefits under the Scheme. Such criteria could illustratively include last drawn compensation, designation, longevity of the individual, etc. The CC may vary or modify such criteria from time to time."
+          },
+          {
+            "Sl. No.": "4",
+            "Particulars": "Grant conditions and date of grant",
+            "Details": "The Grant of Options for Eligible Employee would be based on the following parameters as ascertained by the CC from time to time. Such parameters illustratively include: • Last drawn fixed CTC of the Eligible Employee; • Designation of the Eligible Employee; • Longevity of the Eligible Employee; • Any other parameters as determined by the CC / other statutory regulations. The CC shall issue Grant Letter to each Eligible Employee to whom an Option has been granted. The same shall be effective upon acceptance by the Eligible Employee."
+          },
+          {
+            "Sl. No.": "5",
+            "Particulars": "Requirements of vesting and period of vesting",
+            "Details": "An Option granted to an Eligible Employee shall entitle him to apply for the Share on or after the date of Vesting, subject to satisfaction of the vesting conditions specified in the Grant Letter or such other document as the Board/ CC deem fit. Vesting shall be subject to performance of the individual, performance of the Company, behavior aspects of the individual and such other conditions as prescribed in the grant letter / Scheme or as the CC may decide from time to time. Based on the accomplishment of the vesting conditions, the options may vest either fully or partially to such employee. In certain circumstances of non- performance, the granted options could also lapse. Such options that do not qualify for vesting would be included in the pool to incentivize Eligible Employees from time to time. The terms of Vesting in respect of cessation of employment or corporate actions shall be determined by the Board / CC. The vesting shall commence on the expiry of minimum period of one year from the date of grant. Such vesting period would be spread over five years from the date of grant of the options (illustratively 20% at the end of year 1, 20% at the end of year 2, 20% at the end of year 3, 20% at the end of year 4 and 20% at the end of year 5). Such vested options shall be exercised within the Exercise Period by payment of the Grant Price/ Exercise Price (and applicable taxes) specified in the Grant Letter."
+          },
+          {
+            "Sl. No.": "6",
+            "Particulars": "Maximum period within which the options shall be vested",
+            "Details": "This Scheme endeavors to enhance Shareholder value by retaining employees and driving performance. This Scheme accordingly envisages a Vesting period of 5 years from the date of Grant. Based on the vesting / performance conditions outlined by the CC, the granted options would vest, either fully or partially. The CC may amend such Vesting period and/ or Vesting conditions. However, such Vesting period shall not be less than one year from the date of Grant."
+          }
+        ]
+      },
+      {
+        "page": 49,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "Sl. No.": "7",
+            "Particulars": "Grant Price/ Exercise Price or the formula for arriving at the same",
+            "Details": "The Grant Price/ Exercise Price shall neither be less than the face value of the share nor more than the closing price on the stock exchange having higher trading volume on the date immediately prior to the Date of Grant. The CC may from time to time determine such Grant Price/ Exercise Price and the applicable discount to market price, if any."
+          },
+          {
+            "Sl. No.": "8",
+            "Particulars": "Exercise period and process of exercise",
+            "Details": "All Vested Options shall be exercised within a period of three years from the date of Vesting, failing which all the Vested Options shall be deemed to be lapsed on the last date of the exercise period. An exercise window of three months shall be available in a financial year as determined by the CC. The eligible employees shall be entitled to exercise their vested Options only during this designated Exercise Window, subject to the terms and conditions of this Scheme and applicable laws. The Option grantee may, at any time during the Exercise Period, Exercise the Options by submitting an application to the Company (in the prescribed format) to issue and allot him shares pursuant to the Vested Options, accompanied by payment of an amount equivalent to the Grant Price/ Exercise Price and the applicable taxes in respect of such shares."
+          },
+          {
+            "Sl. No.": "9",
+            "Particulars": "Appraisal process for Eligible Employees of SWELECT ESOP Scheme 2026",
+            "Details": "Before offering / granting the options to the Employees under the SWELECT ESOP Scheme 2026, the CC would inter alia take into consideration the last drawn fixed CTC of the Eligible Employee, Designation of the Eligible Employee, Longevity of the Eligible Employee and such other factors as may be deemed appropriate by it. The Vesting conditions, (illustratively performance of the individual, performance of the Company and behavior of the individual) as determined by the CC from time to time, shall be specified in the Grant Letter and/ or the Scheme. The Options so granted shall Vest (partially or fully) on successful adherence of such conditions."
+          },
+          {
+            "Sl. No.": "10",
+            "Particulars": "Maximum number of options to be offered and issued per employee and in aggregate",
+            "Details": "The maximum number of options that may be granted to any employee shall be determined by the CC. In case the aggregate number of Options proposed to be granted to any Eligible Employee equals to or exceeds 1 % of the issued capital of the Company at the time of grant of Options, prior approval of the Members by way of a separate resolution shall be obtained. However, since the numbers of options under this scheme is 0.5% of the outstanding equity shares as on 31st March, 2026, the above separate resolution by shareholders is not applicable."
+          },
+          {
+            "Sl. No.": "11",
+            "Particulars": "Maximum quantum of benefits to be provided per employee under SWELECT ESOP Scheme 2026",
+            "Details": "The Eligible Employees will be entitled to Equity Shares of the Company on exercise of Options as per the terms provided under SWELECT ESOP Scheme 2026. No benefit other than grant of Options is envisaged under the said scheme. Shareholder rights such as Dividends, etc. will be available to the Eligible Employees only after the successful exercise of Options."
+          }
+        ]
+      },
+      {
+        "page": 50,
+        "table_index": 0,
+        "row_count": 7,
+        "rows": [
+          {
+            "Sl. No.": "12",
+            "Particulars": "Whether the scheme is to be implemented and administered directly by the company or through Trust",
+            "Details": "SWELECT ESOP Scheme 2026 shall be implemented directly by the Company. The CC would independently administer and implement such Scheme."
+          },
+          {
+            "Sl. No.": "13",
+            "Particulars": "Whether the scheme involves new issue of shares by the company or secondary acquisition by the Trust or both",
+            "Details": "SWELECT ESOP Scheme 2026 will involve new issue of equity shares of the company and will not involve any secondary acquisition."
+          },
+          {
+            "Sl. No.": "14",
+            "Particulars": "The amount of loan to be provided for implementation of the scheme by the company to the Trust, its tenure, utilization, repayment terms, etc.",
+            "Details": "Not Applicable"
+          },
+          {
+            "Sl. No.": "15",
+            "Particulars": "Maximum percentage of secondary acquisition (subject to limits specified under the regulations) that can be made by the Trust for the purposes of the scheme.",
+            "Details": "Not Applicable"
+          },
+          {
+            "Sl. No.": "16",
+            "Particulars": "Statement to the effect that the company shall confirm to the accounting policies and comply with accounting standards",
+            "Details": "The Company will follow and comply with the Accounting Standard IND AS 102 on Share based Payments and / or any relevant accounting policies and comply with Accounting Standards as may be prescribed by the competent accounting standards authorities from time to time, including the disclosure requirements prescribed therein in due compliance with the requirements of Regulation 15 of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021. In addition, the Company shall disclose such details as required under the applicable laws including under other applicable provisions of the said Regulations."
+          },
+          {
+            "Sl. No.": "17",
+            "Particulars": "The method which the company shall use to value its options at the time of grant",
+            "Details": "The Company shall adopt ‘fair value method’ for valuation of Options as prescribed under IND AS 102 on Share-based payments or any accounting standard / guidance note, as applicable, notified by competent authorities from time to time. The CC may determine the Grant Price/ Exercise Price which shall be neither less than the face value of the share nor more than the closing price on the stock exchange having higher trading volume on the date immediately prior to the Date of Grant."
+          },
+          {
+            "Sl. No.": "18",
+            "Particulars": "Lock-in period if any",
+            "Details": "The equity shares issued pursuant to exercise of options shall not be subject to lock in period restriction, except such restrictions as may apply under the applicable laws / regulatory authority from time to time."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "24bace9f-5b2d-46e5-aa3b-6104289ccb39",
+    "SCRIP_CD": 526570,
+    "XML_NAME": "ANN_526570_24BACE9F-5B2D-46E5-AA3B-6104289CCB39",
+    "NEWSSUB": "Midwest Energy Ltd - 526570 - Inauguration Of Rare Earth Permanent Magnet Manufacturing Facility At IDA Bollaram, Hyderabad, On December 14, 2026",
+    "DT_TM": "2026-12-10T21:18:17.43",
+    "NEWS_DT": "2026-12-10T21:18:17.43",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "95af235f-7c3d-4830-a5de-ded1d2135e17.pdf",
+    "MORE": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015, we wish to inform the Exchange that the rare earth permanent magnet manufacturing facility of Midwest Advanced Materials Private Limited, Subsidiary of the Company, is scheduled to be inaugurated on Monday, December 14, 2026 at IDA Bollaram, Sangareddy District, Hyderabad, Telangana.",
+    "HEADLINE": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015, we wish to inform the Exchange that the rare earth permanent magnet manufacturing ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/midwest-energy-ltd/remagnet/526570/",
+    "SLONGNAME": "Midwest Energy Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-10T21:18:17",
+    "DissemDT": "2026-12-10T21:18:17.433",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1120011,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- Midwest Energy Ltd’s subsidiary, Midwest Advanced Materials Private Limited, will inaugurate India’s first integrated rare‑earth permanent‑magnet manufacturing facility at IDA Bollaram, Hyderabad, on **Monday, 14 December 2026**; the plant, together with the IDA Pashamylaram site, forms a single production line from rare‑earth oxides to finished NdFeB magnets (including coating, testing and packing).  \n\n- The new facility has an **installed capacity of 500 tonnes",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "ad326a9d-631c-45ba-89d7-d3678813084c",
+    "SCRIP_CD": 544487,
+    "XML_NAME": "ANN_544487_AD326A9D-631C-45BA-89D7-D3678813084C",
+    "NEWSSUB": "Patel Retail Ltd - 544487 - Announcement under Regulation 30 (LODR)-Credit Rating",
+    "DT_TM": "2026-12-10T21:16:05.49",
+    "NEWS_DT": "2026-12-10T21:16:05.49",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "73baa7a0-713f-4f79-a62f-f03797274af5.pdf",
+    "MORE": "",
+    "HEADLINE": "Patel Retail Limited had informed the exchange about Credit rating.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/patel-retail-ltd/patelrmart/544487/",
+    "SLONGNAME": "Patel Retail Ltd",
+    "AGENDA_ID": 46,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-10T21:16:05",
+    "DissemDT": "2026-12-10T21:16:05.49",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 413572,
+    "SUBCATNAME": "Credit Rating",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "total_equity": "",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "As on/for period ended Mar 31": "Operating income",
+            "UOM": "Rs crore",
+            "2026": "1048",
+            "2025": "821"
+          },
+          {
+            "As on/for period ended Mar 31": "Reported profit after tax (PAT)",
+            "UOM": "Rs crore",
+            "2026": "39.0",
+            "2025": "25.3"
+          },
+          {
+            "As on/for period ended Mar 31": "PAT margin",
+            "UOM": "%",
+            "2026": "3.72",
+            "2025": "3.08"
+          },
+          {
+            "As on/for period ended Mar 31": "Adjusted debt/adjusted networth",
+            "UOM": "Times",
+            "2026": "0.4",
+            "2025": "1.4"
+          },
+          {
+            "As on/for period ended Mar 31": "Interest coverage",
+            "UOM": "Times",
+            "2026": "6.2",
+            "2025": "3.6"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 25,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Instrument / activity Name": "Listed/Proposed to be listed bonds/debentures/preference share (all securities)",
+            "Regulator of the instruments": "SEBI"
+          },
+          {
+            "Sr. No.": "2",
+            "Instrument / activity Name": "Unlisted/Proposed to be unlisted Bonds/Debentures/ Preference share (all securities)",
+            "Regulator of the instruments": "MCA"
+          },
+          {
+            "Sr. No.": "3",
+            "Instrument / activity Name": "Listed PTCs / Securitisation Notes (originated by entities regulated by RBI)*$",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "4",
+            "Instrument / activity Name": "Listed PTCs / Securitisation Notes (originated by entities not regulated by RBI)*",
+            "Regulator of the instruments": "SEBI"
+          },
+          {
+            "Sr. No.": "5",
+            "Instrument / activity Name": "Unlisted PTCs / Securitisation Notes (originated by entities regulated by RBI)*",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "6",
+            "Instrument / activity Name": "Listed Commercial Paper and NCDs with original maturity less than 1 year",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "7",
+            "Instrument / activity Name": "Unlisted Commercial Paper and NCDs with original maturity less than 1 year",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "8",
+            "Instrument / activity Name": "Loan Facilities (Fund/Non-Fund Based) from Bank/NBFCs/NHB/FIs ^",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "9",
+            "Instrument / activity Name": "External Commercial Borrowings and other similar borrowings",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "10",
+            "Instrument / activity Name": "Certificates of Deposit",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "11a",
+            "Instrument / activity Name": "Fixed Deposits raised by NBFC's, HFCs, Fis",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "11b",
+            "Instrument / activity Name": "Fixed Deposits raised by Banks",
+            "Regulator of the instruments": "+"
+          },
+          {
+            "Sr. No.": "12",
+            "Instrument / activity Name": "Fixed Deposits raised by corporates other than NBFCs, Banks, HFCs, FIs",
+            "Regulator of the instruments": "MCA"
+          },
+          {
+            "Sr. No.": "13",
+            "Instrument / activity Name": "Inter Corporate Deposits/Loans extended by Corporates",
+            "Regulator of the instruments": "MCA"
+          },
+          {
+            "Sr. No.": "14",
+            "Instrument / activity Name": "Borrowing programme ~",
+            "Regulator of the instruments": "-"
+          },
+          {
+            "Sr. No.": "15",
+            "Instrument / activity Name": "Issuer Ratings #",
+            "Regulator of the instruments": "-"
+          },
+          {
+            "Sr. No.": "16",
+            "Instrument / activity Name": "Credit Ratings for Capital Protection Oriented Schemes (by Mutual Funds and AIFs)",
+            "Regulator of the instruments": "SEBI"
+          },
+          {
+            "Sr. No.": "17",
+            "Instrument / activity Name": "Credit quality ratings (CQRs) for Mutual Fund Schemes and Schemes of AIFs",
+            "Regulator of the instruments": "SEBI"
+          },
+          {
+            "Sr. No.": "18",
+            "Instrument / activity Name": "Listed Security Receipts$",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "19",
+            "Instrument / activity Name": "Unlisted Security Receipts",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "20",
+            "Instrument / activity Name": "Independent Credit Evaluation (ICE)",
+            "Regulator of the instruments": "RBI"
+          },
+          {
+            "Sr. No.": "21",
+            "Instrument / activity Name": "Expected Loss Ratings (for Loan Facilities (Fund/Non-Fund Based) from Bank/NBFCs/NHB/Fis)",
+            "Regulator of the instruments": "+"
+          },
+          {
+            "Sr. No.": "22",
+            "Instrument / activity Name": "Expected Loss Ratings (Listed/Proposed to be listed bonds/debentures/preference share (all securities))",
+            "Regulator of the instruments": "SEBI"
+          },
+          {
+            "Sr. No.": "23",
+            "Instrument / activity Name": "Expected Loss Ratings (Unlisted/Proposed to be unlisted Bonds/Debentures/ Preference share (all securities))",
+            "Regulator of the instruments": "MCA"
+          },
+          {
+            "Sr. No.": "24",
+            "Instrument / activity Name": "Unlisted PTCs / Securitisation Notes (originated by entities not regulated by RBI) *",
+            "Regulator of the instruments": "Investor-side regulator such as IRDAI, PFRDA @"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "ef9f3b9a-553a-47ab-acb6-c3b5c502404e",
+    "SCRIP_CD": 544289,
+    "XML_NAME": "ANN_544289_EF9F3B9A-553A-47AB-ACB6-C3B5C502404E",
+    "NEWSSUB": "NTPC Green Energy Ltd - 544289 - Change In Management Of The Company",
+    "DT_TM": "2026-12-10T21:15:22.683",
+    "NEWS_DT": "2026-12-10T21:15:22.683",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "004cf4d9-da96-4775-8b11-832dc94629a4.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find enclosed herewith disclosure related to change in management of the Company.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/ntpc-green-energy-ltd/ntpcgreen/544289/",
+    "SLONGNAME": "NTPC Green Energy Ltd",
+    "AGENDA_ID": 124,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-10T21:15:22",
+    "DissemDT": "2026-12-10T21:15:22.683",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1895174,
+    "SUBCATNAME": "Change in Management",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "20e28d77-ff00-4d79-b5bd-38f45c3da370",
+    "SCRIP_CD": 500247,
+    "XML_NAME": "ANN_500247_20E28D77-FF00-4D79-B5BD-38F45C3DA370",
+    "NEWSSUB": "Kotak Mahindra Bank Ltd - 500247 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+    "DT_TM": "2026-12-10T21:12:56.507",
+    "NEWS_DT": "2026-12-10T21:12:56.507",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "9ae04bd8-5844-4ca6-9c31-d230f2ff190a.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation attached.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/kotak-mahindra-bank-ltd/kotakbank/500247/",
+    "SLONGNAME": "Kotak Mahindra Bank Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-10T21:12:56",
+    "DissemDT": "2026-12-10T21:12:56.507",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 254828,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "20e28d77-ff00-4d79-b5bd-38f45c3da370",
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": 15123913,
+    "DataInsDate": "2026-12-10T21:12:56.43",
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "63e57b89-c3aa-4ee0-8fbe-e13975a934ae",
+    "SCRIP_CD": 543270,
+    "XML_NAME": "ANN_543270_63E57B89-C3AA-4EE0-8FBE-E13975A934AE",
+    "NEWSSUB": "MTAR Technologies Ltd - 543270 - Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+    "DT_TM": "2026-12-10T21:10:25.92",
+    "NEWS_DT": "2026-12-10T21:10:25.92",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "e882ffe0-ca81-46bc-a0a8-844f18399301.pdf",
+    "MORE": "",
+    "HEADLINE": "Press release for MOU with Government of Telangana",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/mtar-technologies-ltd/mtartech/543270/",
+    "SLONGNAME": "MTAR Technologies Ltd",
+    "AGENDA_ID": 35,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-10T21:10:25",
+    "DissemDT": "2026-12-10T21:10:25.92",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 382257,
+    "SUBCATNAME": "Press Release / Media Release",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "23d6fc91-bb0d-4d06-996e-5321049e0197",
+    "SCRIP_CD": 544289,
+    "XML_NAME": "ANN_544289_23D6FC91-BB0D-4D06-996E-5321049E0197",
+    "NEWSSUB": "NTPC Green Energy Ltd - 544289 - Board Meeting Outcome for Outcome Of Board Meeting",
+    "DT_TM": "2026-12-10T21:10:18.24",
+    "NEWS_DT": "2026-12-10T21:10:18.24",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "2b07eae9-14cc-47db-95bb-6b0298ab9e0a.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find enclosed herewith outcome of Board Meeting held on December 10, 2026",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/ntpc-green-energy-ltd/ntpcgreen/544289/",
+    "SLONGNAME": "NTPC Green Energy Ltd",
+    "AGENDA_ID": 223,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-10T21:10:16",
+    "DissemDT": "2026-12-10T21:10:18.24",
+    "TimeDiff": "00:00:02",
+    "Fld_Attachsize": 1895174,
+    "SUBCATNAME": "Outcome without intimation",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "5b6a5398-bfdb-407d-938f-752b20ae92bd",
+    "SCRIP_CD": 543270,
+    "XML_NAME": "ANN_543270_5B6A5398-BFDB-407D-938F-752B20AE92BD",
+    "NEWSSUB": "MTAR Technologies Ltd - 543270 - MOU With Government Of Telangana",
+    "DT_TM": "2026-12-10T21:09:10.32",
+    "NEWS_DT": "2026-12-10T21:09:10.32",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "4b142442-ef22-41c2-8d18-6668a4084fa3.pdf",
+    "MORE": "",
+    "HEADLINE": "MOU with Government of Telangana",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/mtar-technologies-ltd/mtartech/543270/",
+    "SLONGNAME": "MTAR Technologies Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2026-12-10T21:09:10",
+    "DissemDT": "2026-12-10T21:09:10.32",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 353913,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "a5f8631f-f9f2-4fce-98df-927d7fa82fc0",
     "SCRIP_CD": 505192,
     "XML_NAME": "ANN_505192_A5F8631F-F9F2-4FCE-98DF-927D7FA82FC0",
@@ -6428,742 +7458,6 @@
     "TimeDiff": "00:00:00",
     "Fld_Attachsize": 282518,
     "SUBCATNAME": "Financial Results",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "0cb664cb-b1b3-4363-9d51-666af55bb1d6",
-    "SCRIP_CD": 523850,
-    "XML_NAME": "ANN_523850_0CB664CB-B1B3-4363-9D51-666AF55BB1D6",
-    "NEWSSUB": "Axtel Industries Ltd - 523850 - Newspaper Advertisements - Transfer Of Equity Shares To Investor Education And Protection Fund For Dividends Declared In FY 2018-19",
-    "DT_TM": "2026-12-10T18:26:19.86",
-    "NEWS_DT": "2026-12-10T18:26:19.86",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "21dc4c32-3b20-4958-99a7-639ccecbb7d6.pdf",
-    "MORE": "",
-    "HEADLINE": "We hereby submit copies of Newspaper advertisements published on 10/12/2026, for transfer of equity shares to IEPF for dividends declared in FY 2018-19, in English and Gujarati language.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/axtel-industries-ltd/axtel/523850/",
-    "SLONGNAME": "Axtel Industries Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-10T18:26:19",
-    "DissemDT": "2026-12-10T18:26:19.86",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 14090206,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "335e8de9-4317-4581-83eb-b356c8e4204e",
-    "SCRIP_CD": 543245,
-    "XML_NAME": "ANN_543245_335E8DE9-4317-4581-83EB-B356C8E4204E",
-    "NEWSSUB": "Gland Pharma Ltd - 543245 - Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-    "DT_TM": "2026-12-10T18:25:41.087",
-    "NEWS_DT": "2026-12-10T18:25:41.087",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "b61d634c-e1b3-4d8d-bb07-75e3786c308c.pdf",
-    "MORE": "",
-    "HEADLINE": "Gland Pharma receives PAS Approval from USFDA for Additional Formulation Drug Manufacturing Site",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/gland-pharma-ltd/gland/543245/",
-    "SLONGNAME": "Gland Pharma Ltd",
-    "AGENDA_ID": 35,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-10T18:25:41",
-    "DissemDT": "2026-12-10T18:25:41.087",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 483034,
-    "SUBCATNAME": "Press Release / Media Release",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "57de853c-8a46-4beb-98d2-0eb369f40ae4",
-    "SCRIP_CD": 542904,
-    "XML_NAME": "ANN_542904_57DE853C-8A46-4BEB-98D2-0EB369F40AE4",
-    "NEWSSUB": "Ujjivan Small Finance Bank Ltd - 542904 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-    "DT_TM": "2026-12-10T18:25:09.177",
-    "NEWS_DT": "2026-12-10T18:25:09.177",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "3e900611-da65-433e-9561-a4faff61f9b5.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation of Investor / analyst meeting",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/ujjivan-small-finance-bank-ltd/ujjivansfb/542904/",
-    "SLONGNAME": "Ujjivan Small Finance Bank Ltd",
-    "AGENDA_ID": 80,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-10T18:25:09",
-    "DissemDT": "2026-12-10T18:25:09.177",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 286873,
-    "SUBCATNAME": "Analyst / Investor Meet",
-    "BSENEWSID": "57de853c-8a46-4beb-98d2-0eb369f40ae4",
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": 15122476,
-    "DataInsDate": "2026-12-10T18:25:09.107",
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- **Investor/Analyst Meeting scheduled:** 15 December 2026 (Tuesday), 2:00 PM – 3:00 PM, virtual platform, with Balyasny Asset Management (Hong Kong).  \n- **Regulatory note:** The bank confirms that no unpublished price‑sensitive information will be disclosed during the meeting; the intimation is also posted on the bank’s website.  \n\n*No specific financial numbers or decisions are disclosed in the announcement.*",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "592ad085-1663-4fbd-99fd-858743ffaf7d",
-    "SCRIP_CD": 511626,
-    "XML_NAME": "ANN_511626_592AD085-1663-4FBD-99FD-858743FFAF7D",
-    "NEWSSUB": "RR Financial Consultants Ltd - 511626 - Board Meeting Outcome for Intimation Regarding Resignation And Appointment Of Chief Financial Officer (Key Managerial Personnel) Of The Company.",
-    "DT_TM": "2026-12-10T18:23:45.593",
-    "NEWS_DT": "2026-12-10T18:23:45.593",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "1268bf15-74b0-479f-bff1-34db13a104b5.pdf",
-    "MORE": "we hereby inform you that the Board of Directors of the Company, at its meeting held on Thursday, 10th December, 2026, has considered and approved the following changes in the Key Managerial Personnel of the Company:\r\n1. Resignation of Mr. Jeetesh Kumar as Chief Financial Officer\r\nThe Board of Directors has considered and accepted the resignation of Mr. Jeetesh Kumar from the position of Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company, pursuant to his resignation letter, with effect from the close of business hours on 10th December, 2026.\r\n2. Appointment of Mr. Sachin Balaji as Chief Financial Officer of the Company.\r\nThe Board of Directors, based on the recommendation of the Nomination and Remuneration Committee, has approved the appointment of Mr. Sachin Balaji as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company with effect from 11th December, 2026, \r\n\r\n",
-    "HEADLINE": "we hereby inform you that the Board of Directors of the Company, at its meeting held on Thursday, 10th December, 2026, has considered and approved the following changes in the Key Managerial ....",
-    "CATEGORYNAME": "Others",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/rr-financial-consultants-ltd/rrfin/511626/",
-    "SLONGNAME": "RR Financial Consultants Ltd",
-    "AGENDA_ID": 223,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-10T18:23:43",
-    "DissemDT": "2026-12-10T18:23:45.593",
-    "TimeDiff": "00:00:02",
-    "Fld_Attachsize": 1153109,
-    "SUBCATNAME": "Outcome without intimation",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "S. No": "1",
-            "Particulars": "Reason for Change Resignation",
-            "Description": "Mr. Jeetesh kumar resigned from the position of chief financial Officer (Key Managerial Personnel) of the Company, from the close of business hours on 10th December, 2026."
-          },
-          {
-            "S. No": "2",
-            "Particulars": "Date of appointment/cessation & term of appointment",
-            "Description": "from the close of business hours on 10th December, 2026."
-          },
-          {
-            "S. No": "3",
-            "Particulars": "Brief Profile (in case of appointment of a director)",
-            "Description": "Not Applicable"
-          },
-          {
-            "S. No": "4",
-            "Particulars": "Disclosure of relationships between directors (in case of appointment of director)",
-            "Description": "Not Applicable"
-          },
-          {
-            "S. No": "5",
-            "Particulars": "Other information",
-            "Description": "He has been relieved from the services of the Company from the close of business hours on 10th December, 2026."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "dd50f538-b568-4305-9ddd-3374834a32bf",
-    "SCRIP_CD": 543594,
-    "XML_NAME": "ANN_543594_DD50F538-B568-4305-9DDD-3374834A32BF",
-    "NEWSSUB": "Dipna Pharmachem Ltd - 543594 - Announcement under Regulation 30 (LODR)-Resignation of Director",
-    "DT_TM": "2026-12-10T18:23:01.86",
-    "NEWS_DT": "2026-12-10T18:23:01.86",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "9a638741-5e67-4d5e-810d-2ae0c636e244.pdf",
-    "MORE": "",
-    "HEADLINE": "Announcement under regulation 30 (LODR) - Resignation of Director",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/dipna-pharmachem-ltd/dpl/543594/",
-    "SLONGNAME": "Dipna Pharmachem Ltd",
-    "AGENDA_ID": 102,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-10T18:23:01",
-    "DissemDT": "2026-12-10T18:23:01.86",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 782605,
-    "SUBCATNAME": "Resignation of Director",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "a2ace296-de5c-49f1-9430-d116b731a4ac",
-    "SCRIP_CD": 502015,
-    "XML_NAME": "ANN_502015_A2ACE296-DE5C-49F1-9430-D116B731A4AC",
-    "NEWSSUB": "ASI Industries Ltd - 502015 - Announcement under Regulation 30 (LODR)-Updates on Acquisition",
-    "DT_TM": "2026-12-10T18:21:42.177",
-    "NEWS_DT": "2026-12-10T18:21:42.177",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "9061195e-91e5-4625-9884-26940e1cc092.pdf",
-    "MORE": "",
-    "HEADLINE": "Update on acquisition under Reg. 30 of SEBI (LODR) 2015",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/asi-industries-ltd/asiil/502015/",
-    "SLONGNAME": "ASI Industries Ltd",
-    "AGENDA_ID": 2,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-10T18:21:42",
-    "DissemDT": "2026-12-10T18:21:42.177",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 514056,
-    "SUBCATNAME": "Acquisition",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "3ca7ac8b-ab36-4a96-95b5-ac98191957e8",
-    "SCRIP_CD": 517544,
-    "XML_NAME": "ANN_517544_3CA7AC8B-AB36-4A96-95B5-AC98191957E8",
-    "NEWSSUB": "Centum Electronics Ltd - 517544 -  Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
-    "DT_TM": "2026-12-10T18:21:27.447",
-    "NEWS_DT": "2026-12-10T18:21:27.447",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "f37a2948-806b-4b44-a7e7-b3761e6f8784.pdf",
-    "MORE": "",
-    "HEADLINE": "Pls refer enclosed",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/centum-electronics-ltd/centum/517544/",
-    "SLONGNAME": "Centum Electronics Ltd",
-    "AGENDA_ID": 34,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-10T18:21:27",
-    "DissemDT": "2026-12-10T18:21:27.447",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 3280473,
-    "SUBCATNAME": "Postal Ballot",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 18,
-        "rows": [
-          {
-            "Resolution (1)": "Resolution required: (Ordinary / Special)",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "Special",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (1)": "Whether promoter/promoter group are interested in the agenda/resolution?",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "No",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (1)": "Description of resolution considered",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "Increasing the Borrowing Limits from Rs. 500 crore (Rupees five hundred crore) to Rs. 1,000 crore (Rupees one thousand crore)",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (1)": "Category",
-            "col_2": "Mode of voting",
-            "col_3": "No. of shares held",
-            "col_4": "No. of votes polled",
-            "col_5": "% of Votes polled on outstanding shares",
-            "col_6": "No. of votes – in favour",
-            "col_7": "No. of votes – against",
-            "col_8": "% of votes in favour on votes polled",
-            "col_9": "% of Votes against on votes polled"
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "",
-            "col_3": "(1)",
-            "col_4": "(2)",
-            "col_5": "(3)=[(2)/(1)]*1 00",
-            "col_6": "(4)",
-            "col_7": "(5)",
-            "col_8": "(6)=[(4)/(2)]* 100",
-            "col_9": "(7)=[(5)/(2)]*10 0"
-          },
-          {
-            "Resolution (1)": "Promoter and Promoter Group",
-            "col_2": "E-Voting",
-            "col_3": "6910278",
-            "col_4": "6910278",
-            "col_5": "100.0000",
-            "col_6": "6910278",
-            "col_7": "0",
-            "col_8": "100.0000",
-            "col_9": "0.0000"
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Poll",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Postal Ballot (if applicable)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Total",
-            "col_3": "6910278",
-            "col_4": "6910278",
-            "col_5": "100.0000",
-            "col_6": "6910278",
-            "col_7": "0",
-            "col_8": "100.0000",
-            "col_9": "0.0000"
-          },
-          {
-            "Resolution (1)": "Public- Institutions",
-            "col_2": "E-Voting",
-            "col_3": "3427629",
-            "col_4": "2686196",
-            "col_5": "78.3689",
-            "col_6": "2683370",
-            "col_7": "2826",
-            "col_8": "99.8948",
-            "col_9": "0.1052"
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Poll",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Postal Ballot (if applicable)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Total",
-            "col_3": "3427629",
-            "col_4": "2686196",
-            "col_5": "78.3689",
-            "col_6": "2683370",
-            "col_7": "2826",
-            "col_8": "99.8948",
-            "col_9": "0.1052"
-          },
-          {
-            "Resolution (1)": "Public- Non Institutions",
-            "col_2": "E-Voting",
-            "col_3": "4424109",
-            "col_4": "137450",
-            "col_5": "3.1068",
-            "col_6": "137397",
-            "col_7": "53",
-            "col_8": "99.9614",
-            "col_9": "0.0386"
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Poll",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Postal Ballot (if applicable)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Total",
-            "col_3": "4424109",
-            "col_4": "137450",
-            "col_5": "3.1068",
-            "col_6": "137397",
-            "col_7": "53",
-            "col_8": "99.9614",
-            "col_9": "0.0386"
-          },
-          {
-            "Resolution (1)": "",
-            "col_2": "Total",
-            "col_3": "14762016",
-            "col_4": "9733924",
-            "col_5": "65.9390",
-            "col_6": "9731045",
-            "col_7": "2879",
-            "col_8": "99.9704",
-            "col_9": "0.0296"
-          }
-        ]
-      },
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 18,
-        "rows": [
-          {
-            "Resolution (2)": "Resolution required: (Ordinary / Special)",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "Special",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (2)": "Whether promoter/promoter group are interested in the agenda/resolution?",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "No",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (2)": "Description of resolution considered",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "Creation of Charges on the movable and immovable properties of the Company, both present and future, in respect of borrowings",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (2)": "Category",
-            "col_2": "Mode of voting",
-            "col_3": "No. of shares held",
-            "col_4": "No. of votes polled",
-            "col_5": "% of Votes polled on outstanding shares",
-            "col_6": "No. of votes – in favour",
-            "col_7": "No. of votes – against",
-            "col_8": "% of votes in favour on votes polled",
-            "col_9": "% of Votes against on votes polled"
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "",
-            "col_3": "(1)",
-            "col_4": "(2)",
-            "col_5": "(3)=[(2)/(1)]*1 00",
-            "col_6": "(4)",
-            "col_7": "(5)",
-            "col_8": "(6)=[(4)/(2)]* 100",
-            "col_9": "(7)=[(5)/(2)]*10 0"
-          },
-          {
-            "Resolution (2)": "Promoter and Promoter Group",
-            "col_2": "E-Voting",
-            "col_3": "6910278",
-            "col_4": "6910278",
-            "col_5": "100.0000",
-            "col_6": "6910278",
-            "col_7": "0",
-            "col_8": "100.0000",
-            "col_9": "0.0000"
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Poll",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Postal Ballot (if applicable)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Total",
-            "col_3": "6910278",
-            "col_4": "6910278",
-            "col_5": "100.0000",
-            "col_6": "6910278",
-            "col_7": "0",
-            "col_8": "100.0000",
-            "col_9": "0.0000"
-          },
-          {
-            "Resolution (2)": "Public- Institutions",
-            "col_2": "E-Voting",
-            "col_3": "3427629",
-            "col_4": "2686196",
-            "col_5": "78.3689",
-            "col_6": "2683370",
-            "col_7": "2826",
-            "col_8": "99.8948",
-            "col_9": "0.1052"
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Poll",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Postal Ballot (if applicable)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Total",
-            "col_3": "3427629",
-            "col_4": "2686196",
-            "col_5": "78.3689",
-            "col_6": "2683370",
-            "col_7": "2826",
-            "col_8": "99.8948",
-            "col_9": "0.1052"
-          },
-          {
-            "Resolution (2)": "Public- Non Institutions",
-            "col_2": "E-Voting",
-            "col_3": "4424109",
-            "col_4": "137450",
-            "col_5": "3.1068",
-            "col_6": "137382",
-            "col_7": "68",
-            "col_8": "99.9505",
-            "col_9": "0.0495"
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Poll",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Postal Ballot (if applicable)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Total",
-            "col_3": "4424109",
-            "col_4": "137450",
-            "col_5": "3.1068",
-            "col_6": "137382",
-            "col_7": "68",
-            "col_8": "99.9505",
-            "col_9": "0.0495"
-          },
-          {
-            "Resolution (2)": "",
-            "col_2": "Total",
-            "col_3": "14762016",
-            "col_4": "9733924",
-            "col_5": "65.9390",
-            "col_6": "9731030",
-            "col_7": "2894",
-            "col_8": "99.9703",
-            "col_9": "0.0297"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "2ab6ddc1-55a5-4198-9779-24f36eb5b17a",
-    "SCRIP_CD": 500040,
-    "XML_NAME": "ANN_500040_2AB6DDC1-55A5-4198-9779-24F36EB5B17A",
-    "NEWSSUB": "Aditya Birla Real Estate Ltd - 500040 - Disclosure Regarding ESG Rating Of The Company",
-    "DT_TM": "2026-12-10T18:20:29.527",
-    "NEWS_DT": "2026-12-10T18:20:29.527",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "dd129ec5-7c0b-471e-a091-c6e57427fa9c.pdf",
-    "MORE": "",
-    "HEADLINE": "CFC Finlease Private Limited, a SEBI registered ESG Rating Provider has voluntarily assigned an ''ESG Rating - 71'' under very good category to the Company on 9th December, 2026.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/aditya-birla-real-estate-ltd/abrel/500040/",
-    "SLONGNAME": "Aditya Birla Real Estate Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-10T18:20:29",
-    "DissemDT": "2026-12-10T18:20:29.527",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 514813,
-    "SUBCATNAME": "General",
     "BSENEWSID": null,
     "INVESTOR_PRESENTATION": null,
     "RECORDID": null,
