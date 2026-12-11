@@ -1,5 +1,538 @@
 [
   {
+    "NEWSID": "abf7c451-3ba9-483b-89d4-0dc655c9a09f",
+    "SCRIP_CD": 544861,
+    "XML_NAME": "ANN_544861_ABF7C451-3BA9-483B-89D4-0DC655C9A09F",
+    "NEWSSUB": "Swaraj Suiting Ltd - 544861 - Announcement under Regulation 30 (LODR)-Allotment",
+    "DT_TM": "2026-12-12T00:04:25.433",
+    "NEWS_DT": "2026-12-12T00:04:25.433",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "b7f8dc1b-362d-4d13-9474-177594fd4047.pdf",
+    "MORE": "Revised disclosure of Allotment of 16,89,000 Warrants convertible into Equity Shares on Preferential Basis and Allotment of 2,51,324 Equity Shares upon conversion of Warrants at Board Meeting held on December 11, 2026",
+    "HEADLINE": "Revised disclosure of Allotment of 16,89,000 Warrants convertible into Equity Shares on Preferential Basis and Allotment of 2,51,324 Equity Shares upon conversion of Warrants at Board Meeting ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/swaraj-suiting-ltd/swaraj/544861/",
+    "SLONGNAME": "Swaraj Suiting Ltd",
+    "AGENDA_ID": 5,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-12T00:04:25",
+    "DissemDT": "2026-12-12T00:04:25.433",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 879520,
+    "SUBCATNAME": "Allotment of Equity Shares",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Warrant issue:** On 11 Dec 2026 the board approved the preferential allotment of **1,",
+    "key_metrics": {
+      "face_value": "10",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 4,
+        "table_index": 0,
+        "row_count": 14,
+        "rows": [
+          {
+            "S. No.": "1.",
+            "Names of the Allottees": "Clarus Capital I",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "2,50,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "2,09,37,500"
+          },
+          {
+            "S. No.": "2.",
+            "Names of the Allottees": "Annso Capital Private Limited",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "1,00,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "83,75,000"
+          },
+          {
+            "S. No.": "3.",
+            "Names of the Allottees": "RNR Wealth Management Private Limited",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "70,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "58,62,500"
+          },
+          {
+            "S. No.": "4.",
+            "Names of the Allottees": "MS Capital India Fund 1",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "25,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "20,93,750"
+          },
+          {
+            "S. No.": "5.",
+            "Names of the Allottees": "First Among Equals",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "45,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "37,68,750"
+          },
+          {
+            "S. No.": "6.",
+            "Names of the Allottees": "Anshvardhan Modi",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "4,00,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "3,35,00,000"
+          },
+          {
+            "S. No.": "7.",
+            "Names of the Allottees": "Raghav Agarwal",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "2,00,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "1,67,50,000"
+          },
+          {
+            "S. No.": "8.",
+            "Names of the Allottees": "Vineet Kaul",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "1,00,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "83,75,000"
+          },
+          {
+            "S. No.": "9.",
+            "Names of the Allottees": "Hina Khan",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "72,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "60,30,000"
+          },
+          {
+            "S. No.": "10.",
+            "Names of the Allottees": "Bhagchand Punamchand Bafna",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "50,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "41,87,500"
+          },
+          {
+            "S. No.": "11.",
+            "Names of the Allottees": "Lalita Jain",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "30,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "25,12,500"
+          },
+          {
+            "S. No.": "12.",
+            "Names of the Allottees": "Ritik Narpatkumar Chopra",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "30,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "25,12,500"
+          },
+          {
+            "S. No.": "13.",
+            "Names of the Allottees": "Ajay Vijay Dhanuka",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "30,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "25,12,500"
+          },
+          {
+            "S. No.": "14.",
+            "Names of the Allottees": "Sangita Jain",
+            "Issue Price per warrant (Rs.)": "335",
+            "No. of Warrants allotted": "30,000",
+            "Amount Received per warrant (Rs.) [25% of issue price]": "83.75",
+            "Amount Received (Rs.)": "25,12,500"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "table_index": 0,
+        "row_count": 23,
+        "rows": [
+          {
+            "36.": "37.",
+            "Vijay Kumar Ranka": "Rahul",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "38.",
+            "Vijay Kumar Ranka": "Krishnveer Singh Rathore",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "39.",
+            "Vijay Kumar Ranka": "Nishant Sahu",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "40.",
+            "Vijay Kumar Ranka": "Arjun Singh",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "41.",
+            "Vijay Kumar Ranka": "Vikky Kumar Gupta",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "42.",
+            "Vijay Kumar Ranka": "Awdhesh Yadav",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "43.",
+            "Vijay Kumar Ranka": "Rajesh Kumar Patel",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "44.",
+            "Vijay Kumar Ranka": "Jitendra Kumar",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "45.",
+            "Vijay Kumar Ranka": "Vinod Jat",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "46.",
+            "Vijay Kumar Ranka": "Upendra Kumar",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "47.",
+            "Vijay Kumar Ranka": "Rajesh Kumar",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "48.",
+            "Vijay Kumar Ranka": "Vimlesh Kumar",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "49.",
+            "Vijay Kumar Ranka": "Narendra Rawal",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "50.",
+            "Vijay Kumar Ranka": "Sharif Khan Mewati",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "51.",
+            "Vijay Kumar Ranka": "Rishikesh Kumar",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "52.",
+            "Vijay Kumar Ranka": "Meera Devi",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "53.",
+            "Vijay Kumar Ranka": "Mohammed Imran Aasam",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "54.",
+            "Vijay Kumar Ranka": "Noor Alam Ansari",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "55.",
+            "Vijay Kumar Ranka": "Ankit Singh",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "56.",
+            "Vijay Kumar Ranka": "Girish Dekate",
+            "335": "335",
+            "2,000": "2,000",
+            "83.75": "83.75",
+            "1,67,500": "1,67,500"
+          },
+          {
+            "36.": "57.",
+            "Vijay Kumar Ranka": "Mohhammad Sohail",
+            "335": "335",
+            "2,000": "1,500",
+            "83.75": "83.75",
+            "1,67,500": "1,25,625"
+          },
+          {
+            "36.": "58.",
+            "Vijay Kumar Ranka": "Sonali Sharma",
+            "335": "335",
+            "2,000": "1,000",
+            "83.75": "83.75",
+            "1,67,500": "83,750"
+          },
+          {
+            "36.": "59.",
+            "Vijay Kumar Ranka": "Khushboo Sharma",
+            "335": "335",
+            "2,000": "1,000",
+            "83.75": "83.75",
+            "1,67,500": "83,750"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "table_index": 0,
+        "row_count": 16,
+        "rows": [
+          {
+            "S. No.": "",
+            "Name of the Allottee(s)": "",
+            "Pre-allotment equity share- holding": "No. of shares",
+            "col_4": "%",
+            "No. of warrants allotted": "",
+            "No. of warrants already converte d": "",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "",
+            "Post-allotment equity share- holding after exercise of warrants": "No. of shares",
+            "col_9": "%"
+          },
+          {
+            "S. No.": "1.",
+            "Name of the Allottee(s)": "SAKINA TEXTILE PRIVATE LIMITED",
+            "Pre-allotment equity share- holding": "34,75,920",
+            "col_4": "11.44",
+            "No. of warrants allotted": "24,00,000",
+            "No. of warrants already converte d": "4,00,000",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "1,23,500",
+            "Post-allotment equity share- holding after exercise of warrants": "35,99,420",
+            "col_9": "11.75"
+          },
+          {
+            "S. No.": "2.",
+            "Name of the Allottee(s)": "DARSHIL DHIREN SHAH",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "3.",
+            "Name of the Allottee(s)": "TILAK CHANDMAL OSTWAL",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "4.",
+            "Name of the Allottee(s)": "ARPIT OSTWAL",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "5.",
+            "Name of the Allottee(s)": "CHARTERED INVESTMENT",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "6.",
+            "Name of the Allottee(s)": "PARAM SACHIN SHAH",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "7.",
+            "Name of the Allottee(s)": "NAMAN SHITAL SHAH",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "8.",
+            "Name of the Allottee(s)": "KSHTI SHREYAS DANI",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "9.",
+            "Name of the Allottee(s)": "AKSHAT KAMLESH SHAH",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "10.",
+            "Name of the Allottee(s)": "NIKET DILIP SHAH",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "11.",
+            "Name of the Allottee(s)": "VIJAYKUMAR CHUNILAL SHAH",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "12.",
+            "Name of the Allottee(s)": "ANERI KISHORBHAI GAMI",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "15000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "15000",
+            "Post-allotment equity share- holding after exercise of warrants": "15000",
+            "col_9": "0.05"
+          },
+          {
+            "S. No.": "13.",
+            "Name of the Allottee(s)": "BHUT KHUSHBU RIKENKUMAR",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "2824",
+            "Post-allotment equity share- holding after exercise of warrants": "2824",
+            "col_9": "0.01"
+          },
+          {
+            "S. No.": "14.",
+            "Name of the Allottee(s)": "SUYASH SURANA",
+            "Pre-allotment equity share- holding": "0",
+            "col_4": "0",
+            "No. of warrants allotted": "10000",
+            "No. of warrants already converte d": "0",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "10000",
+            "Post-allotment equity share- holding after exercise of warrants": "10000",
+            "col_9": "0.03"
+          },
+          {
+            "S. No.": "",
+            "Name of the Allottee(s)": "TOTAL",
+            "Pre-allotment equity share- holding": "34,75,920",
+            "col_4": "11.44",
+            "No. of warrants allotted": "25,35,00 0",
+            "No. of warrants already converte d": "4,00,000",
+            "Current allotment upon conversion of warrants at Rs. 177/- per warrant": "2,51,324",
+            "Post-allotment equity share- holding after exercise of warrants": "37,27,244",
+            "col_9": "12.17"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "d06da927-2cc0-455b-8456-4cc72a03650f",
     "SCRIP_CD": 531080,
     "XML_NAME": "ANN_531080_D06DA927-2CC0-455B-8456-4CC72A03650F",
@@ -11244,42 +11777,6 @@
     "TimeDiff": "00:00:00",
     "Fld_Attachsize": 585272,
     "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "39603aaf-9f8a-4d25-a2e6-931e893d5a11",
-    "SCRIP_CD": 532953,
-    "XML_NAME": "ANN_532953_39603AAF-9F8A-4D25-A2E6-931E893D5A11",
-    "NEWSSUB": "V-Guard Industries Ltd - 532953 - Announcement under Regulation 30 (LODR)-Change in Management",
-    "DT_TM": "2026-12-11T19:23:29.383",
-    "NEWS_DT": "2026-12-11T19:23:29.383",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "35342aff-1e82-4fa6-8bf1-7c09553d01c1.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation of resignation of SMP",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/v-guard-industries-ltd/vguard/532953/",
-    "SLONGNAME": "V-Guard Industries Ltd",
-    "AGENDA_ID": 124,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-11T19:23:29",
-    "DissemDT": "2026-12-11T19:23:29.383",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 399874,
-    "SUBCATNAME": "Change in Management",
     "BSENEWSID": null,
     "INVESTOR_PRESENTATION": null,
     "RECORDID": null,
