@@ -1,5 +1,541 @@
 [
   {
+    "NEWSID": "a8d65cf4-4d56-40ac-990f-d8fd5a3a0b4b",
+    "SCRIP_CD": 532748,
+    "XML_NAME": "ANN_532748_A8D65CF4-4D56-40AC-990F-D8FD5A3A0B4B",
+    "NEWSSUB": "Prime Focus Ltd - 532748 - Announcement under Regulation 30 (LODR)-Amendments to Memorandum & Articles of Association",
+    "DT_TM": "2026-12-12T22:22:25.293",
+    "NEWS_DT": "2026-12-12T22:22:25.293",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "a3183b3f-0467-4623-a715-fa313f0eb4e6.pdf",
+    "MORE": "",
+    "HEADLINE": "Outcome of Board meeting pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/prime-focus-ltd/pfocus/532748/",
+    "SLONGNAME": "Prime Focus Ltd",
+    "AGENDA_ID": 113,
+    "TotalPageCnt": 4,
+    "News_submission_dt": "2026-12-12T22:22:25",
+    "DissemDT": "2026-12-12T22:22:25.293",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 782437,
+    "SUBCATNAME": "Amendments to Memorandum & Articles of Association",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Board meeting on 12 Dec 2026 approved a 3‑for‑1 bonus issue** – three fully‑paid equity shares of ₹1 each will be issued for every existing share, to be funded from the securities‑",
+    "key_metrics": {
+      "total_equity": "",
+      "dividend": "12",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 4,
+        "table_index": 0,
+        "row_count": 11,
+        "rows": [
+          {
+            "col_1": "Disclosure under Regulation 30 read with Part A of Schedule III of SEBI LODR Regulations",
+            "col_2": "",
+            "ANNEXURE I": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "and Securities and Exchange Board of India Master Circular No. HO/49/14/14(7)2025-CFD-",
+            "col_2": "",
+            "ANNEXURE I": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "POD2/I/3762/2026 dated January 30, 2026",
+            "col_2": "",
+            "ANNEXURE I": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "Bonus Issue",
+            "col_2": "",
+            "ANNEXURE I": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "Sr. No.",
+            "col_2": "Particulars",
+            "ANNEXURE I": "",
+            "col_4": "Details"
+          },
+          {
+            "col_1": "1",
+            "col_2": "Type of securities proposed to be issued (viz. equity shares, convertibles etc.)",
+            "ANNEXURE I": "",
+            "col_4": "Equity Shares of face value of Re. 1/- each."
+          },
+          {
+            "col_1": "2",
+            "col_2": "Type of issuance (further public offering, rights issue, depository receipts (ADR / GDR), qualified institutions placement, preferential allotment etc.)",
+            "ANNEXURE I": "",
+            "col_4": "Bonus Issue"
+          },
+          {
+            "col_1": "3",
+            "col_2": "Total number of securities proposed to be issued or the total amount for which the securities will be issued (approximately)",
+            "ANNEXURE I": "",
+            "col_4": "Not exceeding 2,33,84,40,852 Equity Shares of Re. 1/- each would be issued as bonus shares. (including issuance of bonus shares for 7,06,404 pending ESOPs to be exercised before Record Date)"
+          },
+          {
+            "col_1": "4",
+            "col_2": "Bonus Ratio",
+            "ANNEXURE I": "",
+            "col_4": "3:1 i.e., 3 (Three) new fully paid-up Equity Shares of Re. 1/- each for every 1 (One) existing fully paid-up Equity Share of Re. 1/- each, held by the members of the Company as on Record Date (to be determined by the Board)."
+          },
+          {
+            "col_1": "5",
+            "col_2": "Whether bonus is out of free reserves created out of profits or share premium account",
+            "ANNEXURE I": "",
+            "col_4": "Yes - The bonus shares will be issued out of securities premium account received in cash and / or general reserve and / or retained earnings available as on September 30, 2026."
+          },
+          {
+            "col_1": "6",
+            "col_2": "Details of share capital – Pre-issue Paid-up",
+            "ANNEXURE I": "",
+            "col_4": "Rs. 77,94,80,284/- comprising 77,94,80,284 Equity Shares of Re. 1/- each (including 7,06,404 pending ESOPs to be exercised before Record Date). The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date."
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 8,
+        "rows": [
+          {
+            "7": "8",
+            "Details of share capital – Post-issue Paid-up": "Free reserves and/or share premium required for implementing the bonus issue",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Rs. 2,33,84,40,852/- (Rs. 233.84 Crores)"
+          },
+          {
+            "7": "9",
+            "Details of share capital – Post-issue Paid-up": "Free reserves and/or share premium available for capitalization and the date as on which such balance is available",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Securities Premium of approximately Rs. 994.23 Crores as per the standalone unaudited balance sheet of the Company as on September 30, 2026. Free reserves: 630.30 crores"
+          },
+          {
+            "7": "10",
+            "Details of share capital – Post-issue Paid-up": "Whether the aforesaid figures are audited",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "No"
+          },
+          {
+            "7": "11",
+            "Details of share capital – Post-issue Paid-up": "Whether bonus is in lieu of dividend",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "No"
+          },
+          {
+            "7": "12",
+            "Details of share capital – Post-issue Paid-up": "Whether bonus shares rank pari- passu with existing shares",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Yes, the bonus shares shall rank pari-passu in all respects with existing Equity Shares of the Company."
+          },
+          {
+            "7": "13",
+            "Details of share capital – Post-issue Paid-up": "Estimated date by which bonus shares will be credited",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Within 2 months from the date of the Board Meeting, i.e. on or before February 11, 2027, subject to the approval of the members of the Company and other necessary approvals."
+          },
+          {
+            "7": "14",
+            "Details of share capital – Post-issue Paid-up": "Treatment of fractional shares",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Fractional entitlements, if any, shall be consolidated and allotted to trustee(s) nominated by the Board, who shall sell the same and distribute net sale proceeds to eligible members of the Company in proportion to their respective fractional entitlements."
+          },
+          {
+            "7": "15",
+            "Details of share capital – Post-issue Paid-up": "Whether bonus issue is withdrawable",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "No, bonus issue once announced cannot be withdrawn."
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "ANNEXURE II": "Disclosure under Regulation 30 read with Securities and Exchange Board of India Master",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "ANNEXURE II": "circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026 for",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "ANNEXURE II": "increase in Authorised Share Capital",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "ANNEXURE II": "Sr. No.",
+            "col_2": "Particulars",
+            "col_3": "Details"
+          },
+          {
+            "ANNEXURE II": "1",
+            "col_2": "Amendments to Memorandum of Association",
+            "col_3": "Alteration of Clause V (Capital Clause) of the Memorandum of Association."
+          },
+          {
+            "ANNEXURE II": "2",
+            "col_2": "Existing Clause V",
+            "col_3": "The Authorised Share Capital of the Company is Rs.100,00,00,000/- (Rupees One Hundred Crores only) divided into 100,00,00,000 (One Hundred Crores) Equity Shares of Re. 1/- (Rupee One) each."
+          },
+          {
+            "ANNEXURE II": "3",
+            "col_2": "Proposed Clause V",
+            "col_3": "The Authorised Share Capital of the Company is Rs. 500,00,00,000/- (Rupees Five Hundred Crores only) divided into 500,00,00,000 (Five Hundred Crores) Equity Shares of Re. 1/- (Rupee One) each."
+          },
+          {
+            "ANNEXURE II": "4",
+            "col_2": "Reason for increase",
+            "col_3": "To accommodate: (i)issue of fully paid-up bonus shares in the ratio of 3:1 i.e., 3 (Three) new fully paid-up equity share of face value of Re. 1/- each for every 1 (one) existing fully paid-up equity share of face value of Re. 1/- each (Rs. 233.84 Crores); and (ii) any future fundraise."
+          },
+          {
+            "ANNEXURE II": "5",
+            "col_2": "Approval required",
+            "col_3": "Ordinary Resolution of the members of the Company"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Particulars": "Amount and percentage of turnover or revenue or income, and net worth, contributed by the subsidiary during the last financial year",
+            "Details": "Turnover of DNEG Vancouver for FY 2025-26 – Rs. 440.30 crore 9.42% of consolidated turnover of Prime Focus Limited for FY 2025-26 Networth of DNEG Vancouver as at March 31, 2026 – Rs. 294.06 crore 14.08% of consolidated networth of Prime Focus Limited as at March 31, 2026"
+          },
+          {
+            "Sr. No.": "2",
+            "Particulars": "Date on which the agreement for sale was entered into",
+            "Details": "The proposed transfer is from DNEG Limited to DNEG Montreal, and the agreement is yet to be entered into."
+          },
+          {
+            "Sr. No.": "3",
+            "Particulars": "Expected date of completion of sale/disposal",
+            "Details": "Before March 31, 2027, subject to the approval of the members of the Company and other applicable approvals and conditions."
+          },
+          {
+            "Sr. No.": "4",
+            "Particulars": "Consideration for the sale/disposal",
+            "Details": "Not exceeding GBP 80 million, with the final consideration to be determined based on the valuation report to be obtained from an independent valuer"
+          },
+          {
+            "Sr. No.": "5",
+            "Particulars": "Brief details of the buyer, including whether it belongs to the promoter, promoter group or group companies",
+            "Details": "The buyer, DNEG Montreal, is incorporated in Canada and is a wholly owned subsidiary of DNEG S.à r.l. and a step- down subsidiary of the Company. The seller, DNEG Limited, is incorporated in England and Wales and is also a step-down subsidiary of the Company within the DNEG S.à r.l. group."
+          },
+          {
+            "Sr. No.": "6",
+            "Particulars": "Whether the transaction is a related party transaction and, if so, whether it is at arm’s length",
+            "Details": "Yes. The sale is an intra-group related party transaction. The transaction is being done at arm’s length."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "5bfedc00-c5dd-4630-9577-fc4a22d642e3",
+    "SCRIP_CD": 532748,
+    "XML_NAME": "ANN_532748_5BFEDC00-C5DD-4630-9577-FC4A22D642E3",
+    "NEWSSUB": "Prime Focus Ltd - 532748 - Board Meeting Outcome for Outcome Of Board Meeting Pursuant To Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "DT_TM": "2026-12-12T22:15:10.463",
+    "NEWS_DT": "2026-12-12T22:15:10.463",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "40f066c1-c04c-4f56-9c78-ea8c68210603.pdf",
+    "MORE": "",
+    "HEADLINE": "Outcome of Board meeting pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "CATEGORYNAME": "Board Meeting",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/prime-focus-ltd/pfocus/532748/",
+    "SLONGNAME": "Prime Focus Ltd",
+    "AGENDA_ID": 198,
+    "TotalPageCnt": 4,
+    "News_submission_dt": "2026-12-12T22:15:09",
+    "DissemDT": "2026-12-12T22:15:10.463",
+    "TimeDiff": "00:00:01",
+    "Fld_Attachsize": 782437,
+    "SUBCATNAME": "Outcome of Board Meeting",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Board meeting on 12 Dec 2026 approved a 3‑for‑1 bonus issue** (three new ₹1 fully‑paid equity shares for every existing share) to be issued by capitalising the securities‑premium/free‑reserves account, subject to shareholder approval and a record date to be announced.  \n\n- **Authorized share capital will be increased five‑fold** from ₹100 crore (100 million ₹1 equity shares) to ₹500 crore (500 million ₹1 equity shares), with the corresponding amendment to the Memorandum of Association, pending shareholder approval.",
+    "key_metrics": {
+      "total_equity": "",
+      "dividend": "12",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 4,
+        "table_index": 0,
+        "row_count": 11,
+        "rows": [
+          {
+            "col_1": "Disclosure under Regulation 30 read with Part A of Schedule III of SEBI LODR Regulations",
+            "col_2": "",
+            "ANNEXURE I": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "and Securities and Exchange Board of India Master Circular No. HO/49/14/14(7)2025-CFD-",
+            "col_2": "",
+            "ANNEXURE I": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "POD2/I/3762/2026 dated January 30, 2026",
+            "col_2": "",
+            "ANNEXURE I": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "Bonus Issue",
+            "col_2": "",
+            "ANNEXURE I": "",
+            "col_4": ""
+          },
+          {
+            "col_1": "Sr. No.",
+            "col_2": "Particulars",
+            "ANNEXURE I": "",
+            "col_4": "Details"
+          },
+          {
+            "col_1": "1",
+            "col_2": "Type of securities proposed to be issued (viz. equity shares, convertibles etc.)",
+            "ANNEXURE I": "",
+            "col_4": "Equity Shares of face value of Re. 1/- each."
+          },
+          {
+            "col_1": "2",
+            "col_2": "Type of issuance (further public offering, rights issue, depository receipts (ADR / GDR), qualified institutions placement, preferential allotment etc.)",
+            "ANNEXURE I": "",
+            "col_4": "Bonus Issue"
+          },
+          {
+            "col_1": "3",
+            "col_2": "Total number of securities proposed to be issued or the total amount for which the securities will be issued (approximately)",
+            "ANNEXURE I": "",
+            "col_4": "Not exceeding 2,33,84,40,852 Equity Shares of Re. 1/- each would be issued as bonus shares. (including issuance of bonus shares for 7,06,404 pending ESOPs to be exercised before Record Date)"
+          },
+          {
+            "col_1": "4",
+            "col_2": "Bonus Ratio",
+            "ANNEXURE I": "",
+            "col_4": "3:1 i.e., 3 (Three) new fully paid-up Equity Shares of Re. 1/- each for every 1 (One) existing fully paid-up Equity Share of Re. 1/- each, held by the members of the Company as on Record Date (to be determined by the Board)."
+          },
+          {
+            "col_1": "5",
+            "col_2": "Whether bonus is out of free reserves created out of profits or share premium account",
+            "ANNEXURE I": "",
+            "col_4": "Yes - The bonus shares will be issued out of securities premium account received in cash and / or general reserve and / or retained earnings available as on September 30, 2026."
+          },
+          {
+            "col_1": "6",
+            "col_2": "Details of share capital – Pre-issue Paid-up",
+            "ANNEXURE I": "",
+            "col_4": "Rs. 77,94,80,284/- comprising 77,94,80,284 Equity Shares of Re. 1/- each (including 7,06,404 pending ESOPs to be exercised before Record Date). The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date."
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 8,
+        "rows": [
+          {
+            "7": "8",
+            "Details of share capital – Post-issue Paid-up": "Free reserves and/or share premium required for implementing the bonus issue",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Rs. 2,33,84,40,852/- (Rs. 233.84 Crores)"
+          },
+          {
+            "7": "9",
+            "Details of share capital – Post-issue Paid-up": "Free reserves and/or share premium available for capitalization and the date as on which such balance is available",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Securities Premium of approximately Rs. 994.23 Crores as per the standalone unaudited balance sheet of the Company as on September 30, 2026. Free reserves: 630.30 crores"
+          },
+          {
+            "7": "10",
+            "Details of share capital – Post-issue Paid-up": "Whether the aforesaid figures are audited",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "No"
+          },
+          {
+            "7": "11",
+            "Details of share capital – Post-issue Paid-up": "Whether bonus is in lieu of dividend",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "No"
+          },
+          {
+            "7": "12",
+            "Details of share capital – Post-issue Paid-up": "Whether bonus shares rank pari- passu with existing shares",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Yes, the bonus shares shall rank pari-passu in all respects with existing Equity Shares of the Company."
+          },
+          {
+            "7": "13",
+            "Details of share capital – Post-issue Paid-up": "Estimated date by which bonus shares will be credited",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Within 2 months from the date of the Board Meeting, i.e. on or before February 11, 2027, subject to the approval of the members of the Company and other necessary approvals."
+          },
+          {
+            "7": "14",
+            "Details of share capital – Post-issue Paid-up": "Treatment of fractional shares",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "Fractional entitlements, if any, shall be consolidated and allotted to trustee(s) nominated by the Board, who shall sell the same and distribute net sale proceeds to eligible members of the Company in proportion to their respective fractional entitlements."
+          },
+          {
+            "7": "15",
+            "Details of share capital – Post-issue Paid-up": "Whether bonus issue is withdrawable",
+            "Rs. 3,11,79,21,136/- comprising 3,11,79,21,136 Equity Shares of Re. 1/- each. The actual number of bonus shares to be issued will be determined based on the fully paid-up equity shares as on the record date.": "No, bonus issue once announced cannot be withdrawn."
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "ANNEXURE II": "Disclosure under Regulation 30 read with Securities and Exchange Board of India Master",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "ANNEXURE II": "circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026 for",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "ANNEXURE II": "increase in Authorised Share Capital",
+            "col_2": "",
+            "col_3": ""
+          },
+          {
+            "ANNEXURE II": "Sr. No.",
+            "col_2": "Particulars",
+            "col_3": "Details"
+          },
+          {
+            "ANNEXURE II": "1",
+            "col_2": "Amendments to Memorandum of Association",
+            "col_3": "Alteration of Clause V (Capital Clause) of the Memorandum of Association."
+          },
+          {
+            "ANNEXURE II": "2",
+            "col_2": "Existing Clause V",
+            "col_3": "The Authorised Share Capital of the Company is Rs.100,00,00,000/- (Rupees One Hundred Crores only) divided into 100,00,00,000 (One Hundred Crores) Equity Shares of Re. 1/- (Rupee One) each."
+          },
+          {
+            "ANNEXURE II": "3",
+            "col_2": "Proposed Clause V",
+            "col_3": "The Authorised Share Capital of the Company is Rs. 500,00,00,000/- (Rupees Five Hundred Crores only) divided into 500,00,00,000 (Five Hundred Crores) Equity Shares of Re. 1/- (Rupee One) each."
+          },
+          {
+            "ANNEXURE II": "4",
+            "col_2": "Reason for increase",
+            "col_3": "To accommodate: (i)issue of fully paid-up bonus shares in the ratio of 3:1 i.e., 3 (Three) new fully paid-up equity share of face value of Re. 1/- each for every 1 (one) existing fully paid-up equity share of face value of Re. 1/- each (Rs. 233.84 Crores); and (ii) any future fundraise."
+          },
+          {
+            "ANNEXURE II": "5",
+            "col_2": "Approval required",
+            "col_3": "Ordinary Resolution of the members of the Company"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Particulars": "Amount and percentage of turnover or revenue or income, and net worth, contributed by the subsidiary during the last financial year",
+            "Details": "Turnover of DNEG Vancouver for FY 2025-26 – Rs. 440.30 crore 9.42% of consolidated turnover of Prime Focus Limited for FY 2025-26 Networth of DNEG Vancouver as at March 31, 2026 – Rs. 294.06 crore 14.08% of consolidated networth of Prime Focus Limited as at March 31, 2026"
+          },
+          {
+            "Sr. No.": "2",
+            "Particulars": "Date on which the agreement for sale was entered into",
+            "Details": "The proposed transfer is from DNEG Limited to DNEG Montreal, and the agreement is yet to be entered into."
+          },
+          {
+            "Sr. No.": "3",
+            "Particulars": "Expected date of completion of sale/disposal",
+            "Details": "Before March 31, 2027, subject to the approval of the members of the Company and other applicable approvals and conditions."
+          },
+          {
+            "Sr. No.": "4",
+            "Particulars": "Consideration for the sale/disposal",
+            "Details": "Not exceeding GBP 80 million, with the final consideration to be determined based on the valuation report to be obtained from an independent valuer"
+          },
+          {
+            "Sr. No.": "5",
+            "Particulars": "Brief details of the buyer, including whether it belongs to the promoter, promoter group or group companies",
+            "Details": "The buyer, DNEG Montreal, is incorporated in Canada and is a wholly owned subsidiary of DNEG S.à r.l. and a step- down subsidiary of the Company. The seller, DNEG Limited, is incorporated in England and Wales and is also a step-down subsidiary of the Company within the DNEG S.à r.l. group."
+          },
+          {
+            "Sr. No.": "6",
+            "Particulars": "Whether the transaction is a related party transaction and, if so, whether it is at arm’s length",
+            "Details": "Yes. The sale is an intra-group related party transaction. The transaction is being done at arm’s length."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "64191046-85ac-4a6e-afb9-1cb6ef915135",
+    "SCRIP_CD": 532500,
+    "XML_NAME": "ANN_532500_64191046-85AC-4A6E-AFB9-1CB6EF915135",
+    "NEWSSUB": "Maruti Suzuki India Ltd - 532500 - Fire Incident At One Of The Company'S Suppliers",
+    "DT_TM": "2026-12-12T22:03:22.71",
+    "NEWS_DT": "2026-12-12T22:03:22.71",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "9ec556c2-8048-443e-9441-935c95d9d6a5.pdf",
+    "MORE": "",
+    "HEADLINE": "Fire incident at one of the Company''s suppliers",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/maruti-suzuki-india-ltd/maruti/532500/",
+    "SLONGNAME": "Maruti Suzuki India Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 4,
+    "News_submission_dt": "2026-12-12T22:03:22",
+    "DissemDT": "2026-12-12T22:03:22.71",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 281291,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- No financial details (e.g., numbers, monetary values, or specific financial decisions) are disclosed in the announcement.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "a8f7f29d-6856-4371-8aeb-0150c8674d7b",
     "SCRIP_CD": 500227,
     "XML_NAME": "ANN_500227_A8F7F29D-6856-4371-8AEB-0150C8674D7B",
@@ -28026,124 +28562,6 @@
     "key_metrics": {
       "currency_unit": "₹ in Crores"
     },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "4464cd7f-5df3-44d5-974a-ffcd482166bd",
-    "SCRIP_CD": 530915,
-    "XML_NAME": "ANN_530915_4464CD7F-5DF3-44D5-974A-FFCD482166BD",
-    "NEWSSUB": "Datacipher Ltd - 530915 - Reg. 34 (1) Annual Report.",
-    "DT_TM": "2026-12-12T14:55:07.017",
-    "NEWS_DT": "2026-12-12T14:55:07.017",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "b9161cd8-e788-444f-b3db-82d87df11fae.pdf",
-    "MORE": "",
-    "HEADLINE": "As attached",
-    "CATEGORYNAME": "Others",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/datacipher-ltd/data/530915/",
-    "SLONGNAME": "Datacipher Ltd",
-    "AGENDA_ID": 176,
-    "TotalPageCnt": 2,
-    "News_submission_dt": "2026-12-12T14:55:06",
-    "DissemDT": "2026-12-12T14:55:07.017",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 5705231,
-    "SUBCATNAME": "Reg. 34 (1) Annual Report",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* **Submission of Annual Report and AGM Date:** On December 12, 2026, Datacipher Limited submitted its Annual Report for the financial year 2025–26 and issued notice convening its 33rd Annual General Meeting (AGM), scheduled for Wednesday, December 30, 2026, at 11:00 A.M. via Video Conferencing/Other Audio-Visual Means.\n* **Absence of Financial Details:** The provided document consists solely of the transmittal letter and table of contents, containing no financial details, performance figures, or financial decisions.",
-    "key_metrics": {
-      "revenue": "6656.93",
-      "net_profit": "58.19",
-      "total_equity": "0.06",
-      "total_debt": "15",
-      "eps": "0.04",
-      "dividend": "",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "218e517b-ec05-444f-ab77-340739c0fce8",
-    "SCRIP_CD": 533407,
-    "XML_NAME": "ANN_533407_218E517B-EC05-444F-AB77-340739C0FCE8",
-    "NEWSSUB": "True Green Bio Energy Ltd - 533407 - Board Meeting Intimation for The Company'S Proposed 150 KLPD Ethanol Expansion Project, Involving An Estimated Capital Investment Of Rs. 145 Crore, Including Consideration Of The Options To Defer, Place The Project On Hold, Or Discontinue Its Implementation.",
-    "DT_TM": "2026-12-12T14:49:59.43",
-    "NEWS_DT": "2026-12-12T14:49:59.43",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "d63edf9c-257e-4a7a-a02e-4a6110a44e5a.pdf",
-    "MORE": "True Green Bio Energy Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 21/12/2026 ,inter alia, to consider and approve and decide upon the future course of action in respect of the Company''s proposed 150 KLPD Ethanol Expansion Project, involving an estimated capital investment of Rs. 145 Crore, as announced through the Company''s Press Release dated November 6, 2026, pursuant to the Board Meeting held on November 3, 2026, including the possibility of keeping the project on hold or discontinuing the same, and to take an appropriate decision in this regard.",
-    "HEADLINE": "True Green Bio Energy Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 21/12/2026 ,inter alia, to consider and approve and decide upon the future ....",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/true-green-bio-energy-ltd/truegreen/533407/",
-    "SLONGNAME": "True Green Bio Energy Ltd",
-    "AGENDA_ID": 9,
-    "TotalPageCnt": 2,
-    "News_submission_dt": "2026-12-12T14:49:58",
-    "DissemDT": "2026-12-12T14:49:59.43",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 619664,
-    "SUBCATNAME": "Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "Here is the summary based strictly on the provided text:\n\n* **Board Meeting Scheduled:** The Board of Directors is scheduled to meet on Monday, December 21, 2026, to determine the future course of action regarding the proposed ethanol expansion project, including the potential decision to place the project on hold or discontinue it entirely.\n* **Project Capacity & Investment Size:** The proposed project is a 150 KLPD Ethanol Expansion Project involving an estimated capital investment of Rs. 145 Crore (previously referenced in a November 6, 2026 press release following a November 3, 2026 board meeting).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "31e37b74-1ec8-4156-8cbb-2f108b8de2a7",
-    "SCRIP_CD": 544578,
-    "XML_NAME": "ANN_544578_31E37B74-1EC8-4156-8CBB-2F108B8DE2A7",
-    "NEWSSUB": "Rubicon Research Ltd - 544578 - Receipt Of EIR From The US FDA For Unannounced Pre-Approval Inspection Of The Company'S Manufacturing Facility In Pithampur, Madhya Pradesh",
-    "DT_TM": "2026-12-12T14:36:33.063",
-    "NEWS_DT": "2026-12-12T14:36:33.063",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "b2fe17f1-7a93-4a45-aabf-d2274803bf40.pdf",
-    "MORE": "",
-    "HEADLINE": "Receipt of EIR from the USFDA for unannounced pre-approval inspection of the company''s manufacturing facility in Pithampur, Madhya Pradesh",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/rubicon-research-ltd/rubicon/544578/",
-    "SLONGNAME": "Rubicon Research Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 2,
-    "News_submission_dt": "2026-12-12T14:36:33",
-    "DissemDT": "2026-12-12T14:36:33.063",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 360368,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* On December 11, 2026, Rubicon Research received an Establishment Inspection Report (EIR) from the US FDA closing the unannounced pre-approval inspection conducted from June 29, 2026, to July 3, 2026 (which initially resulted in a Form 483 with 2 procedural observations) for its Pithampur facility.\n* This marks the company's third successful US FDA inspection closure for FY2026-27 and sets the stage for a commercial operations ramp-up in calendar year 2027; however, the announcement contains no specific financial details.",
-    "key_metrics": {},
     "financial_tables": []
   }
 ]
