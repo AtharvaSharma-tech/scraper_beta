@@ -1,5 +1,1180 @@
 [
   {
+    "NEWSID": "b892e645-eecc-4b3c-8af6-ef9a6718e8f2",
+    "SCRIP_CD": 542924,
+    "XML_NAME": "ANN_542924_B892E645-EECC-4B3C-8AF6-EF9A6718E8F2",
+    "NEWSSUB": "Janus Corporation Ltd - 542924 - Reg. 34 (1) Annual Report.",
+    "DT_TM": "2026-12-12T20:14:24.83",
+    "NEWS_DT": "2026-12-12T20:14:24.83",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "6c87566f-dba9-4639-899e-d01f37132267.pdf",
+    "MORE": "",
+    "HEADLINE": "Submission of Annual Report 2025",
+    "CATEGORYNAME": "Others",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/janus-corporation-ltd/januscorp/542924/",
+    "SLONGNAME": "Janus Corporation Ltd",
+    "AGENDA_ID": 176,
+    "TotalPageCnt": 4,
+    "News_submission_dt": "2026-12-12T20:14:24",
+    "DissemDT": "2026-12-12T20:14:24.83",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1373861,
+    "SUBCATNAME": "Reg. 34 (1) Annual Report",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- Jan 2026 – Janus Corporation Ltd submitted its FY 2024‑25 Annual Report (27th Annual Report) to BSE as required under SEBI Regulation 34 and announced that the Annual General Meeting will be held on **Monday, 28 December 2026 at 2:30 PM** via video‑conferencing/other audio‑visual means.  \n\n- The announcement contains only procedural information (report submission, AGM date, and where the report can be accessed) and **does not disclose any financial figures, results, or monetary decisions**.",
+    "key_metrics": {
+      "revenue": "144612212",
+      "net_profit": "535241",
+      "total_assets": "61764766",
+      "total_equity": "1",
+      "total_debt": "18",
+      "eps": "3699222",
+      "dividend": "",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 3,
+        "table_index": 0,
+        "row_count": 23,
+        "rows": [
+          {
+            "Sr. No.": "1.",
+            "PARTICULARS": "Corporate Information",
+            "PAGE NO.": "3"
+          },
+          {
+            "Sr. No.": "2.",
+            "PARTICULARS": "Notice of 27th Annual General Meeting",
+            "PAGE NO.": "4-9"
+          },
+          {
+            "Sr. No.": "3.",
+            "PARTICULARS": "MGT-11 Proxy Form",
+            "PAGE NO.": "10"
+          },
+          {
+            "Sr. No.": "4.",
+            "PARTICULARS": "Attendance Slip",
+            "PAGE NO.": "11"
+          },
+          {
+            "Sr. No.": "5.",
+            "PARTICULARS": "Polling Paper MGT-12",
+            "PAGE NO.": "12"
+          },
+          {
+            "Sr. No.": "6.",
+            "PARTICULARS": "Explanatory Statement",
+            "PAGE NO.": "13-14"
+          },
+          {
+            "Sr. No.": "7.",
+            "PARTICULARS": "Road Map for Venue of the AGM",
+            "PAGE NO.": "15"
+          },
+          {
+            "Sr. No.": "8.",
+            "PARTICULARS": "Regulation 36",
+            "PAGE NO.": "16"
+          },
+          {
+            "Sr. No.": "9.",
+            "PARTICULARS": "Director’s Report",
+            "PAGE NO.": "17-29"
+          },
+          {
+            "Sr. No.": "10.",
+            "PARTICULARS": "(Annexure- I) Annexures to Director’s Report",
+            "PAGE NO.": ""
+          },
+          {
+            "Sr. No.": "",
+            "PARTICULARS": "(Annexure- II) Form AOC-1",
+            "PAGE NO.": "30"
+          },
+          {
+            "Sr. No.": "",
+            "PARTICULARS": "(Annexure III) Form MGT -9 Extract of Annual Return",
+            "PAGE NO.": "31-38"
+          },
+          {
+            "Sr. No.": "",
+            "PARTICULARS": "(Annexure –IV) Nomination & Remuneration Policy",
+            "PAGE NO.": "39-42"
+          },
+          {
+            "Sr. No.": "",
+            "PARTICULARS": "From MR - 3 Secretarial Audit Report (Annexure –V) Appointment and Remuneration of Managerial Personnel U/s.197(12)",
+            "PAGE NO.": "43-46 47-48"
+          },
+          {
+            "Sr. No.": "11.",
+            "PARTICULARS": "Information to the Shareholders",
+            "PAGE NO.": "49-51"
+          },
+          {
+            "Sr. No.": "12.",
+            "PARTICULARS": "Management Discussion Analysis Report",
+            "PAGE NO.": "52-53"
+          },
+          {
+            "Sr. No.": "13.",
+            "PARTICULARS": "CEO/CFO Certification",
+            "PAGE NO.": "54"
+          },
+          {
+            "Sr. No.": "14.",
+            "PARTICULARS": "Compliance Of Code Of Conduct By Board Members And Senior Management",
+            "PAGE NO.": "55"
+          },
+          {
+            "Sr. No.": "15.",
+            "PARTICULARS": "Certificate of Non-Disqualification of Directors",
+            "PAGE NO.": "56"
+          },
+          {
+            "Sr. No.": "16.",
+            "PARTICULARS": "Auditor’s Report",
+            "PAGE NO.": "57-69"
+          },
+          {
+            "Sr. No.": "17.",
+            "PARTICULARS": "Balance Sheet",
+            "PAGE NO.": "70"
+          },
+          {
+            "Sr. No.": "18.",
+            "PARTICULARS": "Profit and Loss Account",
+            "PAGE NO.": "71"
+          },
+          {
+            "Sr. No.": "19.",
+            "PARTICULARS": "Cash Flow Statement",
+            "PAGE NO.": "72"
+          }
+        ]
+      },
+      {
+        "page": 22,
+        "table_index": 0,
+        "row_count": 15,
+        "rows": [
+          {
+            "col_1": "",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "14,46,12,212",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "Income from Operations Total Revenue",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "12,49,89,743",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "38,90,21,159",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "14,46,12,212",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "Other Income",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "12,49,89,743 12,25,25,848",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "- 38,90,21,159",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "14,01,11,664",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "Less: Total Expenditure (Excl. Dep. & Int.) Profit and (Loss) before Depreciation and Tax",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "24,63,895",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "38,22,35,879",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "45,00,548",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "19,89,367",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "67,85,280",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "33,12,365",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "Less: Depreciation Profit Before Tax",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "4,75,528",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "15,89,829 51,95,451",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "11,88,184",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "Interest",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "-",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "5,24,465",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "Less: Provision for Tax",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "13,01,890",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "12,19,055",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "- Current Tax - Deferred Tax",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "2,63,215",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "6,62,055 8,34,174",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "- Excess provision of earlier year written back",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "-",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "Profit And (Loss) After Tax",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "-10,90,580",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "-5,55,336",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "- Adjustment of MAT Earnings Per Share (EPS)",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "-",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "1. Basic EPS",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "36,99,222",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "",
+            "2024-25_1": "",
+            "col_12": ""
+          },
+          {
+            "col_1": "2. Diluted EPS",
+            "Particulars": "",
+            "col_3": "",
+            "col_4": "",
+            "2024-25": "",
+            "col_6": "",
+            "col_7": "",
+            "2023-24": "",
+            "col_9": "",
+            "col_10": "",
+            "2024-25_1": "",
+            "col_12": ""
+          }
+        ]
+      },
+      {
+        "page": 35,
+        "table_index": 0,
+        "row_count": 15,
+        "rows": [
+          {
+            "Details of Subsidiary": "1. CIN No.",
+            "col_2": "U74110MP2016PTC041126"
+          },
+          {
+            "Details of Subsidiary": "2. Name of Subsidiary",
+            "col_2": "FOREVER BUSINESS SOLUTIONS PRIVATE LIMITED"
+          },
+          {
+            "Details of Subsidiary": "3. Reporting period for the F Y Subsidiary Concerned, if different from Holding Company’s reporting period.",
+            "col_2": "NIL"
+          },
+          {
+            "Details of Subsidiary": "4. Reporting Currency and Exchange rate as on the last date of the relevant Financial Year in the case of Foreign Subsidiaries",
+            "col_2": "NIL"
+          },
+          {
+            "Details of Subsidiary": "5. Share Capital",
+            "col_2": "2,88,00,000"
+          },
+          {
+            "Details of Subsidiary": "6. Reserves & Surplus",
+            "col_2": "2,20,17,547"
+          },
+          {
+            "Details of Subsidiary": "7. Total Assets",
+            "col_2": "6,17,64,766"
+          },
+          {
+            "Details of Subsidiary": "8. Total Liabilities",
+            "col_2": "6,17,64,766"
+          },
+          {
+            "Details of Subsidiary": "9. Investments",
+            "col_2": "36,56,100"
+          },
+          {
+            "Details of Subsidiary": "10. Turnover (Gross)",
+            "col_2": "1,96,22,469"
+          },
+          {
+            "Details of Subsidiary": "11. Profit Before Taxation",
+            "col_2": "7,13,655"
+          },
+          {
+            "Details of Subsidiary": "12. Provision for Taxation",
+            "col_2": "1,78,414"
+          },
+          {
+            "Details of Subsidiary": "13. Profit After Taxation",
+            "col_2": "5,35,241"
+          },
+          {
+            "Details of Subsidiary": "14. Proposed Dividend",
+            "col_2": "0"
+          },
+          {
+            "Details of Subsidiary": "15. % of Shareholding",
+            "col_2": "100%"
+          }
+        ]
+      },
+      {
+        "page": 38,
+        "table_index": 1,
+        "row_count": 8,
+        "rows": [
+          {
+            "col_1": "Particulars",
+            "Shareholding at the": "beginning of the year(As",
+            "col_3": "",
+            "Cumulative Shareholding during the year(From01.04.2024 to": "31.03.2025)",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "Shareholding at the": "on 01.04.2024)",
+            "col_3": "",
+            "Cumulative Shareholding during the year(From01.04.2024 to": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "",
+            "Shareholding at the": "No. of",
+            "col_3": "% of total",
+            "Cumulative Shareholding during the year(From01.04.2024 to": "Date (with",
+            "col_5": "Increase/",
+            "col_6": "No. of share",
+            "col_7": "% of total"
+          },
+          {
+            "col_1": "",
+            "Shareholding at the": "Share",
+            "col_3": "shares of",
+            "Cumulative Shareholding during the year(From01.04.2024 to": "reason)",
+            "col_5": "Decrease in",
+            "col_6": "",
+            "col_7": "shares of the"
+          },
+          {
+            "col_1": "",
+            "Shareholding at the": "s",
+            "col_3": "the",
+            "Cumulative Shareholding during the year(From01.04.2024 to": "",
+            "col_5": "shareholding",
+            "col_6": "",
+            "col_7": "Company"
+          },
+          {
+            "col_1": "",
+            "Shareholding at the": "",
+            "col_3": "Company",
+            "Cumulative Shareholding during the year(From01.04.2024 to": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": ""
+          },
+          {
+            "col_1": "Lemon Management Consultancy Private Limited",
+            "Shareholding at the": "1925466",
+            "col_3": "14.38",
+            "Cumulative Shareholding during the year(From01.04.2024 to": "31.03.2023",
+            "col_5": "-",
+            "col_6": "1925466",
+            "col_7": "14.38"
+          },
+          {
+            "col_1": "Sachin Bhimrao Puri",
+            "Shareholding at the": "193667",
+            "col_3": "1.45",
+            "Cumulative Shareholding during the year(From01.04.2024 to": "",
+            "col_5": "-",
+            "col_6": "193667",
+            "col_7": "1.45"
+          }
+        ]
+      },
+      {
+        "page": 39,
+        "table_index": 1,
+        "row_count": 14,
+        "rows": [
+          {
+            "col_1": "Particulars",
+            "col_2": "Secured Loans",
+            "Unsecur": "",
+            "col_4": "Deposits",
+            "Total": "Indebtedness"
+          },
+          {
+            "col_1": "",
+            "col_2": "",
+            "Unsecur": "ed Loan",
+            "col_4": "",
+            "Total": ""
+          },
+          {
+            "col_1": "",
+            "col_2": "",
+            "Unsecur": "",
+            "col_4": "",
+            "Total": "(In Rupees)"
+          },
+          {
+            "col_1": "Indebtedness at the beginning of the Financial year (01-04-2023)",
+            "col_2": "",
+            "Unsecur": "",
+            "col_4": "",
+            "Total": ""
+          },
+          {
+            "col_1": "i) Principal Amount",
+            "col_2": "0",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "0"
+          },
+          {
+            "col_1": "ii) Interest due but not paid",
+            "col_2": "-",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "-"
+          },
+          {
+            "col_1": "iTiio)t Ianlt (eir+eisi+t iaici)c rued but not due",
+            "col_2": "-",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "-"
+          },
+          {
+            "col_1": "Change in Indebtedness",
+            "col_2": "0",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "0"
+          },
+          {
+            "col_1": "Addition",
+            "col_2": "-",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "-"
+          },
+          {
+            "col_1": "Net Change Reduction",
+            "col_2": "0",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "0"
+          },
+          {
+            "col_1": "Indebtedness at the end of the financial year (30-03-2024)",
+            "col_2": "0",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "0"
+          },
+          {
+            "col_1": "i) Principal Amount",
+            "col_2": "0",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "0"
+          },
+          {
+            "col_1": "ii) Interest due but not paid",
+            "col_2": "-",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "-"
+          },
+          {
+            "col_1": "iTiio)t Ianlt (eir+eiis+t aiicic)r ued but not due",
+            "col_2": "-",
+            "Unsecur": "-",
+            "col_4": "-",
+            "Total": "-"
+          }
+        ]
+      },
+      {
+        "page": 53,
+        "table_index": 0,
+        "row_count": 8,
+        "rows": [
+          {
+            "5": "6",
+            "The explanation on the relationship between average increase in remuneration and Company performance": "Comparison of the remuneration ofthe key Managerial Personnel against the performance of the Company",
+            "Recommendation for increase in remuneration is based on the • following factors: Compensation trends based on industry • benchmarking • Compensation positioning vis-à-vis market trend • Alignment between risks and remuneration": "Applicable regulatory guidelines Inline with performance of the company",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "5": "7",
+            "The explanation on the relationship between average increase in remuneration and Company performance": "Average percentile increase already made in the salaries of employees other than the managerial personnelIn the last financial year and its",
+            "Recommendation for increase in remuneration is based on the • following factors: Compensation trends based on industry • benchmarking • Compensation positioning vis-à-vis market trend • Alignment between risks and remuneration": "5%",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "5": "8",
+            "The explanation on the relationship between average increase in remuneration and Company performance": "Comparison with the percentile increase in the managerial remuneration and justification thereof and point out if there are any exceptional circumstances for increase In the managerial Remuneration",
+            "Recommendation for increase in remuneration is based on the • following factors: Compensation trends based on industry • benchmarking • Compensation positioning vis-à-vis market trend • Alignment between risks and remuneration": "In line",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "5": "9",
+            "The explanation on the relationship between average increase in remuneration and Company performance": "Comparison of the each, remuneration of the Key Managerial Personnel against the performance of the Company",
+            "Recommendation for increase in remuneration is based on the • following factors: Compensation trends based on industry • benchmarking • Compensation positioning vis-à-vis market trend • Alignment between risks and remuneration": "Key Managerial Personnel",
+            "col_4": "Designation",
+            "col_5": "Remuneration – FY 2024-25 % PBT"
+          },
+          {
+            "5": "",
+            "The explanation on the relationship between average increase in remuneration and Company performance": "",
+            "Recommendation for increase in remuneration is based on the • following factors: Compensation trends based on industry • benchmarking • Compensation positioning vis-à-vis market trend • Alignment between risks and remuneration": "Jitendra Parmar Rajatmohan",
+            "col_4": "Managing Director CFO(KMP)",
+            "col_5": "20% 15%"
+          },
+          {
+            "5": "10",
+            "The explanation on the relationship between average increase in remuneration and Company performance": "Key parameters for any variable component of remuneration availed by The directors",
+            "Recommendation for increase in remuneration is based on the • following factors: Compensation trends based on industry • benchmarking • Compensation positioning vis-à-vis market trend • Alignment between risks and remuneration": "Gopalmohan Sinha N.A.",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "5": "11",
+            "The explanation on the relationship between average increase in remuneration and Company performance": "Ratio of the remuneration of the highest paid director to that of the employees who are not directors but receive remuneration in excess of the highest paid director during the year",
+            "Recommendation for increase in remuneration is based on the • following factors: Compensation trends based on industry • benchmarking • Compensation positioning vis-à-vis market trend • Alignment between risks and remuneration": "N.A.",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "5": "12",
+            "The explanation on the relationship between average increase in remuneration and Company performance": "It is hereby affirmed that the remuneration paid is as per the Remuneration Policy for Directors, Key Managerial personnel and Senior Management",
+            "Recommendation for increase in remuneration is based on the • following factors: Compensation trends based on industry • benchmarking • Compensation positioning vis-à-vis market trend • Alignment between risks and remuneration": "The Company is in compliance with its compensation policy.",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 55,
+        "table_index": 0,
+        "row_count": 13,
+        "rows": [
+          {
+            "Month": "",
+            "Open Price": "",
+            "High Price": "",
+            "Low Price": "",
+            "Close Price": "",
+            "No. of Shares": "",
+            "Total": "Turnover(Rs.)"
+          },
+          {
+            "Month": "Apr-24",
+            "Open Price": "6.05",
+            "High Price": "6.79",
+            "Low Price": "5.22",
+            "Close Price": "6.12",
+            "No. of Shares": "8,89,000",
+            "Total": "53,27,105"
+          },
+          {
+            "Month": "May-24",
+            "Open Price": "6.2",
+            "High Price": "8.95",
+            "Low Price": "5.79",
+            "Close Price": "7.28",
+            "No. of Shares": "33,98,500",
+            "Total": "2,58,40,255"
+          },
+          {
+            "Month": "Jun-24",
+            "Open Price": "7.2",
+            "High Price": "7.4",
+            "Low Price": "6.01",
+            "Close Price": "6.27",
+            "No. of Shares": "12,14,500",
+            "Total": "82,21,395"
+          },
+          {
+            "Month": "Jul-24",
+            "Open Price": "6.27",
+            "High Price": "11.29",
+            "Low Price": "5.61",
+            "Close Price": "9.48",
+            "No. of Shares": "56,42,000",
+            "Total": "5,14,57,350"
+          },
+          {
+            "Month": "Aug-24",
+            "Open Price": "9.8",
+            "High Price": "14.78",
+            "Low Price": "8.5",
+            "Close Price": "8.95",
+            "No. of Shares": "61,18,000",
+            "Total": "6,90,32,460"
+          },
+          {
+            "Month": "Sep-24",
+            "Open Price": "9",
+            "High Price": "10.8",
+            "Low Price": "7.7",
+            "Close Price": "10.47",
+            "No. of Shares": "22,71,500",
+            "Total": "2,08,26,050"
+          },
+          {
+            "Month": "Oct-24",
+            "Open Price": "10.02",
+            "High Price": "11.95",
+            "Low Price": "8.75",
+            "Close Price": "11.25",
+            "No. of Shares": "16,97,500",
+            "Total": "1,81,98,810"
+          },
+          {
+            "Month": "Nov-24",
+            "Open Price": "11.03",
+            "High Price": "11.4",
+            "Low Price": "9.79",
+            "Close Price": "10.5",
+            "No. of Shares": "10,74,500",
+            "Total": "1,13,28,170"
+          },
+          {
+            "Month": "Dec-24",
+            "Open Price": "10",
+            "High Price": "11.34",
+            "Low Price": "9.78",
+            "Close Price": "10.68",
+            "No. of Shares": "14,84,000",
+            "Total": "1,57,92,805"
+          },
+          {
+            "Month": "Jan-25",
+            "Open Price": "10.55",
+            "High Price": "10.6",
+            "Low Price": "7.02",
+            "Close Price": "7.27",
+            "No. of Shares": "7,35,000",
+            "Total": "63,93,100"
+          },
+          {
+            "Month": "Feb-25",
+            "Open Price": "6.94",
+            "High Price": "7.44",
+            "Low Price": "5.46",
+            "Close Price": "5.57",
+            "No. of Shares": "3,53,500",
+            "Total": "21,77,140"
+          },
+          {
+            "Month": "Mar-25",
+            "Open Price": "5.31",
+            "High Price": "5.4",
+            "Low Price": "4.46",
+            "Close Price": "4.7",
+            "No. of Shares": "7,63,000",
+            "Total": "37,32,295"
+          }
+        ]
+      },
+      {
+        "page": 56,
+        "table_index": 1,
+        "row_count": 4,
+        "rows": [
+          {
+            "dia) Limited (CDSL) for Demat facility.": "Particulars",
+            "col_2": "No. of Shares",
+            "col_3": "Percentage(in Share Capital)"
+          },
+          {
+            "dia) Limited (CDSL) for Demat facility.": "Held in dematerialized Form in CDSL",
+            "col_2": "2,19,07,510",
+            "col_3": "87.94%"
+          },
+          {
+            "dia) Limited (CDSL) for Demat facility.": "Held in dematerialized Form in NSDL",
+            "col_2": "30,03,490",
+            "col_3": "12.06%"
+          },
+          {
+            "dia) Limited (CDSL) for Demat facility.": "Physical",
+            "col_2": "24911000 0",
+            "col_3": "100% 0"
+          }
+        ]
+      },
+      {
+        "page": 66,
+        "table_index": 0,
+        "row_count": 8,
+        "rows": [
+          {
+            "JANUS CORPORATION LIMITED CIN : U74999MH1998PLC117279 SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE BALANCE SHEET AS AT 31ST MARCH, 2025 (Rs.In Lakhs)": "",
+            "col_2": "Particulars",
+            "col_3": "Note No.",
+            "col_4": "As at 31st March, 2025",
+            "col_5": "As at 31st March, 2024"
+          },
+          {
+            "JANUS CORPORATION LIMITED CIN : U74999MH1998PLC117279 SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE BALANCE SHEET AS AT 31ST MARCH, 2025 (Rs.In Lakhs)": "I. ( 1) ( 2) II. ( 1) ( 2) ( 3)",
+            "col_2": "ASSETS Non - current assets (a) Property,Plant and Equipment (b) Intangible assets (c) Capital Work In Progress (d) Financial assets (i) Investments (ii) Others (e) Deferred tax assets (net) (f) Other non - current assets Current assets (a) Inventories (b) Financial assets (i) Investments (ii) Trade receivables (iii) Cash and cash equivalents (iv) Bank balances other than cash and cash equivalents (v) Others (c) Other current assets Total Assets EQUITY AND LIABILITIES Equity (a) Equity Share capital (b) Other equity Liabilities Non - current liabilities (a) Financial liabilities (i) Long Term Borrowings (ii) Lease Liabilities (iii) Other Financial Liabilities (b) Deferred Tax Liability (net) Current liabilities (a) Financial liabilities (i) Short Term Borrowings (ii) Trade payables a)Total outstanding dues of micro enterprises and small enterprises b)Total outstanding dues of creditors others than micro enterprises and small enterprises (iii) Other financial liabilities (b) Provisions (c) Other current liabilities Total Equity and Liabilities Significant accounting policies and estimates The accompanying notes 1 to 39 are an integral part of the financial statement.",
+            "col_3": "2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 1",
+            "col_4": "3.40 91.02 - 1 ,152.00 8.46 - 143.05 - 479.34 14.22 - 898.14 403.97",
+            "col_5": "4.22 1 10.09 - - 8.46 - 5 97.22 - 1,037.04 2 2.02 - 2 12.47 7 4.64"
+          },
+          {
+            "JANUS CORPORATION LIMITED CIN : U74999MH1998PLC117279 SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE BALANCE SHEET AS AT 31ST MARCH, 2025 (Rs.In Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "3,193.62",
+            "col_5": "2,066.17"
+          },
+          {
+            "JANUS CORPORATION LIMITED CIN : U74999MH1998PLC117279 SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE BALANCE SHEET AS AT 31ST MARCH, 2025 (Rs.In Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "2 ,491.10 1 73.83 4 50.40 22.81 - 120.00 - 67.17 2.63 -",
+            "col_5": "1,339.10 1 84.74 1.51 9.80 - 4 94.78 2 9.63 6.62 -"
+          },
+          {
+            "JANUS CORPORATION LIMITED CIN : U74999MH1998PLC117279 SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE BALANCE SHEET AS AT 31ST MARCH, 2025 (Rs.In Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "3,193.62",
+            "col_5": "2,066.17"
+          },
+          {
+            "JANUS CORPORATION LIMITED CIN : U74999MH1998PLC117279 SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE BALANCE SHEET AS AT 31ST MARCH, 2025 (Rs.In Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "- 0 .00",
+            "col_5": "- 0.00"
+          },
+          {
+            "JANUS CORPORATION LIMITED CIN : U74999MH1998PLC117279 SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE BALANCE SHEET AS AT 31ST MARCH, 2025 (Rs.In Lakhs)": "As per our report of even date attached.",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": ""
+          },
+          {
+            "JANUS CORPORATION LIMITED CIN : U74999MH1998PLC117279 SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE BALANCE SHEET AS AT 31ST MARCH, 2025 (Rs.In Lakhs)": "For, APS Associates For and on behalf of the Board of Directors Chartered Accountants FRN: 306015E Amit Joshi Jitendra Bharat Parmar Mr. Mahesh K Kamble Partner Director Director M No. 120022 DIN No.10257158 DIN No.10686834 UDIN: 26120022GAAVXT1080 Date: 27/11/2026 Place: Ahmedabad",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": ""
+          }
+        ]
+      },
+      {
+        "page": 68,
+        "table_index": 0,
+        "row_count": 17,
+        "rows": [
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "Particulars",
+            "col_2": "",
+            "col_3": "For the year ended March 31, 2025",
+            "col_4": "",
+            "col_5": "For the year ended March 31, 2024",
+            "col_6": ""
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "₹",
+            "col_4": "₹",
+            "col_5": "₹",
+            "col_6": "₹"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "A B C",
+            "col_2": "CASH FLOW FROM OPERATING ACTIVITIES : 1 Profit/(Loss) Before Tax Add / (Less) : Adjustment for Depreciation and Amortization Expense Finance Cost Interest Income on Deposits 2 Operating Profit/(Loss) before Working Capital Changes Changes in Working Capital : Adjustment for (increase)/decrease in operating assets Trade receivables Long Term Loans and Advances other current assets Short Term Loans and Advances Adjustment for increase/(decrease) in operating Liabilities: Trade Payables Other Long Term Liabilities Other Current Liabilities Short Term Provisions Other Adjustment Net Changes in Working Capital 3 Cashflow from Operations before taxes Net Income Tax Paid Net Cash flow from Operating Activities (A) CASH FLOW FROM INVESTING ACTIVITIES Purchase of Property, Plant & Equipment Purchase of Intangible Asset under Development Good will Non-current investments Interest on Deposits Net Cash flow used in Investing Activities (B) CASH FLOW FROM FINANCING ACTIVITIES Proceeds from issue of equity shares Increase In Share premium Finance Cost Paid Net Cash flow from Financing Activities (C) Net Increase / (Decrease) in Cash and Cash Equivalents (A+B+C) Cash and cash equivalents at the beginning of the period/year Cash and cash equivalents as at the end of the period/year",
+            "col_3": "19.89",
+            "col_4": "4.75 19.89 24.64 ( 29.80)",
+            "col_5": "15.90",
+            "col_6": "51.95 15.90 67.85 2.41"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "557.70 454.17 (396.51) (685.67)",
+            "col_4": "",
+            "col_5": "(583.38) 131.77 (41.82) 172.07",
+            "col_6": ""
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "(70.31) (374.77) 448.89 (29.63) (3.99)",
+            "col_4": "",
+            "col_5": "(321.36) 351.33 (36.61) 26.66 (17.61)",
+            "col_6": ""
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "40.50 - ( 1,152.00) 1,152.00 - -",
+            "col_4": "",
+            "col_5": "323.77 ( 89.35)",
+            "col_6": ""
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "( 5.17) ( 2.63)",
+            "col_5": "",
+            "col_6": "7 0.26 ( 6.62)"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "( 7.80)",
+            "col_5": "",
+            "col_6": "6 3.64"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "- -",
+            "col_5": "",
+            "col_6": "( 89.35) -"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "( 1,152.00)",
+            "col_5": "",
+            "col_6": "( 89.35)"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "-"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "1,152.00",
+            "col_5": "",
+            "col_6": "-"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "( 7.80)",
+            "col_5": "",
+            "col_6": "( 25.71)"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "22.02",
+            "col_5": "",
+            "col_6": "47.73"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "14.22",
+            "col_5": "",
+            "col_6": "22.02"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "( 7.79)",
+            "col_5": "",
+            "col_6": "( 25.71)"
+          },
+          {
+            "JANUS CORPORATION LIMITED SHOP NO 25 G1, EVERSHINE MALL pcs LTD. OFF NEW LINK ROAD. CHINCHOLI BUNDER- MALAD WEST, MUMBAI STANDALONE CASH FLOW STATEMENT FOR THE PERIOD ENDED March 31, 2025 (Rs. in Lakhs)": "Note: 0.00 -0.00 The above Cash Flow Statement has been prepared under the \"Indirect Method\" set out in Accounting Standard (AS-3) \"Cash Flow Statements\" notified under the Companies (Accounting Standard) Rules, 2006 For and on behalf of the Board of Directors MUMBAI Jitendra Parmar Mr. Mahesh K Kamble Date: 26 November 2026 Managing Director Director DIN No.10257158 Din 10686834",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": ""
+          }
+        ]
+      },
+      {
+        "page": 76,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Equity Share capital": "Particulars As at 31st March, 2025",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "As at 31st March, 2024",
+            "col_5": ""
+          },
+          {
+            "Equity Share capital": "No. of shares Amount No. of shares Amount (a) Authorised 60,000,000 (PY: 25,000,000) equity shares of `10/- each of previous year 600 6,000 250 2,500 600 6,000 250 2,500 (b) Issued, subscribed and fully paid up 2,49,11,000 equity shares of `10/- each 1 33.91 1,339.10 133.91 1,339.10 Changes during the year 1 15.20 1,152.00 - - At the end of the year 2 49.11 2,491.10 133.91 1,339.10",
+            "col_2": "No. of shares",
+            "col_3": "Amount",
+            "col_4": "No. of shares Amount",
+            "col_5": ""
+          },
+          {
+            "Equity Share capital": "",
+            "col_2": "600",
+            "col_3": "6,000",
+            "col_4": "250",
+            "col_5": "2,500"
+          },
+          {
+            "Equity Share capital": "",
+            "col_2": "600",
+            "col_3": "6,000",
+            "col_4": "250",
+            "col_5": "2,500"
+          },
+          {
+            "Equity Share capital": "",
+            "col_2": "1 33.91 1 15.20",
+            "col_3": "1,339.10 1,152.00",
+            "col_4": "133.91 -",
+            "col_5": "1,339.10 -"
+          },
+          {
+            "Equity Share capital": "",
+            "col_2": "2 49.11",
+            "col_3": "2,491.10",
+            "col_4": "133.91",
+            "col_5": "1,339.10"
+          }
+        ]
+      },
+      {
+        "page": 76,
+        "table_index": 3,
+        "row_count": 5,
+        "rows": [
+          {
+            "Other equity": "Particulars",
+            "col_2": "As at 31st March, 2025",
+            "col_3": "",
+            "col_4": "As at 31st March, 2024",
+            "col_5": ""
+          },
+          {
+            "Other equity": "(a) General reserve Balance as per last account Add: Transfer from Retained earnings (b) Retained earnings Balance as per Last Account Add : Surplus as per Statement of Profit and Loss Other Comprehensive Income(net of tax) Amount available for appropriation Less : Appropriations: Revaluation Reserve Share Premium Reserve less bonus given Balance at the end of the year Total other equity",
+            "col_2": "",
+            "col_3": "173.83",
+            "col_4": "",
+            "col_5": "184.74"
+          },
+          {
+            "Other equity": "",
+            "col_2": "1 84.74 - 10.91 -",
+            "col_3": "",
+            "col_4": "147.74 36.99 -",
+            "col_5": ""
+          },
+          {
+            "Other equity": "",
+            "col_2": "1 73.83",
+            "col_3": "",
+            "col_4": "184.74 -",
+            "col_5": ""
+          },
+          {
+            "Other equity": "",
+            "col_2": "",
+            "col_3": "173.83",
+            "col_4": "",
+            "col_5": "184.74"
+          }
+        ]
+      },
+      {
+        "page": 76,
+        "table_index": 4,
+        "row_count": 3,
+        "rows": [
+          {
+            "Non-Current financial Liability": "Particulars",
+            "col_2": "As at 31st March, 2025",
+            "col_3": "",
+            "col_4": "As at 31st March, 2024",
+            "col_5": ""
+          },
+          {
+            "Non-Current financial Liability": "Long Term Borrowings 450.40 1.51 Lease Liabilities - - Other Financial Liabilities - 450.40 - 1.51 450.40 1.51",
+            "col_2": "450.40 - -",
+            "col_3": "450.40",
+            "col_4": "1.51 - -",
+            "col_5": "1.51"
+          },
+          {
+            "Non-Current financial Liability": "",
+            "col_2": "",
+            "col_3": "450.40",
+            "col_4": "",
+            "col_5": "1.51"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "cb61eb31-cba3-4ea5-b347-93f4c6ee2066",
     "SCRIP_CD": 520086,
     "XML_NAME": "ANN_520086_CB61EB31-CBA3-4EA5-B347-93F4C6EE2066",
@@ -26970,42 +28145,6 @@
     "DataInsDate": null,
     "AUDIO_VIDEO_FILE": null,
     "summary": "Here is the summary of the corporate announcement:\n\n* **Share Acquisition Details:** Pankaj Bansal HUF (Promoter Group) acquired 84,121 equity shares of Dhvija Finance Limited via open market purchases between December 9, 2026, and December 11, 2026, for a total transaction value of Rs. 9,78,604.55.\n* **Post-Acquisition Holding:** Following this transaction, Pankaj Bansal HUF's total holding increased to 17,06,006 equity shares, representing 3.49% of the company's shareholding, as disclosed on December 12, 2026.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "2757d435-e904-4f83-bbe4-c62a8ee4dca2",
-    "SCRIP_CD": 544121,
-    "XML_NAME": "ANN_544121_2757D435-E904-4F83-BBE4-C62A8EE4DCA2",
-    "NEWSSUB": "Rudra Gas Enterprise Ltd - 544121 - Reconstitution Of Committees On Resignation Of Independent Director.",
-    "DT_TM": "2026-12-12T13:51:59.843",
-    "NEWS_DT": "2026-12-12T13:51:59.843",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "a305d239-f681-4f1b-88d0-c5b23e3e122b.pdf",
-    "MORE": "",
-    "HEADLINE": "All the Committees have been reconstituted pursuant to the Resignation of Independent Director.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/rudra-gas-enterprise-ltd/rudragas/544121/",
-    "SLONGNAME": "Rudra Gas Enterprise Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 2,
-    "News_submission_dt": "2026-12-12T13:51:59",
-    "DissemDT": "2026-12-12T13:51:59.843",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 457205,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "- On 12 December 2026, Independent Director Paresh Laxminarayan Sharma (DIN 08637219) resigned, ceasing his roles as Chairman/Member of the Audit, Nomination & Remuneration, Stakeholders Relationship, and CSR Committees.  \n- The Board re‑appointed existing Independent Director Deepak Soni (DIN 11214672) as Chairman of all four committees, effective from 12 December 2026.  \n\n*The announcement contains no financial figures or monetary decisions.*",
     "key_metrics": {},
     "financial_tables": []
   }
