@@ -1,5 +1,41 @@
 [
   {
+    "NEWSID": "03eff67d-7fb7-4df1-8684-3f1519f0f636",
+    "SCRIP_CD": 533519,
+    "XML_NAME": "ANN_533519_03EFF67D-7FB7-4DF1-8684-3F1519F0F636",
+    "NEWSSUB": "L&T Finance Ltd - 533519 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+    "DT_TM": "2026-12-16T00:29:18.67",
+    "NEWS_DT": "2026-12-16T00:29:18.67",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "3deadf76-1439-4096-81c9-cc03ef3a6f71.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find attached the intimation regarding the audio recording of Investor Digital Day",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/lt-finance-ltd/ltf/533519/",
+    "SLONGNAME": "L&T Finance Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-16T00:29:18",
+    "DissemDT": "2026-12-16T00:29:18.67",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 295092,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "03eff67d-7fb7-4df1-8684-3f1519f0f636",
+    "INVESTOR_PRESENTATION": "2b4fb632-2092-421c-9802-60c0eaba012f.pdf",
+    "RECORDID": 15169465,
+    "DataInsDate": "2026-12-16T00:29:18.537",
+    "AUDIO_VIDEO_FILE": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2b4fb632-2092-421c-9802-60c0eaba012f.pdf",
+    "summary": "- L&T Finance Ltd held an Investor Digital Day on **15 December 2026** and has uploaded the audio recording of the event on its investor‑relations website (www.ltfinance.com/investors) in compliance with SEBI Regulation 30.  \n- The announcement contains **no financial figures, dates of transactions, or monetary decisions**—it solely informs exchanges that the recording is now publicly available.",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "4a024283-9f51-4008-b025-c5b0bb9d820f",
     "SCRIP_CD": 544853,
     "XML_NAME": "ANN_544853_4A024283-9F51-4008-B025-C5B0BB9D820F",
@@ -12000,215 +12036,5 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
-  },
-  {
-    "NEWSID": "1b9f36d5-53f6-4e7b-8483-aa3f6752ee87",
-    "SCRIP_CD": 508906,
-    "XML_NAME": "ANN_508906_1B9F36D5-53F6-4E7B-8483-AA3F6752EE87",
-    "NEWSSUB": "Everest Industries Ltd - 508906 - Announcement under Regulation 30 (LODR)-Credit Rating",
-    "DT_TM": "2026-12-15T19:10:13.633",
-    "NEWS_DT": "2026-12-15T19:10:13.633",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "9f1c5376-e29e-4cb4-bbd7-51d12648ed7c.pdf",
-    "MORE": "Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 we wish to inform you that CRISIL Ratings vide rating rationale dated Decemebr 14, 2026, has revised Credit Rating for long term Bank facilities (Outlook revised from Negative to Stable and rating reaffirmed as CRISIL A-) and Short Term Credit Rating is Reaffirmed to A2+.",
-    "HEADLINE": "Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 we wish to inform you that CRISIL Ratings vide rating rationale dated Decemebr 14, ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/everest-industries-ltd/everestind/508906/",
-    "SLONGNAME": "Everest Industries Ltd",
-    "AGENDA_ID": 46,
-    "TotalPageCnt": 13,
-    "News_submission_dt": "2026-12-15T19:10:13",
-    "DissemDT": "2026-12-15T19:10:13.633",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 402507,
-    "SUBCATNAME": "Credit Rating",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "6",
-      "total_equity": "0.46",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "As on March 31,": "Revenue from operations",
-            "Unit": "Rs.Cr",
-            "2026": "1,417",
-            "2025": "1,723"
-          },
-          {
-            "As on March 31,": "PAT",
-            "Unit": "Rs.Cr",
-            "2026": "-102",
-            "2025": "-4"
-          },
-          {
-            "As on March 31,": "PAT margin",
-            "Unit": "%",
-            "2026": "-2.5",
-            "2025": "-0.2"
-          },
-          {
-            "As on March 31,": "Adjusted debt/adjusted networth",
-            "Unit": "Times",
-            "2026": "0.46",
-            "2025": "0.44"
-          },
-          {
-            "As on March 31,": "Interest coverage",
-            "Unit": "Times",
-            "2026": "-1.3",
-            "2025": "2.1"
-          }
-        ]
-      },
-      {
-        "page": 5,
-        "table_index": 1,
-        "row_count": 25,
-        "rows": [
-          {
-            "Sr. No.": "1",
-            "Instrument / activity Name": "Listed/Proposed to be listed bonds/debentures/preference share (all securities)",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "2",
-            "Instrument / activity Name": "Unlisted/Proposed to be unlisted Bonds/Debentures/ Preference share (all securities)",
-            "Regulator of the instruments": "MCA"
-          },
-          {
-            "Sr. No.": "3",
-            "Instrument / activity Name": "Listed PTCs / Securitisation Notes (originated by entities regulated by RBI)*$",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "4",
-            "Instrument / activity Name": "Listed PTCs / Securitisation Notes (originated by entities not regulated by RBI)*",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "5",
-            "Instrument / activity Name": "Unlisted PTCs / Securitisation Notes (originated by entities regulated by RBI)*",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "6",
-            "Instrument / activity Name": "Listed Commercial Paper and NCDs with original maturity less than 1 year",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "7",
-            "Instrument / activity Name": "Unlisted Commercial Paper and NCDs with original maturity less than 1 year",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "8",
-            "Instrument / activity Name": "Loan Facilities (Fund/Non-Fund Based) from Bank/NBFCs/NHB/FIs ^",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "9",
-            "Instrument / activity Name": "External Commercial Borrowings and other similar borrowings",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "10",
-            "Instrument / activity Name": "Certificates of Deposit",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "11a",
-            "Instrument / activity Name": "Fixed Deposits raised by NBFC's, HFCs, Fis",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "11b",
-            "Instrument / activity Name": "Fixed Deposits raised by Banks",
-            "Regulator of the instruments": "+"
-          },
-          {
-            "Sr. No.": "12",
-            "Instrument / activity Name": "Fixed Deposits raised by corporates other than NBFCs, Banks, HFCs, FIs",
-            "Regulator of the instruments": "MCA"
-          },
-          {
-            "Sr. No.": "13",
-            "Instrument / activity Name": "Inter Corporate Deposits/Loans extended by Corporates",
-            "Regulator of the instruments": "MCA"
-          },
-          {
-            "Sr. No.": "14",
-            "Instrument / activity Name": "Borrowing programme ~",
-            "Regulator of the instruments": "-"
-          },
-          {
-            "Sr. No.": "15",
-            "Instrument / activity Name": "Issuer Ratings #",
-            "Regulator of the instruments": "-"
-          },
-          {
-            "Sr. No.": "16",
-            "Instrument / activity Name": "Credit Ratings for Capital Protection Oriented Schemes (by Mutual Funds and AIFs)",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "17",
-            "Instrument / activity Name": "Credit quality ratings (CQRs) for Mutual Fund Schemes and Schemes of AIFs",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "18",
-            "Instrument / activity Name": "Listed Security Receipts$",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "19",
-            "Instrument / activity Name": "Unlisted Security Receipts",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "20",
-            "Instrument / activity Name": "Independent Credit Evaluation (ICE)",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "21",
-            "Instrument / activity Name": "Expected Loss Ratings (for Loan Facilities (Fund/Non-Fund Based) from Bank/NBFCs/NHB/Fis)",
-            "Regulator of the instruments": "+"
-          },
-          {
-            "Sr. No.": "22",
-            "Instrument / activity Name": "Expected Loss Ratings (Listed/Proposed to be listed bonds/debentures/preference share (all securities))",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "23",
-            "Instrument / activity Name": "Expected Loss Ratings (Unlisted/Proposed to be unlisted Bonds/Debentures/ Preference share (all securities))",
-            "Regulator of the instruments": "MCA"
-          },
-          {
-            "Sr. No.": "24",
-            "Instrument / activity Name": "Unlisted PTCs / Securitisation Notes (originated by entities not regulated by RBI) *",
-            "Regulator of the instruments": "Investor-side regulator such as IRDAI, PFRDA @"
-          }
-        ]
-      }
-    ]
   }
 ]
