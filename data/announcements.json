@@ -1,5 +1,2452 @@
 [
   {
+    "NEWSID": "cefbe467-fbfb-428e-82e0-c8e109b77b0e",
+    "SCRIP_CD": 509874,
+    "XML_NAME": "ANN_509874_CEFBE467-FBFB-428E-82E0-C8E109B77B0E",
+    "NEWSSUB": "Shalimar Paints Ltd-$ - 509874 - Change In Authorization Of KMP For Determining Materiality Of Event",
+    "DT_TM": "2026-12-17T21:05:43.14",
+    "NEWS_DT": "2026-12-17T21:05:43.14",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "09811fa3-76e4-48f3-a07f-c95af543d736.pdf",
+    "MORE": "",
+    "HEADLINE": "PFA disclosures w.r.t authorization for determining Materiality of Event",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/shalimar-paints-ltd/shalpaints/509874/",
+    "SLONGNAME": "Shalimar Paints Ltd-$",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 12,
+    "News_submission_dt": "2026-12-17T21:05:43",
+    "DissemDT": "2026-12-17T21:05:43.14",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 568675,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 4,
+        "table_index": 0,
+        "row_count": 30,
+        "rows": [
+          {
+            "Sr. No.": "",
+            "Name of the Allottees": "",
+            "col_3": "",
+            "Category (Promoter/": "Promoter Group/",
+            "col_5": "",
+            "No. of Equity Shares allotted": ""
+          },
+          {
+            "Sr. No.": "",
+            "Name of the Allottees": "",
+            "col_3": "",
+            "Category (Promoter/": "Non Promoter)",
+            "col_5": "",
+            "No. of Equity Shares allotted": ""
+          },
+          {
+            "Sr. No.": "1.",
+            "Name of the Allottees": "Silverline Homes Private Limited",
+            "col_3": "Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "1,79,06,959"
+          },
+          {
+            "Sr. No.": "2.",
+            "Name of the Allottees": "Bizarro Advisory Limited",
+            "col_3": "Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "1,17,87,846"
+          },
+          {
+            "Sr. No.": "3.",
+            "Name of the Allottees": "Nksquared",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "4,65,27,395"
+          },
+          {
+            "Sr. No.": "4.",
+            "Name of the Allottees": "Kordiya Ceramic Private Limited",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "1,94,44,285"
+          },
+          {
+            "Sr. No.": "5.",
+            "Name of the Allottees": "Ashish Kacholia",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "1,65,05,501"
+          },
+          {
+            "Sr. No.": "6.",
+            "Name of the Allottees": "Ashish Agarwal",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "1,41,45,415"
+          },
+          {
+            "Sr. No.": "7.",
+            "Name of the Allottees": "Trifecta Venture Debt Fund Ii",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "1,33,57,883"
+          },
+          {
+            "Sr. No.": "8.",
+            "Name of the Allottees": "Rajesh Ranchhodbhai Koradiya",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "1,23,26,288"
+          },
+          {
+            "Sr. No.": "9.",
+            "Name of the Allottees": "Rakeshkumar Ranchhodbhai Koradiya",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "1,12,16,696"
+          },
+          {
+            "Sr. No.": "10.",
+            "Name of the Allottees": "Chhatisgarh Investments Limited",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "75,91,022"
+          },
+          {
+            "Sr. No.": "11.",
+            "Name of the Allottees": "Mansukh Polabhai Koradiya",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "74,52,637"
+          },
+          {
+            "Sr. No.": "12.",
+            "Name of the Allottees": "Vallabhbhai Polabhai Koradiya",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "65,77,040"
+          },
+          {
+            "Sr. No.": "13.",
+            "Name of the Allottees": "Jai Prakash Holding Limited",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "65,41,815"
+          },
+          {
+            "Sr. No.": "14.",
+            "Name of the Allottees": "Jayesh Fuljibhai Koradiya",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "60,76,339"
+          },
+          {
+            "Sr. No.": "15.",
+            "Name of the Allottees": "Fuljibhai Polabhai Koradiya",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "60,08,405"
+          },
+          {
+            "Sr. No.": "16.",
+            "Name of the Allottees": "Correm Advisory India Private Limited",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "59,73,180"
+          },
+          {
+            "Sr. No.": "17.",
+            "Name of the Allottees": "Shreni Construction Private Limited",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "59,73,180"
+          },
+          {
+            "Sr. No.": "18.",
+            "Name of the Allottees": "Dev Land And Housing Private Limited",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "58,87,633"
+          },
+          {
+            "Sr. No.": "19.",
+            "Name of the Allottees": "Anmol Rashesh Bhansali",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "56,13,381"
+          },
+          {
+            "Sr. No.": "20.",
+            "Name of the Allottees": "Verity Knowledge Solutions Private Limited",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "54,47,319"
+          },
+          {
+            "Sr. No.": "21.",
+            "Name of the Allottees": "Prince Vallabhbhai Koradiya",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "53,54,224"
+          },
+          {
+            "Sr. No.": "22.",
+            "Name of the Allottees": "Dimpy Kanwar",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "53,03,902"
+          },
+          {
+            "Sr. No.": "23.",
+            "Name of the Allottees": "Ravi Mansukhbhai Koradiya",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "50,67,390"
+          },
+          {
+            "Sr. No.": "24.",
+            "Name of the Allottees": "Rajesh Sharma",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "49,16,426"
+          },
+          {
+            "Sr. No.": "25.",
+            "Name of the Allottees": "Plutus Capital Management Llp",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "41,51,536"
+          },
+          {
+            "Sr. No.": "26.",
+            "Name of the Allottees": "Arhamnetic Traders Llp",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "35,30,064"
+          },
+          {
+            "Sr. No.": "27.",
+            "Name of the Allottees": "Swiftstream Trading Llp",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "35,30,064"
+          },
+          {
+            "Sr. No.": "28.",
+            "Name of the Allottees": "Priyanka Rakeshbhai Koradiya",
+            "col_3": "Non-Promoter",
+            "Category (Promoter/": "",
+            "col_5": "",
+            "No. of Equity Shares allotted": "34,47,033"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 39,
+        "rows": [
+          {
+            "29.": "30.",
+            "Metro Ceramic": "Oracular Advisory Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "29,46,333"
+          },
+          {
+            "29.": "31.",
+            "Metro Ceramic": "Khodeear Enterprise Llp",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "29,41,301"
+          },
+          {
+            "29.": "32.",
+            "Metro Ceramic": "Krishnam Enterprise Llp",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "29,41,301"
+          },
+          {
+            "29.": "33.",
+            "Metro Ceramic": "Pankaj Jawaharlal Razdan",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "29,41,301"
+          },
+          {
+            "29.": "34.",
+            "Metro Ceramic": "Meet Narendrabhai Mehta",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "29,26,204"
+          },
+          {
+            "29.": "35.",
+            "Metro Ceramic": "Wear Steels Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "28,28,077"
+          },
+          {
+            "29.": "36.",
+            "Metro Ceramic": "Trifecta Venture Debt Fund- Iii",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "25,06,020"
+          },
+          {
+            "29.": "37.",
+            "Metro Ceramic": "Sumeet Kanwar",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "23,57,570"
+          },
+          {
+            "29.": "38.",
+            "Metro Ceramic": "Sera Investments & Finance India Limited",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "23,55,054"
+          },
+          {
+            "29.": "39.",
+            "Metro Ceramic": "Hardikbhai Rajeshbhai Likhiya",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "23,07,248"
+          },
+          {
+            "29.": "40.",
+            "Metro Ceramic": "Dharmayug Investments Limited",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "22,16,670"
+          },
+          {
+            "29.": "41.",
+            "Metro Ceramic": "Alteria Capital India Fund I",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "21,56,283"
+          },
+          {
+            "29.": "42.",
+            "Metro Ceramic": "Stride Ventures Debt Fund Ii",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "21,43,703"
+          },
+          {
+            "29.": "43.",
+            "Metro Ceramic": "Dineshbhai Muljibhai Patel",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "21,13,510"
+          },
+          {
+            "29.": "44.",
+            "Metro Ceramic": "Kavadiya Lalitbhai Ramji",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "20,90,865"
+          },
+          {
+            "29.": "45.",
+            "Metro Ceramic": "Kavadiya Nevil Shankerbhai",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "20,30,479"
+          },
+          {
+            "29.": "46.",
+            "Metro Ceramic": "Jitendra Vadilal Khandol",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "19,49,964"
+          },
+          {
+            "29.": "47.",
+            "Metro Ceramic": "Karan Kirtikumar Sanghvi",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "19,42,417"
+          },
+          {
+            "29.": "48.",
+            "Metro Ceramic": "Savan Pravinbhai Patel .",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "18,39,257"
+          },
+          {
+            "29.": "49.",
+            "Metro Ceramic": "Duro Shox Pvt Ltd",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "17,68,806"
+          },
+          {
+            "29.": "50.",
+            "Metro Ceramic": "Dhruv Agarwala",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "17,61,258"
+          },
+          {
+            "29.": "51.",
+            "Metro Ceramic": "Spidr Logistics Limited",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "17,61,258"
+          },
+          {
+            "29.": "52.",
+            "Metro Ceramic": "Nitaben Rajeshbhai Koradiya",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "17,26,033"
+          },
+          {
+            "29.": "53.",
+            "Metro Ceramic": "Vimal Ghanshyambhai Langhanoda",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "16,45,518"
+          },
+          {
+            "29.": "54.",
+            "Metro Ceramic": "Kavadiya Mehul Ambaram",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "16,30,422"
+          },
+          {
+            "29.": "55.",
+            "Metro Ceramic": "Ketan Mohanlal Kakrecha",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "15,59,972"
+          },
+          {
+            "29.": "56.",
+            "Metro Ceramic": "Poojaben Pankajbhai Dalsaniya",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "13,98,942"
+          },
+          {
+            "29.": "57.",
+            "Metro Ceramic": "Innoven Capital India Fund",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "13,15,912"
+          },
+          {
+            "29.": "58.",
+            "Metro Ceramic": "Verity Information Solutions Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "12,95,783"
+          },
+          {
+            "29.": "59.",
+            "Metro Ceramic": "Sandip A Naraniya",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "12,93,267"
+          },
+          {
+            "29.": "60.",
+            "Metro Ceramic": "Ramakrishnan Ramamurthi",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "12,80,686"
+          },
+          {
+            "29.": "61.",
+            "Metro Ceramic": "Sarita Devi Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "12,80,686"
+          },
+          {
+            "29.": "62.",
+            "Metro Ceramic": "Ragi Global Llp",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "12,58,043"
+          },
+          {
+            "29.": "63.",
+            "Metro Ceramic": "Viral Chunilal Ghodasara",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "12,32,882"
+          },
+          {
+            "29.": "64.",
+            "Metro Ceramic": "Eudora Ventures Llp",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "11,80,043"
+          },
+          {
+            "29.": "65.",
+            "Metro Ceramic": "Geoffrey Bihari Nagpal",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "11,80,043"
+          },
+          {
+            "29.": "66.",
+            "Metro Ceramic": "Kangaro Industries Limited",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "11,80,043"
+          },
+          {
+            "29.": "67.",
+            "Metro Ceramic": "Kavadiya Amrut Jayantibhai",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "11,80,043"
+          },
+          {
+            "29.": "68.",
+            "Metro Ceramic": "Premratan Exports Llp",
+            "Non-Promoter": "Non-Promoter",
+            "30,41,944": "11,80,043"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "table_index": 0,
+        "row_count": 36,
+        "rows": [
+          {
+            "69.": "70.",
+            "Mr Mohit Dalal": "Stride Ventures India Fund",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "11,54,882"
+          },
+          {
+            "69.": "71.",
+            "Mr Mohit Dalal": "Innoven Capital India Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "11,49,687"
+          },
+          {
+            "69.": "72.",
+            "Mr Mohit Dalal": "Kavadiya Dixit Shankarbhai",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "11,07,077"
+          },
+          {
+            "69.": "73.",
+            "Mr Mohit Dalal": "Ramji Arjan Adroja",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "10,91,981"
+          },
+          {
+            "69.": "74.",
+            "Mr Mohit Dalal": "Samit Kapoor",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "10,64,303"
+          },
+          {
+            "69.": "75.",
+            "Mr Mohit Dalal": "Harshad Rasiklal Sheth",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "10,31,594"
+          },
+          {
+            "69.": "76.",
+            "Mr Mohit Dalal": "Svv Sq Limited Liability Partnership",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "10,01,401"
+          },
+          {
+            "69.": "77.",
+            "Mr Mohit Dalal": "Gk91 Global Pvt Ltd",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "9,20,888"
+          },
+          {
+            "69.": "78.",
+            "Mr Mohit Dalal": "Naraniya Bharatbhai Manjibhai",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,95,726"
+          },
+          {
+            "69.": "79.",
+            "Mr Mohit Dalal": "Sigma Polychem Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,83,145"
+          },
+          {
+            "69.": "80.",
+            "Mr Mohit Dalal": "Ravi Chhaganlal Bhimani",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,65,533"
+          },
+          {
+            "69.": "81.",
+            "Mr Mohit Dalal": "Padaliya Falguniben Hiteshbhai",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,63,017"
+          },
+          {
+            "69.": "82.",
+            "Mr Mohit Dalal": "Ritaben Dilipbhai Adroja",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,63,017"
+          },
+          {
+            "69.": "83.",
+            "Mr Mohit Dalal": "Alteria Capital Fund Ii - Scheme I",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,32,826"
+          },
+          {
+            "69.": "84.",
+            "Mr Mohit Dalal": "Kavadiya Divyaben Lalitbhai",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,22,759"
+          },
+          {
+            "69.": "85.",
+            "Mr Mohit Dalal": "Bhavin Natvarlal Bhila",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,17,728"
+          },
+          {
+            "69.": "86.",
+            "Mr Mohit Dalal": "Dilip Ratilal Adroja",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,15,211"
+          },
+          {
+            "69.": "87.",
+            "Mr Mohit Dalal": "Maheshbhai Manjibhai Naraniya",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "8,00,115"
+          },
+          {
+            "69.": "88.",
+            "Mr Mohit Dalal": "Ranjanben Talakshi Vora",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "7,79,986"
+          },
+          {
+            "69.": "89.",
+            "Mr Mohit Dalal": "Shailesh Soni",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "7,79,986"
+          },
+          {
+            "69.": "90.",
+            "Mr Mohit Dalal": "Tushar Pravin Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "7,54,828"
+          },
+          {
+            "69.": "91.",
+            "Mr Mohit Dalal": "Gami Rameshbhai Savjibhai",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "7,49,793"
+          },
+          {
+            "69.": "92.",
+            "Mr Mohit Dalal": "Ishwarbhai Parshotambhai Naraniya",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "7,49,793"
+          },
+          {
+            "69.": "93.",
+            "Mr Mohit Dalal": "Parth Nareshbhai Delivala",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "7,49,793"
+          },
+          {
+            "69.": "94.",
+            "Mr Mohit Dalal": "Narbherambhai Parshotambhai Naraniya",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "7,32,180"
+          },
+          {
+            "69.": "95.",
+            "Mr Mohit Dalal": "Jayshreeben Rameshbhai Gami",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "6,66,762"
+          },
+          {
+            "69.": "96.",
+            "Mr Mohit Dalal": "Manah Family Corpus Llp",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "6,41,601"
+          },
+          {
+            "69.": "97.",
+            "Mr Mohit Dalal": "Bandish Jayesh Jasani",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "6,29,022"
+          },
+          {
+            "69.": "98.",
+            "Mr Mohit Dalal": "Phlox Properties & Assets Llp",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "6,29,021"
+          },
+          {
+            "69.": "99.",
+            "Mr Mohit Dalal": "Obul Lakshmi Nandan Reddy",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "5,91,280"
+          },
+          {
+            "69.": "100.",
+            "Mr Mohit Dalal": "Jvi Ad vance Technical Llp",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "5,88,764"
+          },
+          {
+            "69.": "101.",
+            "Mr Mohit Dalal": "Loney Antony",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "5,88,764"
+          },
+          {
+            "69.": "102.",
+            "Mr Mohit Dalal": "Mr M anjeet Singh",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "5,88,764"
+          },
+          {
+            "69.": "103.",
+            "Mr Mohit Dalal": "Mr Ra kesh Kumar",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "5,88,764"
+          },
+          {
+            "69.": "104.",
+            "Mr Mohit Dalal": "Rashe sh Manharbhai Bhansali",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "5,88,764"
+          },
+          {
+            "69.": "105.",
+            "Mr Mohit Dalal": "Sapna Vig",
+            "Non-Promoter": "Non-Promoter",
+            "11,77,527": "5,88,764"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 34,
+        "rows": [
+          {
+            "106.": "107.",
+            "Sri Ha rsha Majety": "Vr Sik ka Consulting Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "5,88,764"
+          },
+          {
+            "106.": "108.",
+            "Sri Ha rsha Majety": "Rajesh Mannalal Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "5,83,732"
+          },
+          {
+            "106.": "109.",
+            "Sri Ha rsha Majety": "Panka jbhai M Padaliya",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "5,35,926"
+          },
+          {
+            "106.": "110.",
+            "Sri Ha rsha Majety": "Vadag ama Udaybhai Hasmukhray",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "5,23,346"
+          },
+          {
+            "106.": "111.",
+            "Sri Ha rsha Majety": "Chitra vati Advisory Services Llp",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "5,10,766"
+          },
+          {
+            "106.": "112.",
+            "Sri Ha rsha Majety": "Sanjay bhai Amarshibhai Naraniya",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "5,05,733"
+          },
+          {
+            "106.": "113.",
+            "Sri Ha rsha Majety": "Bhima ni Amitkumar Kanjibhai",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "5,03,217"
+          },
+          {
+            "106.": "114.",
+            "Sri Ha rsha Majety": "Uni G rowth Fund",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "5,03,217"
+          },
+          {
+            "106.": "115.",
+            "Sri Ha rsha Majety": "Vipin Vishvanath Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "5,03,217"
+          },
+          {
+            "106.": "116.",
+            "Sri Ha rsha Majety": "Kesarb en Vishanji Nagda",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,93,153"
+          },
+          {
+            "106.": "117.",
+            "Sri Ha rsha Majety": "Harish Pravinchandra Shah",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,73,024"
+          },
+          {
+            "106.": "118.",
+            "Sri Ha rsha Majety": "Kabir Viren Ahuja",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,73,024"
+          },
+          {
+            "106.": "119.",
+            "Sri Ha rsha Majety": "Nitesh bhai Vinodray Bhuva",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,73,024"
+          },
+          {
+            "106.": "120.",
+            "Sri Ha rsha Majety": "Ritesh Satish Kumar Rathi",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,73,024"
+          },
+          {
+            "106.": "121.",
+            "Sri Ha rsha Majety": "Vipul Kantilal Ghodasara",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,73,024"
+          },
+          {
+            "106.": "122.",
+            "Sri Ha rsha Majety": "Bhuva Sanjay Harilal",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,60,444"
+          },
+          {
+            "106.": "123.",
+            "Sri Ha rsha Majety": "Jks Inf rastructure Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,60,444"
+          },
+          {
+            "106.": "124.",
+            "Sri Ha rsha Majety": "Sweta Hirenkumar Manvar",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,57,927"
+          },
+          {
+            "106.": "125.",
+            "Sri Ha rsha Majety": "Kavad iya Narmadaben Jayantilal",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,52,895"
+          },
+          {
+            "106.": "126.",
+            "Sri Ha rsha Majety": "Harjiv anbhai Damjibhai Bhadja",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,47,863"
+          },
+          {
+            "106.": "127.",
+            "Sri Ha rsha Majety": "Panka jkumar Jasmatbhai Dalsaniya",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,47,863"
+          },
+          {
+            "106.": "128.",
+            "Sri Ha rsha Majety": "Chand rikaben A Kavadia",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,35,283"
+          },
+          {
+            "106.": "129.",
+            "Sri Ha rsha Majety": "Gami Pravinaben M",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,32,767"
+          },
+          {
+            "106.": "130.",
+            "Sri Ha rsha Majety": "Mitab en Koradia",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,17,670"
+          },
+          {
+            "106.": "131.",
+            "Sri Ha rsha Majety": "Ramn iklal Kantilal Ghodasara",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,15,154"
+          },
+          {
+            "106.": "132.",
+            "Sri Ha rsha Majety": "Muke shbhai Harjivanbhai Bhadja",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "4,02,574"
+          },
+          {
+            "106.": "133.",
+            "Sri Ha rsha Majety": "Naren drakumar Chhaganlal Patel",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "3,92,510"
+          },
+          {
+            "106.": "134.",
+            "Sri Ha rsha Majety": "Priti C hetanbhai Kothari .",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "3,84,961"
+          },
+          {
+            "106.": "135.",
+            "Sri Ha rsha Majety": "Ratila l Adroja",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "3,82,445"
+          },
+          {
+            "106.": "136.",
+            "Sri Ha rsha Majety": "Dines h Kantilal Ghodasara",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "3,74,897"
+          },
+          {
+            "106.": "137.",
+            "Sri Ha rsha Majety": "Kapilb hai Harjivanbhai Bhadja",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "3,74,897"
+          },
+          {
+            "106.": "138.",
+            "Sri Ha rsha Majety": "Ketan Sundarjibhai Maijadiya",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "3,59,800"
+          },
+          {
+            "106.": "139.",
+            "Sri Ha rsha Majety": "Manji bhai Ambabhai Naraniya",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "3,57,284"
+          },
+          {
+            "106.": "140.",
+            "Sri Ha rsha Majety": "Paresh Jaswantrai Mehta",
+            "Non-Promoter": "Non-Promoter",
+            "5,88,764": "3,52,252"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 0,
+        "row_count": 30,
+        "rows": [
+          {
+            "141.": "142.",
+            "Deepa k Mittal": "Ushab en Dhirajlal Kanani",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "3,37,156"
+          },
+          {
+            "141.": "143.",
+            "Deepa k Mittal": "Alteria Capital Fund Iii - Scheme A",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "3,29,607"
+          },
+          {
+            "141.": "144.",
+            "Deepa k Mittal": "Ashish Nanu Gupta",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "3,27,091"
+          },
+          {
+            "141.": "145.",
+            "Deepa k Mittal": "Nilesh Nanu Gupta",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "3,27,091"
+          },
+          {
+            "141.": "146.",
+            "Deepa k Mittal": "Rohit Bajaj",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "3,11,995"
+          },
+          {
+            "141.": "147.",
+            "Deepa k Mittal": "Fenil H asmukhbhai Bapodariya",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "3,09,479"
+          },
+          {
+            "141.": "148.",
+            "Deepa k Mittal": "Ghans hyambhai Pitambarbhai Motaka",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,89,350"
+          },
+          {
+            "141.": "149.",
+            "Deepa k Mittal": "Ornet Intermediates Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,89,350"
+          },
+          {
+            "141.": "150.",
+            "Deepa k Mittal": "Viral H imatbhai Matholiya",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,89,350"
+          },
+          {
+            "141.": "151.",
+            "Deepa k Mittal": "Shilpa ben Kapilbhai Bhadja",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,86,834"
+          },
+          {
+            "141.": "152.",
+            "Deepa k Mittal": "Gudal iya Vallbhbhai Dungarbhai",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,84,318"
+          },
+          {
+            "141.": "153.",
+            "Deepa k Mittal": "Devan sh Ajit Vajani .",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,81,803"
+          },
+          {
+            "141.": "154.",
+            "Deepa k Mittal": "Hirenk umar Bipinbhai Aghara",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,81,802"
+          },
+          {
+            "141.": "155.",
+            "Deepa k Mittal": "Naren drabhai Dhanjibhai Hulani",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,79,286"
+          },
+          {
+            "141.": "156.",
+            "Deepa k Mittal": "Riddh i Julian Fultariya",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,71,737"
+          },
+          {
+            "141.": "157.",
+            "Deepa k Mittal": "Piyush Premjibhai Aghara",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,59,157"
+          },
+          {
+            "141.": "158.",
+            "Deepa k Mittal": "Cheta n Navinchandra Patel",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,56,641"
+          },
+          {
+            "141.": "159.",
+            "Deepa k Mittal": "Anand Vijay Sankeshwar",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,51,609"
+          },
+          {
+            "141.": "160.",
+            "Deepa k Mittal": "Gover dhan Ventures Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,51,609"
+          },
+          {
+            "141.": "161.",
+            "Deepa k Mittal": "Nares h Saraaf",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,51,609"
+          },
+          {
+            "141.": "162.",
+            "Deepa k Mittal": "Shivku mar Bhikhalal Bhikhalal Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,51,609"
+          },
+          {
+            "141.": "163.",
+            "Deepa k Mittal": "Shekh ar Ratilalbhai Adroja",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,46,577"
+          },
+          {
+            "141.": "164.",
+            "Deepa k Mittal": "Radhi ka Merchant Ambani",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "2,33,996"
+          },
+          {
+            "141.": "165.",
+            "Deepa k Mittal": "Rama Krishna Patel",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "1,40,901"
+          },
+          {
+            "141.": "166.",
+            "Deepa k Mittal": "Drash ti Divya Mehta",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "1,25,805"
+          },
+          {
+            "141.": "167.",
+            "Deepa k Mittal": "Akbar Mulla",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "95,612"
+          },
+          {
+            "141.": "168.",
+            "Deepa k Mittal": "Chand gude Sandip Shivaji",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "80,515"
+          },
+          {
+            "141.": "169.",
+            "Deepa k Mittal": "Malte sh Gopalkrishnarao Jalihal",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "62,903"
+          },
+          {
+            "141.": "170.",
+            "Deepa k Mittal": "Hrishi kesh Chandrakant Shilimkar",
+            "Non-Promoter": "Non-Promoter",
+            "3,44,704": "45,290"
+          },
+          {
+            "141.": "",
+            "Deepa k Mittal": "Total",
+            "Non-Promoter": "",
+            "3,44,704": "39,79,00,759"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table_index": 0,
+        "row_count": 38,
+        "rows": [
+          {
+            "2.": "3.",
+            "EIF IV COINVEST PCC": "Prashant Kumar Kaushal",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "4,40,315"
+          },
+          {
+            "2.": "4.",
+            "EIF IV COINVEST PCC": "Dhameliya Vishal Thakarshibhai",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "3,97,542"
+          },
+          {
+            "2.": "5.",
+            "EIF IV COINVEST PCC": "Balagangireddy K",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,94,382"
+          },
+          {
+            "2.": "6.",
+            "EIF IV COINVEST PCC": "Vardhman Appliances Limited",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,71,737"
+          },
+          {
+            "2.": "7.",
+            "EIF IV COINVEST PCC": "Bachulal Hakamichand Rathod",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,64,189"
+          },
+          {
+            "2.": "8.",
+            "EIF IV COINVEST PCC": "Aarya Enterprises",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,49,093"
+          },
+          {
+            "2.": "9.",
+            "EIF IV COINVEST PCC": "Pmc Project",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,46,577"
+          },
+          {
+            "2.": "10.",
+            "EIF IV COINVEST PCC": "Dhameliya Vivekbhai Labhubhai",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,44,060"
+          },
+          {
+            "2.": "11.",
+            "EIF IV COINVEST PCC": "Aelite Logistics & Marketing Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,39,028"
+          },
+          {
+            "2.": "12.",
+            "EIF IV COINVEST PCC": "Ashok Kumar Pansari .",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,39,028"
+          },
+          {
+            "2.": "13.",
+            "EIF IV COINVEST PCC": "Asian Supply Chain Solutions Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,39,028"
+          },
+          {
+            "2.": "14.",
+            "EIF IV COINVEST PCC": "Chetanya Baid",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,39,028"
+          },
+          {
+            "2.": "15.",
+            "EIF IV COINVEST PCC": "Prakash T Thakkar Huf .",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,39,028"
+          },
+          {
+            "2.": "16.",
+            "EIF IV COINVEST PCC": "Pushpadevi Budhmal Dugar",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,39,028"
+          },
+          {
+            "2.": "17.",
+            "EIF IV COINVEST PCC": "Sandeep Lodha Huf .",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,39,028"
+          },
+          {
+            "2.": "18.",
+            "EIF IV COINVEST PCC": "Surender Kumar Verma",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,39,028"
+          },
+          {
+            "2.": "19.",
+            "EIF IV COINVEST PCC": "Swyom India Alpha Fund .",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,39,028"
+          },
+          {
+            "2.": "20.",
+            "EIF IV COINVEST PCC": "Ankush Sachdeva",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,36,512"
+          },
+          {
+            "2.": "21.",
+            "EIF IV COINVEST PCC": "Phani Kishan Addepalli",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,36,512"
+          },
+          {
+            "2.": "22.",
+            "EIF IV COINVEST PCC": "Sanjeev Kumar",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,36,512"
+          },
+          {
+            "2.": "23.",
+            "EIF IV COINVEST PCC": "Sanjiv Hari Navangul",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,36,512"
+          },
+          {
+            "2.": "24.",
+            "EIF IV COINVEST PCC": "Kadillac Chemicals Pvt Ltd",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,33,996"
+          },
+          {
+            "2.": "25.",
+            "EIF IV COINVEST PCC": "Amit Prakash Sharma",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,31,480"
+          },
+          {
+            "2.": "26.",
+            "EIF IV COINVEST PCC": "Kishan Rameshbhai Panchotiya",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,28,964"
+          },
+          {
+            "2.": "27.",
+            "EIF IV COINVEST PCC": "Shilpa Shetty Kundra",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,23,932"
+          },
+          {
+            "2.": "28.",
+            "EIF IV COINVEST PCC": "Atulbhai Laxmikant Shah",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,18,900"
+          },
+          {
+            "2.": "29.",
+            "EIF IV COINVEST PCC": "Hardikkumar Kantilal Sanghvi",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,16,384"
+          },
+          {
+            "2.": "30.",
+            "EIF IV COINVEST PCC": "Kiran Velgibhai Mehta",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,16,384"
+          },
+          {
+            "2.": "31.",
+            "EIF IV COINVEST PCC": "Khushbu Ashish Gupta",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,13,867"
+          },
+          {
+            "2.": "32.",
+            "EIF IV COINVEST PCC": "Ritu Nilesh Gupta",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,13,867"
+          },
+          {
+            "2.": "33.",
+            "EIF IV COINVEST PCC": "Kavadiya Ambarambhai Ramjibhai",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,01,287"
+          },
+          {
+            "2.": "34.",
+            "EIF IV COINVEST PCC": "Narendrakumar Mansukhlal Mehta",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "2,01,287"
+          },
+          {
+            "2.": "35.",
+            "EIF IV COINVEST PCC": "Chandrika Mulchand Mota",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "1,96,255"
+          },
+          {
+            "2.": "36.",
+            "EIF IV COINVEST PCC": "Kenin Kumar Jayantilal Jain",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "1,96,255"
+          },
+          {
+            "2.": "37.",
+            "EIF IV COINVEST PCC": "Nikhil Avnish Shah Huf",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "1,96,255"
+          },
+          {
+            "2.": "38.",
+            "EIF IV COINVEST PCC": "Shailendra Shrimal .",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "1,93,739"
+          },
+          {
+            "2.": "39.",
+            "EIF IV COINVEST PCC": "Amudala Sai Likhith",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "1,88,707"
+          },
+          {
+            "2.": "40.",
+            "EIF IV COINVEST PCC": "Bipinchandra Prabhulal Patel",
+            "Non-Promoter": "Non-Promoter",
+            "2,49,89,731": "1,83,675"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "table_index": 0,
+        "row_count": 37,
+        "rows": [
+          {
+            "41.": "42.",
+            "Detroja Rajnikant Parsotam": "Anand Ghanshyambhai Koradiya",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,81,158"
+          },
+          {
+            "41.": "43.",
+            "Detroja Rajnikant Parsotam": "Alpesh Narbherambhai Patel",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,78,642"
+          },
+          {
+            "41.": "44.",
+            "Detroja Rajnikant Parsotam": "Gami Madhuben B",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,73,610"
+          },
+          {
+            "41.": "45.",
+            "Detroja Rajnikant Parsotam": "Gudiya Devi",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,71,094"
+          },
+          {
+            "41.": "46.",
+            "Detroja Rajnikant Parsotam": "Jagruti Dinesh Ghodasara",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,71,094"
+          },
+          {
+            "41.": "47.",
+            "Detroja Rajnikant Parsotam": "Ranawat Divyaraj Dalwant",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,71,094"
+          },
+          {
+            "41.": "48.",
+            "Detroja Rajnikant Parsotam": "Sanjay Ramachandrasa Niranjan",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,68,578"
+          },
+          {
+            "41.": "49.",
+            "Detroja Rajnikant Parsotam": "Maulik Ambaram Bhalodiya",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,61,030"
+          },
+          {
+            "41.": "50.",
+            "Detroja Rajnikant Parsotam": "Incipience Dealers Llp",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,61,030"
+          },
+          {
+            "41.": "51.",
+            "Detroja Rajnikant Parsotam": "Rajesh Ramchandra Parwal",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,61,030"
+          },
+          {
+            "41.": "52.",
+            "Detroja Rajnikant Parsotam": "Cisb Services Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,55,998"
+          },
+          {
+            "41.": "53.",
+            "Detroja Rajnikant Parsotam": "Kalpeshbhai Jerajbhai Rankja",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,55,998"
+          },
+          {
+            "41.": "54.",
+            "Detroja Rajnikant Parsotam": "Mitesh Bharatkumar Pavani",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,55,998"
+          },
+          {
+            "41.": "55.",
+            "Detroja Rajnikant Parsotam": "Dharmistha Jayeshkumar Koradiya",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,48,449"
+          },
+          {
+            "41.": "56.",
+            "Detroja Rajnikant Parsotam": "Kalola Alpesh Jayantilal",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,48,449"
+          },
+          {
+            "41.": "57.",
+            "Detroja Rajnikant Parsotam": "Krishna Sheet Processors Pvt Ltd",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,48,449"
+          },
+          {
+            "41.": "58.",
+            "Detroja Rajnikant Parsotam": "Ritu Ravibhai Koradiya",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,48,449"
+          },
+          {
+            "41.": "59.",
+            "Detroja Rajnikant Parsotam": "Eon Infotech Ltd",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,43,417"
+          },
+          {
+            "41.": "60.",
+            "Detroja Rajnikant Parsotam": "Kaushikkumar Jayantilal Padsumbiya",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,43,417"
+          },
+          {
+            "41.": "61.",
+            "Detroja Rajnikant Parsotam": "Ronch Polymers Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,43,417"
+          },
+          {
+            "41.": "62.",
+            "Detroja Rajnikant Parsotam": "Mangalam Products",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,35,869"
+          },
+          {
+            "41.": "63.",
+            "Detroja Rajnikant Parsotam": "R P Interior Project Pvt Ltd",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,35,869"
+          },
+          {
+            "41.": "64.",
+            "Detroja Rajnikant Parsotam": "Rcube Infracomm",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,35,869"
+          },
+          {
+            "41.": "65.",
+            "Detroja Rajnikant Parsotam": "Basil Sebastian Ver",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,30,837"
+          },
+          {
+            "41.": "66.",
+            "Detroja Rajnikant Parsotam": "Chetan Dattatraya Sasane",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,30,837"
+          },
+          {
+            "41.": "67.",
+            "Detroja Rajnikant Parsotam": "Wonder Electricals Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,30,837"
+          },
+          {
+            "41.": "68.",
+            "Detroja Rajnikant Parsotam": "Dhara Ramesh Gandhi",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,28,321"
+          },
+          {
+            "41.": "69.",
+            "Detroja Rajnikant Parsotam": "Mahima Jayesh Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,25,805"
+          },
+          {
+            "41.": "70.",
+            "Detroja Rajnikant Parsotam": "Pooja Vipin Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,25,805"
+          },
+          {
+            "41.": "71.",
+            "Detroja Rajnikant Parsotam": "Premlata Vishvanath Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,25,805"
+          },
+          {
+            "41.": "72.",
+            "Detroja Rajnikant Parsotam": "Shubham Sanjay Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,25,805"
+          },
+          {
+            "41.": "73.",
+            "Detroja Rajnikant Parsotam": "Vansh Pankaj Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,25,805"
+          },
+          {
+            "41.": "74.",
+            "Detroja Rajnikant Parsotam": "Riyazuddin Shaikh",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,20,772"
+          },
+          {
+            "41.": "75.",
+            "Detroja Rajnikant Parsotam": "Sanjay Tyagi",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,18,256"
+          },
+          {
+            "41.": "76.",
+            "Detroja Rajnikant Parsotam": "Subhash Hakmichand Rathod",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,15,740"
+          },
+          {
+            "41.": "77.",
+            "Detroja Rajnikant Parsotam": "Shailsuta Logistics Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,05,676"
+          },
+          {
+            "41.": "78.",
+            "Detroja Rajnikant Parsotam": "Alwyn Dsouza",
+            "Non-Promoter": "Non-Promoter",
+            "1,83,675": "1,03,160"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "table_index": 0,
+        "row_count": 32,
+        "rows": [
+          {
+            "79.": "80.",
+            "Kaushik Bhupatbhai Chavda": "Manish Kumar Begani",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "1,03,160"
+          },
+          {
+            "79.": "81.",
+            "Kaushik Bhupatbhai Chavda": "Anant Pradeep Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "95,612"
+          },
+          {
+            "79.": "82.",
+            "Kaushik Bhupatbhai Chavda": "Gautam Motilal Dugar",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "95,612"
+          },
+          {
+            "79.": "83.",
+            "Kaushik Bhupatbhai Chavda": "Kalyanjibhai Ambarambhai Kasundra",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "95,612"
+          },
+          {
+            "79.": "84.",
+            "Kaushik Bhupatbhai Chavda": "Test Yantra Software Solutions (India) Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "95,612"
+          },
+          {
+            "79.": "85.",
+            "Kaushik Bhupatbhai Chavda": "Tulika Appliances Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "95,612"
+          },
+          {
+            "79.": "86.",
+            "Kaushik Bhupatbhai Chavda": "V V Narewadikar",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "90,580"
+          },
+          {
+            "79.": "87.",
+            "Kaushik Bhupatbhai Chavda": "Ediga Phaneendra",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "90,579"
+          },
+          {
+            "79.": "88.",
+            "Kaushik Bhupatbhai Chavda": "Maijadiya Dineshbhai Laljibhai",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "90,579"
+          },
+          {
+            "79.": "89.",
+            "Kaushik Bhupatbhai Chavda": "Maijadiya Sundarjibhai Laljibhai",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "90,579"
+          },
+          {
+            "79.": "90.",
+            "Kaushik Bhupatbhai Chavda": "Maijadiya Vanda Ben Ketanbhai",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "90,579"
+          },
+          {
+            "79.": "91.",
+            "Kaushik Bhupatbhai Chavda": "Patel Kishorbhai Amarsibhai",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "90,579"
+          },
+          {
+            "79.": "92.",
+            "Kaushik Bhupatbhai Chavda": "Amarish Devrajbhai Sadhariya",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "88,063"
+          },
+          {
+            "79.": "93.",
+            "Kaushik Bhupatbhai Chavda": "Bhimani Meeraben Ravibhai",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "88,063"
+          },
+          {
+            "79.": "94.",
+            "Kaushik Bhupatbhai Chavda": "Girish Pahilajrai Rupani",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "88,063"
+          },
+          {
+            "79.": "95.",
+            "Kaushik Bhupatbhai Chavda": "Jyoti Dean Pingault",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "88,063"
+          },
+          {
+            "79.": "96.",
+            "Kaushik Bhupatbhai Chavda": "Anand Chandulal Dhokiya",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "85,547"
+          },
+          {
+            "79.": "97.",
+            "Kaushik Bhupatbhai Chavda": "Chetan V Trambadiya",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "85,547"
+          },
+          {
+            "79.": "98.",
+            "Kaushik Bhupatbhai Chavda": "Kansagara Manmohan Ratilal",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "85,547"
+          },
+          {
+            "79.": "99.",
+            "Kaushik Bhupatbhai Chavda": "Nitin Sambhaji Bhapkar",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "85,547"
+          },
+          {
+            "79.": "100.",
+            "Kaushik Bhupatbhai Chavda": "Sumit Rameshbhai Vara",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "85,547"
+          },
+          {
+            "79.": "101.",
+            "Kaushik Bhupatbhai Chavda": "Jayesh P Sapariya",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "83,031"
+          },
+          {
+            "79.": "102.",
+            "Kaushik Bhupatbhai Chavda": "Kamle shbhai Narshibhai Hulani",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "75,483"
+          },
+          {
+            "79.": "103.",
+            "Kaushik Bhupatbhai Chavda": "Gopi V oruganti",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "72,967"
+          },
+          {
+            "79.": "104.",
+            "Kaushik Bhupatbhai Chavda": "Rajen dra Vashrambhai Rupala",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "72,967"
+          },
+          {
+            "79.": "105.",
+            "Kaushik Bhupatbhai Chavda": "Rawal wasia Textile Industries Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "72,967"
+          },
+          {
+            "79.": "106.",
+            "Kaushik Bhupatbhai Chavda": "Grade Electricals Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "67,935"
+          },
+          {
+            "79.": "107.",
+            "Kaushik Bhupatbhai Chavda": "Maka dia Nileshkumar Ratilal",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "67,935"
+          },
+          {
+            "79.": "108.",
+            "Kaushik Bhupatbhai Chavda": "Babu Ram Chouhan",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "65,419"
+          },
+          {
+            "79.": "109.",
+            "Kaushik Bhupatbhai Chavda": "M R J Chemicals Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "65,419"
+          },
+          {
+            "79.": "110.",
+            "Kaushik Bhupatbhai Chavda": "Damc o Solutions Private Limited",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "62,903"
+          },
+          {
+            "79.": "111.",
+            "Kaushik Bhupatbhai Chavda": "Madh ur Dilip Chaudhari",
+            "Non-Promoter": "Non-Promoter",
+            "1,03,160": "62,903"
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "table_index": 0,
+        "row_count": 42,
+        "rows": [
+          {
+            "112.": "113.",
+            "Parth Narendrabhai Patel": "Deep Singh",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "60,386"
+          },
+          {
+            "112.": "114.",
+            "Parth Narendrabhai Patel": "Rama bhai P Khunti",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "60,386"
+          },
+          {
+            "112.": "115.",
+            "Parth Narendrabhai Patel": "Sivaku mar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "57,870"
+          },
+          {
+            "112.": "116.",
+            "Parth Narendrabhai Patel": "Jalela Jaysukhbhai M",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "55,354"
+          },
+          {
+            "112.": "117.",
+            "Parth Narendrabhai Patel": "Mithu n Prafull Vadgave",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "55,354"
+          },
+          {
+            "112.": "118.",
+            "Parth Narendrabhai Patel": "Bakhs hish Singh Supplier",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "50,322"
+          },
+          {
+            "112.": "119.",
+            "Parth Narendrabhai Patel": "Jitend ra Nagda",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "47,806"
+          },
+          {
+            "112.": "120.",
+            "Parth Narendrabhai Patel": "Leena Kiran Nisar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "47,806"
+          },
+          {
+            "112.": "121.",
+            "Parth Narendrabhai Patel": "Niket Nilesh Shah",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "47,806"
+          },
+          {
+            "112.": "122.",
+            "Parth Narendrabhai Patel": "Param jeet Singh",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "47,806"
+          },
+          {
+            "112.": "123.",
+            "Parth Narendrabhai Patel": "Vishes h Dhirendra Sangoi",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "47,806"
+          },
+          {
+            "112.": "124.",
+            "Parth Narendrabhai Patel": "Adroja Maan Dilipbhai",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "45,290"
+          },
+          {
+            "112.": "125.",
+            "Parth Narendrabhai Patel": "Alpa S unil Chheda",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "45,290"
+          },
+          {
+            "112.": "126.",
+            "Parth Narendrabhai Patel": "Monik a Bipin Shah",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "45,290"
+          },
+          {
+            "112.": "127.",
+            "Parth Narendrabhai Patel": "Manzo or E Ilahi Nasabi",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "42,774"
+          },
+          {
+            "112.": "128.",
+            "Parth Narendrabhai Patel": "Vadga ma Himay Vipulbhai",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "42,774"
+          },
+          {
+            "112.": "129.",
+            "Parth Narendrabhai Patel": "Zoheb abbas M Dosani",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "42,774"
+          },
+          {
+            "112.": "130.",
+            "Parth Narendrabhai Patel": "Sanjay Jain",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "40,258"
+          },
+          {
+            "112.": "131.",
+            "Parth Narendrabhai Patel": "Achar ya Meena Pankajkumar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "37,742"
+          },
+          {
+            "112.": "132.",
+            "Parth Narendrabhai Patel": "Anand Suresh Watve",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "37,742"
+          },
+          {
+            "112.": "133.",
+            "Parth Narendrabhai Patel": "Mahe sh M Kendule",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "37,742"
+          },
+          {
+            "112.": "134.",
+            "Parth Narendrabhai Patel": "Saheb rao Santram Sonavane",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "37,742"
+          },
+          {
+            "112.": "135.",
+            "Parth Narendrabhai Patel": "Shubh ankar Niranjan Deshkar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "37,742"
+          },
+          {
+            "112.": "136.",
+            "Parth Narendrabhai Patel": "Ansh J ayesh Nisar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "32,710"
+          },
+          {
+            "112.": "137.",
+            "Parth Narendrabhai Patel": "Kasi R ajkumar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "32,710"
+          },
+          {
+            "112.": "138.",
+            "Parth Narendrabhai Patel": "Aerra m Ashok Babu",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "30,193"
+          },
+          {
+            "112.": "139.",
+            "Parth Narendrabhai Patel": "Shank aralingappa Ningappa Savannavar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "30,193"
+          },
+          {
+            "112.": "140.",
+            "Parth Narendrabhai Patel": "Shree Saikrupa Stone Crusher",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "30,193"
+          },
+          {
+            "112.": "141.",
+            "Parth Narendrabhai Patel": "Ganes h Babasaheb Deshmukh",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "25,161"
+          },
+          {
+            "112.": "142.",
+            "Parth Narendrabhai Patel": "Kabita Pramod Swain",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "25,161"
+          },
+          {
+            "112.": "143.",
+            "Parth Narendrabhai Patel": "Mahe sh Arun Shirode",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "25,161"
+          },
+          {
+            "112.": "144.",
+            "Parth Narendrabhai Patel": "Sachin Savannavar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "25,161"
+          },
+          {
+            "112.": "145.",
+            "Parth Narendrabhai Patel": "Santo sh Dhondu Mene",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "25,161"
+          },
+          {
+            "112.": "146.",
+            "Parth Narendrabhai Patel": "Hitesh bhai N Nadpara",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "22,645"
+          },
+          {
+            "112.": "147.",
+            "Parth Narendrabhai Patel": "Itch M edia Llp",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "22,645"
+          },
+          {
+            "112.": "148.",
+            "Parth Narendrabhai Patel": "Nilesh Ramesh Sarode",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "22,645"
+          },
+          {
+            "112.": "149.",
+            "Parth Narendrabhai Patel": "Sanjay bhai Dalsukhbhai Sabava . .",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "22,645"
+          },
+          {
+            "112.": "150.",
+            "Parth Narendrabhai Patel": "Amit G ulab Pawar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "20,129"
+          },
+          {
+            "112.": "151.",
+            "Parth Narendrabhai Patel": "Krishn a Ramchandra Fonde",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "20,129"
+          },
+          {
+            "112.": "152.",
+            "Parth Narendrabhai Patel": "Ghosh Sumita Sujitkumar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "17,613"
+          },
+          {
+            "112.": "153.",
+            "Parth Narendrabhai Patel": "Jasmin e Jayesh Nisar",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "17,613"
+          },
+          {
+            "112.": "154.",
+            "Parth Narendrabhai Patel": "Mehu l H Vadgama",
+            "Non-Promoter": "Non-Promoter",
+            "62,903": "17,613"
+          }
+        ]
+      },
+      {
+        "page": 13,
+        "table_index": 0,
+        "row_count": 23,
+        "rows": [
+          {
+            "155.": "156.",
+            "Subha m Chemicals Private Limited": "Anup Chidambaram Achariya",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "15,097"
+          },
+          {
+            "155.": "157.",
+            "Subha m Chemicals Private Limited": "Arun N aik Chandra",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "15,097"
+          },
+          {
+            "155.": "158.",
+            "Subha m Chemicals Private Limited": "Binal M itesh Gandhi",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "15,097"
+          },
+          {
+            "155.": "159.",
+            "Subha m Chemicals Private Limited": "Dharm esh Nathalal Janva",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "15,097"
+          },
+          {
+            "155.": "160.",
+            "Subha m Chemicals Private Limited": "Divyan gkumar Devajibhai Patel",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "15,097"
+          },
+          {
+            "155.": "161.",
+            "Subha m Chemicals Private Limited": "Krisha n Unni Menon",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "15,097"
+          },
+          {
+            "155.": "162.",
+            "Subha m Chemicals Private Limited": "Rakes hkumar Rameshbhai Aghera",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "15,097"
+          },
+          {
+            "155.": "163.",
+            "Subha m Chemicals Private Limited": "Rani D angi",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "15,097"
+          },
+          {
+            "155.": "164.",
+            "Subha m Chemicals Private Limited": "Fatep ara Manishkumar Avasharbhai",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "12,581"
+          },
+          {
+            "155.": "165.",
+            "Subha m Chemicals Private Limited": "Fatep ra Pareshbhai Avasarbhai",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "12,581"
+          },
+          {
+            "155.": "166.",
+            "Subha m Chemicals Private Limited": "Nitin S hivaji Gaikwad",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "12,581"
+          },
+          {
+            "155.": "167.",
+            "Subha m Chemicals Private Limited": "Vinay Kumar Reddy Pasula",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "12,581"
+          },
+          {
+            "155.": "168.",
+            "Subha m Chemicals Private Limited": "Darsh an Deepakbhai Pala",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "10,065"
+          },
+          {
+            "155.": "169.",
+            "Subha m Chemicals Private Limited": "Girish Shanbhag",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "10,065"
+          },
+          {
+            "155.": "170.",
+            "Subha m Chemicals Private Limited": "Ravibh ai Madhavjibhai Bhut",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "5,033"
+          },
+          {
+            "155.": "171.",
+            "Subha m Chemicals Private Limited": "Vipin Mungia",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "5,033"
+          },
+          {
+            "155.": "172.",
+            "Subha m Chemicals Private Limited": "Anand Prakash",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "2,517"
+          },
+          {
+            "155.": "173.",
+            "Subha m Chemicals Private Limited": "Anil A ntony Thattil",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "2,517"
+          },
+          {
+            "155.": "174.",
+            "Subha m Chemicals Private Limited": "Gunva nt Keshavlal Panchal",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "2,517"
+          },
+          {
+            "155.": "175.",
+            "Subha m Chemicals Private Limited": "Pritku mar Ashokbhai Patel",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "2,517"
+          },
+          {
+            "155.": "176.",
+            "Subha m Chemicals Private Limited": "Asha R akesh Agrawal",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "1,88,707"
+          },
+          {
+            "155.": "177.",
+            "Subha m Chemicals Private Limited": "Nadim Akram Khan",
+            "Non-Promoter": "Non-Promoter",
+            "17,613": "30,193"
+          },
+          {
+            "155.": "",
+            "Subha m Chemicals Private Limited": "Total",
+            "Non-Promoter": "",
+            "17,613": "7,90,42,813"
+          }
+        ]
+      },
+      {
+        "page": 15,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "col_1": "",
+            "Sr.": "No.",
+            "col_3": "",
+            "Particulars": "",
+            "Details": ""
+          },
+          {
+            "col_1": "1",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Name of the target entity, details in brief such as size, turnover etc.",
+            "Details": "Hella Infra Market Limited (“HIML”), CIN U46632MH2016PLC283737 Revenue from operations (consolidated, audited) for FY 2025-26: ₹19,838.99 crore Net worth (consolidated, attributable to owners of the parent) as on March 31, 2026: ₹7,004.14 crore"
+          },
+          {
+            "col_1": "2",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Name of the acquirer and relationship with the listed entity",
+            "Details": "Shalimar Paints Limited, the listed entity itself"
+          },
+          {
+            "col_1": "3",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Whether the acquisition would fall within related party transaction(s) and whether the promoter / promoter group / group companies have any interest in the entity being acquired? If yes, nature of interest and details thereof and whether the same is done at “arm’s length”",
+            "Details": "HIML is a promoter of the Company and holds 32.61% of its pre-allotment paid-up equity share capital. Mr. Souvik Sengupta and Mr. Aaditya Sharda, directors of the Company, are promoters and directors of HIML. Members of the promoter group of the Company are shareholders of HIML and are among the allottees. The HIML securities were acquired as consideration for a preferential issue of the Company’s securities under Chapter V of the ICDR Regulations, approved by the shareholders of the Company by special resolution on September 11, 2026. In terms of Regulation 23(5) of the Listing Regulations, the approval requirements for related party transactions do not apply to the issue of specified securities on a preferential basis in compliance with the ICDR Regulations. The transaction is at arm’s length. The swap ratio is based on the valuation report of Saksham Valuer Private Limited, registered valuer, dated August 12, 2026, and the issue price of the Company’s shares is not less than the minimum price under the ICDR Regulations."
+          },
+          {
+            "col_1": "4",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Industry to which the entity being acquired belongs",
+            "Details": "Construction materials: manufacture and distribution of building materials, including ready- mix concrete, aggregates, AAC blocks, tiles, plywood and allied products."
+          }
+        ]
+      },
+      {
+        "page": 16,
+        "table_index": 0,
+        "row_count": 7,
+        "rows": [
+          {
+            "col_1": "",
+            "Sr.": "No.",
+            "col_3": "",
+            "Particulars": "",
+            "Details": ""
+          },
+          {
+            "col_1": "5",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Objects and impact of acquisition (including but not limited to, disclosure of reasons for acquisition of target entity, if its business is outside the main line of business of the listed entity)",
+            "Details": "The acquisition is the first step in bringing the businesses of HIML and the Company onto one integrated construction-materials platform, ahead of the proposed amalgamation of HIML with the Company under a scheme of amalgamation (proposed appointed date: April 1, 2027), subject to approvals. It extends the Company from paints into the wider construction-materials business, which is complementary to its existing business. With effect from December 17, 2026, the Company has control over the composition of the Board of Directors of HIML, and HIML has become a subsidiary of the Company within the meaning of Section 2(87) of the Companies Act, 2013. HIML will be consolidated in the Company’s financial statements from that date."
+          },
+          {
+            "col_1": "6",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Brief details of any governmental or regulatory approvals required for the acquisition",
+            "Details": "In-principle approvals of NSE and BSE under Regulation 28(1) of the Listing Regulations, received on December 3, 2026 Approval of the shareholders of the Company by special resolution on September 11, 2026"
+          },
+          {
+            "col_1": "7",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Indicative time period for completion of the acquisition",
+            "Details": "Completed on December 17, 2026"
+          },
+          {
+            "col_1": "8",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Consideration - whether cash consideration or share swap or any other form and details of the same",
+            "Details": "Share swap. Consideration was discharged by the allotment of 39,79,00,759 equity shares and 7,90,42,813 CCPS of the Company, on a preferential basis, as set out in the covering letter and Annexure 1."
+          },
+          {
+            "col_1": "9",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Cost of acquisition and / or the price at which the shares are acquired",
+            "Details": "HIML securities valued at ₹267 per HIML equity share and ₹2,13,867 per HIML CCPS (each HIML CCPS converting into 801 HIML equity shares) Issue price of the Company’s equity shares and CCPS: ₹85 each Aggregate cost of acquisition: ₹4,054.02 crore"
+          },
+          {
+            "col_1": "10",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Percentage of shareholding / control acquired and / or number of shares acquired",
+            "Details": "5,67,857 equity shares and 1,88,849 CCPS of HIML 15.71% of its share capital on a fully diluted basis Control over the composition of the Board of Directors of HIML; HIML is a subsidiary of the Company with effect from December 17, 2026"
+          }
+        ]
+      },
+      {
+        "page": 18,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "col_1": "",
+            "Sr.": "No.",
+            "col_3": "",
+            "Particulars": "",
+            "Details": ""
+          },
+          {
+            "col_1": "1",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Name(s) of parties with whom the agreement is entered",
+            "Details": "Hella Infra Market Limited (“HIML”) and the Company. Agreement dated December 17, 2026."
+          },
+          {
+            "col_1": "2",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Purpose of entering into the agreement",
+            "Details": "To record the right of the Company to nominate a majority of the directors on the Board of Directors of HIML on completion of the share swap, as a result of which HIML has become a subsidiary of the Company."
+          },
+          {
+            "col_1": "3",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Shareholding, if any, in the entity with whom the agreement is executed",
+            "Details": "The Company holds 5,67,857 equity shares and 1,88,849 CCPS of HIML, being 15.71% of its share capital on a fully diluted basis. HIML holds 4,42,42,921 equity shares of the Company, being 8.29% of its post-allotment paid-up equity share capital."
+          },
+          {
+            "col_1": "4",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Significant terms of the agreement (in brief) special rights like right to appoint directors, first right to share subscription in case of issuance of shares, right to restrict any change in capital structure etc.",
+            "Details": "Right to appoint directors: the Company may nominate a majority (more than one-half) of the total number of directors of HIML, , and may remove and replace its nominees. HIML is to appoint a nominee within 7 days of nomination, subject to eligibility under the Companies Act, 2013, and to maintain the Company’s majority if the size of its Board is increased. The agreement grants no right of first subscription and no right to restrict any change in the capital structure of either party. Governing law: India. Disputes: arbitration by a sole arbitrator, seated at Mumbai."
+          },
+          {
+            "col_1": "5",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Whether the said parties are related to promoter / promoter group / group companies in any manner. If yes, nature of relationship",
+            "Details": "Yes. HIML is a promoter of the Company. Mr. Souvik Sengupta and Mr. Aaditya Sharda, directors of the Company, are promoters and directors of HIML."
+          }
+        ]
+      },
+      {
+        "page": 19,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "col_1": "",
+            "Sr.": "No.",
+            "col_3": "",
+            "Particulars": "",
+            "Details": ""
+          },
+          {
+            "col_1": "6",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Whether the transaction would fall within related party transactions? If yes, whether the same is done at “arm’s length”",
+            "Details": "Yes. HIML is a related party of the Company. The agreement has been approved by the Audit Committee of the Company at its meeting held on December 17, 2026, in accordance with Regulation 23 of the SEBI Listing Regulations. The agreement involves no consideration and no transfer of resources between the parties, and has been entered into in connection with the share swap approved by the shareholders of the Company by special resolution on September 11, 2026. As no consideration is payable under the agreement, the question of arm’s length pricing does not arise."
+          },
+          {
+            "col_1": "7",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "In case of issuance of shares to the parties, details of issue price, class of shares issued",
+            "Details": "Not applicable. No shares are issued to HIML under the agreement."
+          },
+          {
+            "col_1": "8",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Any other disclosures related to such agreements, viz., details of nominee on the board of directors of the listed entity, potential conflict of interest arising out of such agreements, etc.",
+            "Details": "The agreement confers no right on HIML to nominate any director on the Board of the Company. Mr. Souvik Sengupta and Mr. Aaditya Sharda, being directors of both the Company and HIML, are interested in the agreement to that extent."
+          },
+          {
+            "col_1": "9",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "In case of termination or amendment of agreement, listed entity shall disclose additional details",
+            "Details": "Not applicable"
+          }
+        ]
+      },
+      {
+        "page": 20,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "col_1": "",
+            "Sr.": "No.",
+            "col_3": "",
+            "Particulars": "",
+            "Details": ""
+          },
+          {
+            "col_1": "1",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Reason for change viz. appointment, re-appointment, resignation, removal, death or otherwise",
+            "Details": "Resignation, in view of the corporate restructuring of the group, including the acquisition of securities of Hella Infra Market Limited through the share swap, Hella Infra Market Limited becoming a subsidiary of the Company and its proposed amalgamation with the Company, and the resulting realignment of finance roles across the combined group. Mr. Sangwar has confirmed that there is no other material reason for his resignation. He will continue to be part of the group."
+          },
+          {
+            "col_1": "2",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Date of appointment / re- appointment / cessation (as applicable) and term of appointment / re-appointment",
+            "Details": "Cessation with effect from the close of business hours on December 17, 2026"
+          },
+          {
+            "col_1": "3",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Brief profile (in case of appointment)",
+            "Details": "Not applicable"
+          },
+          {
+            "col_1": "4",
+            "Sr.": "",
+            "col_3": "",
+            "Particulars": "Disclosure of relationships between directors (in case of appointment of a director)",
+            "Details": "Not applicable"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "1fa7e327-10af-428a-a378-c7dc6992fa73",
     "SCRIP_CD": 509874,
     "XML_NAME": "ANN_509874_1FA7E327-10AF-428A-A378-C7DC6992FA73",
@@ -31534,147 +33981,5 @@
       "currency_unit": "₹ in Lakhs"
     },
     "financial_tables": []
-  },
-  {
-    "NEWSID": "13d86b65-11dc-4356-91c0-e668f678688f",
-    "SCRIP_CD": 542216,
-    "XML_NAME": "ANN_542216_13D86B65-11DC-4356-91C0-E668F678688F",
-    "NEWSSUB": "Dalmia Bharat Ltd - 542216 - Announcement under Regulation 30 (LODR)-Daily Buy Back of equity shares",
-    "DT_TM": "2026-12-17T18:25:19.71",
-    "NEWS_DT": "2026-12-17T18:25:19.71",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "4c2efb9a-31e4-4425-94e8-295d20d5f601.pdf",
-    "MORE": "",
-    "HEADLINE": "Please find attached Daily Buyback Report.",
-    "CATEGORYNAME": " Corp Action",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/dalmia-bharat-ltd/dalbharat/542216/",
-    "SLONGNAME": "Dalmia Bharat Ltd",
-    "AGENDA_ID": 117,
-    "TotalPageCnt": 10,
-    "News_submission_dt": "2026-12-17T18:25:19",
-    "DissemDT": "2026-12-17T18:25:19.71",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 318752,
-    "SUBCATNAME": "Daily Buy Back of equity shares",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 1,
-        "table_index": 0,
-        "row_count": 7,
-        "rows": [
-          {
-            "Name of the Broker": "",
-            "Number of Equity Shares Bought Back on 17/12/2026": "",
-            "col_3": "BSE",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "NSE",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "MSEI",
-            "col_10": "",
-            "Total shares bought back (A)": "",
-            "Average Price of Acquisition (Rs.)*": ""
-          },
-          {
-            "Name of the Broker": "Axis Capital Limited",
-            "Number of Equity Shares Bought Back on 17/12/2026": "12,000",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "59,000",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "NA",
-            "col_9": "",
-            "col_10": "",
-            "Total shares bought back (A)": "71,000",
-            "Average Price of Acquisition (Rs.)*": "1342.4047"
-          },
-          {
-            "Name of the Broker": "Cumulative Equity Shares bought as on Yesterday (B)",
-            "Number of Equity Shares Bought Back on 17/12/2026": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "",
-            "Total shares bought back (A)": "",
-            "Average Price of Acquisition (Rs.)*": "7,67,500"
-          },
-          {
-            "Name of the Broker": "Less: Quantity Closed Out Today (C)",
-            "Number of Equity Shares Bought Back on 17/12/2026": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "",
-            "Total shares bought back (A)": "",
-            "Average Price of Acquisition (Rs.)*": "Nil"
-          },
-          {
-            "Name of the Broker": "Quantity Closed Out as on Yesterday (D)",
-            "Number of Equity Shares Bought Back on 17/12/2026": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "",
-            "Total shares bought back (A)": "",
-            "Average Price of Acquisition (Rs.)*": "Nil"
-          },
-          {
-            "Name of the Broker": "Total Quantity Closed Out (C+D=E)",
-            "Number of Equity Shares Bought Back on 17/12/2026": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "",
-            "Total shares bought back (A)": "",
-            "Average Price of Acquisition (Rs.)*": "Nil"
-          },
-          {
-            "Name of the Broker": "Total Equity Shares bought back as on 17/12/2026 [(A) + (B) – (E)]",
-            "Number of Equity Shares Bought Back on 17/12/2026": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": "",
-            "col_10": "",
-            "Total shares bought back (A)": "",
-            "Average Price of Acquisition (Rs.)*": "8,38,500"
-          }
-        ]
-      }
-    ]
   }
 ]
