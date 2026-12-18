@@ -1,5 +1,84 @@
 [
   {
+    "NEWSID": "cb39e469-8e71-422b-8099-f588f605581b",
+    "SCRIP_CD": 544823,
+    "XML_NAME": "ANN_544823_CB39E469-8E71-422B-8099-F588F605581B",
+    "NEWSSUB": "Devson Catalyst Ltd - 544823 - Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+    "DT_TM": "2026-12-18T08:52:36.23",
+    "NEWS_DT": "2026-12-18T08:52:36.23",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "8e0c69a3-72cd-430c-99a2-022fa490a80d.pdf",
+    "MORE": "",
+    "HEADLINE": "Press release",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/devson-catalyst-ltd/devson/544823/",
+    "SLONGNAME": "Devson Catalyst Ltd",
+    "AGENDA_ID": 35,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-18T08:52:36",
+    "DissemDT": "2026-12-18T08:52:36.23",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 560545,
+    "SUBCATNAME": "Press Release / Media Release",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- On 18 Dec 2026, Devson Catalyst Ltd announced it has received two purchase orders from Tata",
+    "key_metrics": {
+      "revenue": "55.78 crore",
+      "net_profit": "12.52 crore",
+      "operating_profit": "16.76 crore",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "7de90a8b-40d3-4478-a2b4-83cb3901d182",
+    "SCRIP_CD": 500674,
+    "XML_NAME": "ANN_500674_7DE90A8B-40D3-4478-A2B4-83CB3901D182",
+    "NEWSSUB": "Sanofi India Ltd - 500674 - Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "DT_TM": "2026-12-18T08:37:32.64",
+    "NEWS_DT": "2026-12-18T08:37:32.64",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "6cb648e7-2425-49b3-990f-5090863a5554.pdf",
+    "MORE": "",
+    "HEADLINE": "Kindly refer the attachment",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/sanofi-india-ltd/sanofi/500674/",
+    "SLONGNAME": "Sanofi India Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-18T08:37:32",
+    "DissemDT": "2026-12-18T08:37:32.64",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 160242,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "total_equity": "14.29"
+    },
+    "financial_tables": []
+  },
+  {
     "NEWSID": "034d7a2f-c192-4475-a70c-4cecfba86c7f",
     "SCRIP_CD": 545070,
     "XML_NAME": "ANN_545070_034D7A2F-C192-4475-A70C-4CECFBA86C7F",
@@ -44055,380 +44134,5 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
-  },
-  {
-    "NEWSID": "3d2a04c1-9829-4326-9b9e-df2a23c714f8",
-    "SCRIP_CD": 543374,
-    "XML_NAME": "ANN_543374_3D2A04C1-9829-4326-9B9E-DF2A23C714F8",
-    "NEWSSUB": "Aditya Birla Sun Life AMC Ltd - 543374 - Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-    "DT_TM": "2026-12-17T19:11:16.113",
-    "NEWS_DT": "2026-12-17T19:11:16.113",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "93dd0d3e-dda0-4ded-9c2b-2f1779f8ee22.pdf",
-    "MORE": "",
-    "HEADLINE": "Allotment of 6,864 Equity Shares pursuant to Employee Stock Option Scheme of the Company.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/aditya-birla-sun-life-amc-ltd/abslamc/543374/",
-    "SLONGNAME": "Aditya Birla Sun Life AMC Ltd",
-    "AGENDA_ID": 115,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-17T19:11:16",
-    "DissemDT": "2026-12-17T19:11:16.113",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 357099,
-    "SUBCATNAME": "Allotment of ESOP / ESPS",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "face_value": "5"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "f3bf9c77-fad0-4119-ba99-cce14b0cae09",
-    "SCRIP_CD": 543594,
-    "XML_NAME": "ANN_543594_F3BF9C77-FAD0-4119-BA99-CCE14B0CAE09",
-    "NEWSSUB": "Dipna Pharmachem Ltd - 543594 - Integrated Filing (Finance) For The Quarter And Half Year Ended On 30Th September, 2026",
-    "DT_TM": "2026-12-17T19:10:47.997",
-    "NEWS_DT": "2026-12-17T19:10:47.997",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "20bae7b6-aee4-4cc9-acd5-c1b961680aa5.pdf",
-    "MORE": "",
-    "HEADLINE": "Integrated Filing (Finance) for the Quarter and Half year ended on 30th September, 2026",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/dipna-pharmachem-ltd/dpl/543594/",
-    "SLONGNAME": "Dipna Pharmachem Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 11,
-    "News_submission_dt": "2026-12-17T19:10:47",
-    "DissemDT": "2026-12-17T19:10:48",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 2229773,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "3119.00",
-      "total_assets": "21965.03",
-      "total_equity": "6310.29",
-      "total_debt": "1213.47",
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": [
-      {
-        "page": 2,
-        "table_index": 0,
-        "row_count": 20,
-        "rows": [
-          {
-            "DIPNA PHARMACHEM LIMITED": "CIN : L24100GJ2011PLC066400",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "Email Id :-dharachem99@yahoo.in",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "STATEMENT OF UNAUDITED STANDALONE FINANCIAL RESULTS FOR THE THREE MONTHS AND HALF YEAR ENDED ON 30TH SEPTEMBER, 2026",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "(Amount Rs. in Lakhs)",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "Sr. No",
-            "col_2": "Particulars",
-            "col_3": "Quarter ended",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "Half Year Ended",
-            "col_7": "",
-            "col_8": "Year ended"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "Sept 30, 2026",
-            "col_4": "June 30, 2026",
-            "col_5": "Sept 30, 202S",
-            "col_6": "Sept 30, 2026",
-            "col_7": "Sept 30, 2025",
-            "col_8": "March 31, 2026"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "(Unaudited)",
-            "col_4": "(Unaudited)",
-            "col_5": "(Unaudited)",
-            "col_6": "(Unaudited)",
-            "col_7": "(Unaudited)",
-            "col_8": "(Audited)"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "1 2 3 4 5 6 7 8 9",
-            "col_2": "Income Revenue from operations a. Sale of Products and Services b. Other operating income Other Income Total Income Expenses a. Purchase of stock-in-trade b. Changes in inventories of finished goods, work-in- progress and stock-in-trade c. Employee benefits expense d. Finance costs e. Depreciation and amortization expense f. Other expenses g. Power and Fuel Total Expenses Profit before Exceptional items and tax (1-2) Exceptional items Profit before tax (3-4) Tax expense a. Current Tax b. Deferred Tax Total Tax Expense Net profit/( Loss) for the period (5-6) Other Comprehensive income Item that will not be reclassified to profit or loss (net of tax) Total Comprehensive income (after taxes) (7+8)",
-            "col_3": "2,395.46 723.54",
-            "col_4": "2,033.03 346.03",
-            "col_5": "5,504.08 -",
-            "col_6": "4,428.49 1,069.57",
-            "col_7": "7,232.83 121.29",
-            "col_8": "12,908.33 2.54"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "3,119.00",
-            "col_4": "2,379.06",
-            "col_5": "5,504.08",
-            "col_6": "5,498.06",
-            "col_7": "7,354.12",
-            "col_8": "12,910.87"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "2,397.60 (97.27) 6.86 35.98 0.41 717.98 2.93",
-            "col_4": "1,890.28 7.63 8.80 30.54 0.41 387.37 1.61",
-            "col_5": "5,066.32 (250.07) 12.49 84.14 0.54 512.86 2.30",
-            "col_6": "4,287.88 (89.64) 15.66 66.52 0.82 1,105.35 4.54",
-            "col_7": "6,938.34 (705.09) 20.39 99.80 0.54 807.40 2.07",
-            "col_8": "12,237.20 (1,489.05) 41.12 146.32 1.43 1,614.90 4.47"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "3,064.49",
-            "col_4": "2,326.64",
-            "col_5": "5,428.58",
-            "col_6": "5,391.13",
-            "col_7": "7,163.46",
-            "col_8": "12,556.39"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "54.51 -",
-            "col_4": "52.42",
-            "col_5": "75.50 -",
-            "col_6": "106.93",
-            "col_7": "190.65 -",
-            "col_8": "354.48 -"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "54.51",
-            "col_4": "52.42",
-            "col_5": "75.50",
-            "col_6": "106.93",
-            "col_7": "190.65",
-            "col_8": "354.48"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "14.00 (0.05)",
-            "col_4": "13.00",
-            "col_5": "25.00 (0.02)",
-            "col_6": "27.00 (0.05)",
-            "col_7": "49.57 (0.02)",
-            "col_8": "91.66 (0.37)"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "13.95",
-            "col_4": "13.00",
-            "col_5": "24.98",
-            "col_6": "26.95",
-            "col_7": "49.56",
-            "col_8": "91.29"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "40.56 -",
-            "col_4": "39.42 -",
-            "col_5": "50.52 -",
-            "col_6": "79.98 -",
-            "col_7": "141.10 -",
-            "col_8": "263.19"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "",
-            "col_2": "",
-            "col_3": "40.56",
-            "col_4": "39.42",
-            "col_5": "50.52",
-            "col_6": "79.98",
-            "col_7": "141.10",
-            "col_8": "263.19"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "10 11 12",
-            "col_2": "Paid up equity share capital (Face value of Rs.10/-each) Other equity (Reserves) Earning per equity share a.Basic b.Diluted",
-            "col_3": "2,629.00 1,856.31 0.15 0.15",
-            "col_4": "2,628.92 1,814.00 0.15 0.15",
-            "col_5": "2,404.53 1,585.84 0.21 0.21",
-            "col_6": "2,629.00 1,856.31 0.30 0.30",
-            "col_7": "2,404.53 1,585.84 0.59 0.59",
-            "col_8": "2,628.92 1,774.39 1.00 1.00"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED": "1. Number of Investors complaints received, disposed of and lying unresolved as on 30.09.2026: NIL 2. The above results have been reveiwed by audit committee and approved by the Board of Directors at their meeting held on 17th December, 2026. 3. Previous year figures have been regrouped I reclassified wherever necessary to confirm to the current financial year figures and as per Schedule Ill of the Companies Act, 2013. 4. The Company does not have any subsidiary company. S. Beginning April 1, 2025, the Company has, for the first time adopted IND AS with transition date of April 1, 2024 and accordingly the above audited Financial Results have been prepared in accordance with the Companies (Indian Accounting Standards) Rules, 2015 (IND AS) prescribed under Section 133 of the Companies Act, 2013 read with relevant rules issued there under. 6. As the Company is having only one segment i.e. Chemicals Segment, there are no reportable segment in accordance with the requirement of Accounting Standard (As-17) \"Segment Reporting\" specified under Section 133 of the Companies Act, 2013. 7. There was no adjustment in the profit & loss for first Half yearly (F.Y. 2026-27) under IND AS. W.ACf.j i.:\"\"O~~;,~ ~ ~ ~ * Place : Ahmedabad O'/Q 0\" >), Managing Director Date : 17/ 12/2026 DIN:03167258",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": ""
-          }
-        ]
-      },
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 16,
-        "rows": [
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "Statement of Assets & Liabilities As at Sept 30, 2026",
-            "col_2": "",
-            "col_3": ""
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "(In Lakhs)",
-            "col_2": "",
-            "col_3": ""
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "Particulars",
-            "col_2": "As at 30-09-2026",
-            "col_3": "As at 31-03-2026"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "A. ASSETS Non-Current Assets Property, Plant & Equipment Capital Work-In-Progress Other Intangible Asset Financial Assets : -Trade Receivable -Loans -Deferred Tax Asset (Net) -Other Financial Assets Other Non-Current Asset",
-            "col_2": "(Unaudited) 6.42 - - 3,577.12 5,745.82 0.71 14.43",
-            "col_3": "(Audited) 7.24 - - 2,833.89 5,116.42 0.66 29.64 -"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "",
-            "col_2": "9,344.50",
-            "col_3": "7,987.85"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "Current Asset Inventories Financial Assets : -Investments -Trade Receivables -Cash & Cash Equivalents -Bank Balance other than cash & cash Equivalents -Loans -Balance with revenue authorities Current Tax Assets (Net) Other Current Assets",
-            "col_2": "4,322.18 - 1,763.75 97.51 32.40 - - 6,404.69",
-            "col_3": "4,232.54 - 1,967.17 86.30 32.90 - - 6,256.18"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "",
-            "col_2": "12,620.53",
-            "col_3": "12,575.09"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "TOTAL ASSETS",
-            "col_2": "21,965.03",
-            "col_3": "20,562.94"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "B. EQUITY & LIABILITIES EQUITY Equity Share Capital Other Equity Share warrant money received . TOTAL EQUITY LIABILITIES Nori-Current Liabilities Financial Liabilities -Borrowings -Trade Payables -Other Financial Liabilities Deferred Tax Liabilities (Net) Other Non-Current Liabilities Current Liabilities Financial Liabilities -Borrowings -Trade Payables -Other Financial Liabilities -Current Tax Liabilities (Net) Other Current Liabilities TOTAL LIABILITIES",
-            "col_2": "2,628.93 1,856.36 1,825.00",
-            "col_3": "2,628.93 1,776.38 1,825.00"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "",
-            "col_2": "6,310.29",
-            "col_3": "6,230.31"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "",
-            "col_2": "- 1,213.47 - \" - -",
-            "col_3": "1,010.01 - - - -"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "",
-            "col_2": "1,213.47",
-            "col_3": "1,010.01"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "",
-            "col_2": "50.45 12,132.34 - 144.78 2,113.70",
-            "col_3": "311.09 11,034.27 - 117.78 1,859.48"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "",
-            "col_2": "14,441.27",
-            "col_3": "13,322.62"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": "TOTAL EQUITY & LIABILITIES",
-            "col_2": "21,965.03",
-            "col_3": "20,562.94"
-          },
-          {
-            "DIPNA PHARMACHEM LIMITED CIN : L24100GJ2011PLC066400 A/211, Siddhi Vinayak Complex, Near D.A.V. School, Makarba, Ahmedabad - 380 055 Email Id :-dharachem99@yahoo.in": ".. - l~~AC~l~ l~nf ~ 1{f- ...::; Place : Ahmedabad Managing Director Date: 17/12/2026 ~ 'A'Y . DIN:03167258",
-            "col_2": "",
-            "col_3": ""
-          }
-        ]
-      }
-    ]
   }
 ]
