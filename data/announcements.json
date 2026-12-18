@@ -1,5 +1,69 @@
 [
   {
+    "NEWSID": "1f23bf04-aff0-41fc-ab41-472d64d9f1c1",
+    "SCRIP_CD": 532395,
+    "XML_NAME": "ANN_532395_1F23BF04-AFF0-41FC-AB41-472D64D9F1C1",
+    "NEWSSUB": "Axiscades Technologies Ltd - 532395 - Disclosure Under Regulation 30 Of The SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 - Issuance Of Corporate Guarantee On Behalf Of Subsidiary Company",
+    "DT_TM": "2026-12-19T00:37:51.2",
+    "NEWS_DT": "2026-12-19T00:37:51.2",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "776fb260-0f33-4e6e-bdca-d9a94d2de287.pdf",
+    "MORE": "",
+    "HEADLINE": "Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/axiscades-technologies-ltd/axiscades/532395/",
+    "SLONGNAME": "Axiscades Technologies Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-19T00:37:51",
+    "DissemDT": "2026-12-19T00:37:51.2",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 373995,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Date & Guarantee Amount:** On 19 December 2026, Axiscades Technologies Ltd disclosed that it has issued a corporate guarantee on behalf of its subsidiary, Mistral Solutions Private Limited, to SKL Robotics USA Inc. for a maximum aggregate amount of **USD 900,000**.  \n\n- **Financial Impact:** The guarantee is capped at USD 900,000 and will only result in an outflow for Axiscades if Mistral defaults on its delivery and refund obligations; **no immediate financial impact** is expected for the listed entity.",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 4,
+        "rows": [
+          {
+            "Sl. No": "1",
+            "Particulars": "Name of party for which such guarantees or indemnity or surety was given",
+            "Details": "On behalf of: Mistral Solutions Private Limited (subsidiary of the Company). In favour of: SKL Robotics USA Inc, Delaware, USA (“Customer”)."
+          },
+          {
+            "Sl. No": "2",
+            "Particulars": "Whether the promoter/ promoter group/ group companies have any interest in this transaction? If yes, nature of interest and details thereof and whether the same is done at “arm’s length”",
+            "Details": "The promoters/promoter group do not have any interest in this transaction. The transaction is being undertaken with the Subsidiary of the Company, in the ordinary course of business and on an arm’s length basis."
+          },
+          {
+            "Sl. No": "3",
+            "Particulars": "Brief details of such guarantee or indemnity or becoming a surety viz. brief details of agreement entered (if any) including significant terms and conditions, including amount of guarantee",
+            "Details": "Agreement & Scope: Corporate Guarantee executed pursuant to Clause 8.4 of the Master Sale and Purchase Agreement between Mistral and the customer, solely for Purchase Order. It is strictly a corporate guarantee securing repayment of advance and milestone payments actually received by Mistral prior to delivery. Amount: Capped at an all-inclusive maximum of USD 900,000."
+          },
+          {
+            "Sl. No": "4",
+            "Particulars": "Impact of such guarantees or indemnity or surety on listed entity",
+            "Details": "No immediate financial impact; outflow arises only if Mistral defaults on delivery and refund obligations."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "4f4472e3-6c87-4a93-9026-a57fc451716d",
     "SCRIP_CD": 545069,
     "XML_NAME": "ANN_545069_4F4472E3-6C87-4A93-9026-A57FC451716D",
@@ -11409,42 +11473,6 @@
     "TimeDiff": "00:00:00",
     "Fld_Attachsize": 332464,
     "SUBCATNAME": "Postal Ballot",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "a8978b6b-6bc0-430f-81ed-7caf826560d7",
-    "SCRIP_CD": 545070,
-    "XML_NAME": "ANN_545070_A8978B6B-6BC0-430F-81ED-7CAF826560D7",
-    "NEWSSUB": "Atomberg Technologies Ltd - 545070 - Closure of Trading Window",
-    "DT_TM": "2026-12-18T19:30:12.84",
-    "NEWS_DT": "2026-12-18T19:30:12.84",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "91775853-b68c-4bd7-bc0a-067b7759f462.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation of Closure of Trading window",
-    "CATEGORYNAME": "Insider Trading / SAST",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/atomberg-technologies-ltd/atomberg/545070/",
-    "SLONGNAME": "Atomberg Technologies Ltd",
-    "AGENDA_ID": 66,
-    "TotalPageCnt": 13,
-    "News_submission_dt": "2026-12-18T19:30:12",
-    "DissemDT": "2026-12-18T19:30:12.84",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 534541,
-    "SUBCATNAME": "Closure of Trading Window",
     "BSENEWSID": null,
     "INVESTOR_PRESENTATION": null,
     "RECORDID": null,
