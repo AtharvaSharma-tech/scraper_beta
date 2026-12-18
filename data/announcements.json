@@ -1,5 +1,1490 @@
 [
   {
+    "NEWSID": "784c096d-e875-46b4-8740-190f7853a826",
+    "SCRIP_CD": 532187,
+    "XML_NAME": "ANN_532187_784C096D-E875-46B4-8740-190F7853A826",
+    "NEWSSUB": "Indusind Bank Ltd - 532187 -  Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+    "DT_TM": "2026-12-18T21:17:55.26",
+    "NEWS_DT": "2026-12-18T21:17:55.26",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "e47a023a-666c-42e4-bf63-ee46b43f2884.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find enclosed captioned disclosure.",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/indusind-bank-ltd/indusindbk/532187/",
+    "SLONGNAME": "Indusind Bank Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 14,
+    "News_submission_dt": "2026-12-18T21:17:55",
+    "DissemDT": "2026-12-18T21:17:55.26",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 749637,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Resolution & Outcome:** Shareholders approved the special resolution to appoint **Mrs. Priyanka Sinha (DIN 06379983) as a Non‑Executive Independent Director** of IndusInd Bank Ltd, with the resolution deemed passed on **18 December 2026** (the final date of the remote e‑voting period).  \n\n- **Voting Timeline:** The remote e‑voting for the resolution ran from **9:00 AM on 19 November 2026** to **5:00 PM on 18 December 2026**.  \n\n*The announcement contains no financial figures, performance data, or monetary decisions.*",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 10,
+        "table_index": 0,
+        "row_count": 16,
+        "rows": [
+          {
+            "Resolution Required: (Ordinary/Special)": "Whether promoter/ promoter group are interested in the agenda/resolution?",
+            "col_2": "",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "No",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Category",
+            "col_2": "Mode of Voting",
+            "col_3": "No. of shares held",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "No. of votes polled",
+            "col_5": "% of Votes Polled on outstanding shares",
+            "col_6": "No. of Votes – in favour",
+            "col_7": "No. of Votes – Against",
+            "col_8": "% of Votes in favour on votes polled",
+            "col_9": "% of Votes against on votes polled"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "",
+            "col_3": "[1]",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "[2]",
+            "col_5": "[3]={[2]/[1]}*100",
+            "col_6": "[4]",
+            "col_7": "[5]",
+            "col_8": "[6]={[4]/[2]}*100",
+            "col_9": "[7]={[5]/[2]}*100"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Promoter and Promoter Group",
+            "col_2": "E-Voting",
+            "col_3": "117516010",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "117516010",
+            "col_5": "100.0000",
+            "col_6": "117516010",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Total",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "117516010",
+            "col_5": "100.0000",
+            "col_6": "117516010",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Public Institutions",
+            "col_2": "E-Voting",
+            "col_3": "533004116",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "469479863",
+            "col_5": "88.0818",
+            "col_6": "467898890",
+            "col_7": "1580973",
+            "col_8": "99.6633",
+            "col_9": "0.3367"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Total",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "469479863",
+            "col_5": "88.0818",
+            "col_6": "467898890",
+            "col_7": "1580973",
+            "col_8": "99.6633",
+            "col_9": "0.3367"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Public Non Institutions",
+            "col_2": "E-Voting",
+            "col_3": "128624586",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "14612835",
+            "col_5": "11.3608",
+            "col_6": "14600470",
+            "col_7": "12365",
+            "col_8": "99.9154",
+            "col_9": "0.0846"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Total",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "14612835",
+            "col_5": "11.3608",
+            "col_6": "14600470",
+            "col_7": "12365",
+            "col_8": "99.9154",
+            "col_9": "0.0846"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Total",
+            "col_2": "",
+            "col_3": "779144712",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "601608708",
+            "col_5": "77.2140",
+            "col_6": "600015370",
+            "col_7": "1593338",
+            "col_8": "99.7352",
+            "col_9": "0.2648"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "465966fd-efd5-4237-b150-fde0db880e7b",
+    "SCRIP_CD": 539876,
+    "XML_NAME": "ANN_539876_465966FD-EFD5-4237-B150-FDE0DB880E7B",
+    "NEWSSUB": "Crompton Greaves Consumer Electricals Ltd - 539876 - Intimation Of Orders Passed",
+    "DT_TM": "2026-12-18T21:13:12.613",
+    "NEWS_DT": "2026-12-18T21:13:12.613",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "ca6e2552-13f8-4a75-a1b3-749d78c38b0e.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation of orders passed",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/crompton-greaves-consumer-electricals-ltd/crompton/539876/",
+    "SLONGNAME": "Crompton Greaves Consumer Electricals Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 14,
+    "News_submission_dt": "2026-12-18T21:13:12",
+    "DissemDT": "2026-12-18T21:13:12.613",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 153219,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "d0614b5e-8c9f-457a-aff7-928f6f743bb3",
+    "SCRIP_CD": 532187,
+    "XML_NAME": "ANN_532187_D0614B5E-8C9F-457A-AFF7-928F6F743BB3",
+    "NEWSSUB": "Indusind Bank Ltd - 532187 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
+    "DT_TM": "2026-12-18T21:11:25.54",
+    "NEWS_DT": "2026-12-18T21:11:25.54",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "9e5290bb-c0c4-4262-92ac-ba48bbef9a09.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find enclosed herewith captioned disclosure.",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/indusind-bank-ltd/indusindbk/532187/",
+    "SLONGNAME": "Indusind Bank Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 14,
+    "News_submission_dt": "2026-12-18T21:11:25",
+    "DissemDT": "2026-12-18T21:11:25.54",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 749637,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 10,
+        "table_index": 0,
+        "row_count": 16,
+        "rows": [
+          {
+            "Resolution Required: (Ordinary/Special)": "Whether promoter/ promoter group are interested in the agenda/resolution?",
+            "col_2": "",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "No",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Category",
+            "col_2": "Mode of Voting",
+            "col_3": "No. of shares held",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "No. of votes polled",
+            "col_5": "% of Votes Polled on outstanding shares",
+            "col_6": "No. of Votes – in favour",
+            "col_7": "No. of Votes – Against",
+            "col_8": "% of Votes in favour on votes polled",
+            "col_9": "% of Votes against on votes polled"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "",
+            "col_3": "[1]",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "[2]",
+            "col_5": "[3]={[2]/[1]}*100",
+            "col_6": "[4]",
+            "col_7": "[5]",
+            "col_8": "[6]={[4]/[2]}*100",
+            "col_9": "[7]={[5]/[2]}*100"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Promoter and Promoter Group",
+            "col_2": "E-Voting",
+            "col_3": "117516010",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "117516010",
+            "col_5": "100.0000",
+            "col_6": "117516010",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Total",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "117516010",
+            "col_5": "100.0000",
+            "col_6": "117516010",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Public Institutions",
+            "col_2": "E-Voting",
+            "col_3": "533004116",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "469479863",
+            "col_5": "88.0818",
+            "col_6": "467898890",
+            "col_7": "1580973",
+            "col_8": "99.6633",
+            "col_9": "0.3367"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Total",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "469479863",
+            "col_5": "88.0818",
+            "col_6": "467898890",
+            "col_7": "1580973",
+            "col_8": "99.6633",
+            "col_9": "0.3367"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Public Non Institutions",
+            "col_2": "E-Voting",
+            "col_3": "128624586",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "14612835",
+            "col_5": "11.3608",
+            "col_6": "14600470",
+            "col_7": "12365",
+            "col_8": "99.9154",
+            "col_9": "0.0846"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "",
+            "col_2": "Total",
+            "col_3": "",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "14612835",
+            "col_5": "11.3608",
+            "col_6": "14600470",
+            "col_7": "12365",
+            "col_8": "99.9154",
+            "col_9": "0.0846"
+          },
+          {
+            "Resolution Required: (Ordinary/Special)": "Total",
+            "col_2": "",
+            "col_3": "779144712",
+            "Special Resolution: Appointment of Mrs. Priyanka Sinha (DIN: 06379983) as the Non-Executive Independent Director of the Bank": "601608708",
+            "col_5": "77.2140",
+            "col_6": "600015370",
+            "col_7": "1593338",
+            "col_8": "99.7352",
+            "col_9": "0.2648"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "b8d43ad4-72d7-4014-8404-13ead5f61aec",
+    "SCRIP_CD": 500135,
+    "XML_NAME": "ANN_500135_B8D43AD4-72D7-4014-8404-13EAD5F61AEC",
+    "NEWSSUB": "EPL Ltd - 500135 - Notice Of The Meeting Of Unsecured Creditors Of The Company Scheduled To Be Held On January 18, 2027 At 12:30 P.M., Pursuant To The Order Of The Hon'Ble National Company Law Tribunal, Mumbai Bench ('Hon'Ble NCLT, Mumbai Bench')",
+    "DT_TM": "2026-12-18T21:08:03.59",
+    "NEWS_DT": "2026-12-18T21:08:03.59",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "f11e168d-dee7-40ab-9285-e2eb3e8e56e9.pdf",
+    "MORE": "Intimation with regards to Notice of the Meeting of Unsecured Creditors of the Company, scheduled to be held on January 18, 2027 at 12.30 p.m., pursuant to the order of Hon''ble NCLT, Mumbai Bench, is enclosed herewith.",
+    "HEADLINE": "Intimation with regards to Notice of the Meeting of Unsecured Creditors of the Company, scheduled to be held on January 18, 2027 at 12.30 p.m., pursuant to the order of Hon''ble NCLT, Mumbai ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/epl-ltd/epl/500135/",
+    "SLONGNAME": "EPL Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 14,
+    "News_submission_dt": "2026-12-18T21:08:03",
+    "DissemDT": "2026-12-18T21:08:03.59",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 21216792,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "",
+      "net_profit": "294.9",
+      "operating_profit": "",
+      "total_assets": "6",
+      "total_equity": "6",
+      "total_debt": "",
+      "dividend": "",
+      "face_value": "2",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 12,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "Particulars": "Authorised share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "36,57,50,000 equity shares of INR 2 each",
+            "Amount in INR": "73,15,00,000"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "73,15,00,000"
+          },
+          {
+            "Particulars": "Issued share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "32,09,88,984 equity shares of INR 2 each",
+            "Amount in INR": "64,19,77,968"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "64,19,77,968"
+          },
+          {
+            "Particulars": "Paid-up share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "32,09,31,864 equity shares of INR 2 each",
+            "Amount in INR": "64,18,63,728"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "64,18,63,728"
+          }
+        ]
+      },
+      {
+        "page": 14,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Particulars": "Authorised share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "7,65,00,00,000 equity shares of INR 10 each",
+            "Amount in INR": "76,50,00,00,000"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "76,50,00,00,000"
+          },
+          {
+            "Particulars": "Issued, Subscribed and Paid-Up Share Capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "6,45,90,10,000 equity shares of INR 10 each",
+            "Amount in INR": "64,59,01,00,000"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "64,59,01,00,000"
+          }
+        ]
+      },
+      {
+        "page": 23,
+        "table_index": 2,
+        "row_count": 9,
+        "rows": [
+          {
+            "Particulars": "Authorised share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "38,61,57,50,000 equity shares of INR 2 each",
+            "Amount in INR": "77,23,15,00,000"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "77,23,15,00,000"
+          },
+          {
+            "Particulars": "Issued share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "50,57,16,670 equity shares of INR 2 each",
+            "Amount in INR": "1,01,14,33,340"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "1,01,14,33,340"
+          },
+          {
+            "Particulars": "Paid-up share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "50,56,59,550 equity shares of INR 2 each",
+            "Amount in INR": "1,01,13,19,100"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "1,01,13,19,100"
+          }
+        ]
+      },
+      {
+        "page": 32,
+        "table_index": 0,
+        "row_count": 6,
+        "rows": [
+          {
+            "Particulars": "Authorized share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "7,65,00,00,000 equity shares of INR 10 each",
+            "Amount in INR": "76,50,00,00,000"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "76,50,00,00,000"
+          },
+          {
+            "Particulars": "Issued, subscribed and paid-up share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "1,63,40,10,580 equity shares of INR 10 each",
+            "Amount in INR": "16,34,01,05,800"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "16,34,01,05,800"
+          }
+        ]
+      },
+      {
+        "page": 32,
+        "table_index": 1,
+        "row_count": 6,
+        "rows": [
+          {
+            "Particulars": "Authorized share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "7,65,00,00,000 equity shares of INR 10 each",
+            "Amount in INR": "76,50,00,00,000"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "76,50,00,00,000"
+          },
+          {
+            "Particulars": "Issued, subscribed and paid-up share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "6,45,90,10,000 equity shares of INR 10 each",
+            "Amount in INR": "64,59,01,00,000"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "64,59,01,00,000"
+          }
+        ]
+      },
+      {
+        "page": 33,
+        "table_index": 0,
+        "row_count": 9,
+        "rows": [
+          {
+            "Particulars": "Authorized share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "36,57,50,000 equity shares of INR 2 each",
+            "Amount in INR": "73,15,00,000"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "73,15,00,000"
+          },
+          {
+            "Particulars": "Issued share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "32,03,04,963 equity shares of INR 2 each",
+            "Amount in INR": "64,06,09,926"
+          },
+          {
+            "Particulars": "",
+            "Amount in INR": "64,06,09,926"
+          },
+          {
+            "Particulars": "Paid-up share capital",
+            "Amount in INR": ""
+          },
+          {
+            "Particulars": "32,02,47,843 equity shares of INR 2 each",
+            "Amount in INR": "64,04,95,686"
+          },
+          {
+            "Particulars": "Total",
+            "Amount in INR": "64,04,95,686"
+          }
+        ]
+      },
+      {
+        "page": 122,
+        "table_index": 1,
+        "row_count": 4,
+        "rows": [
+          {
+            "Particulars": "",
+            "As at 30th June, 2026": "No. of Shares",
+            "col_3": "(Rs. in Thousands)"
+          },
+          {
+            "Particulars": "At the beginning of the period",
+            "As at 30th June, 2026": "1,634,010,580",
+            "col_3": "16,340,105.80"
+          },
+          {
+            "Particulars": "Add : Issued during the period",
+            "As at 30th June, 2026": "4,824,999,420",
+            "col_3": "48,249,994.20"
+          },
+          {
+            "Particulars": "Outstanding at the end of the period",
+            "As at 30th June, 2026": "6,459,010,000",
+            "col_3": "64,590,100.00"
+          }
+        ]
+      },
+      {
+        "page": 191,
+        "table_index": 0,
+        "row_count": 37,
+        "rows": [
+          {
+            "Sr. no.": "",
+            "Description": "",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "No. of shares",
+            "col_5": "%"
+          },
+          {
+            "Sr. no.": "2",
+            "Description": "Foreign",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "",
+            "col_5": ""
+          },
+          {
+            "Sr. no.": "a)",
+            "Description": "Individuals (Non-Residents Individuals/Foreign Individuals)",
+            "Name of Shareholder": "-",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "b)",
+            "Description": "Bodies Corporate",
+            "Name of Shareholder": "Epsilon Bidco Pte. Ltd.",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "8,44,79,781",
+            "col_5": "25.97"
+          },
+          {
+            "Sr. no.": "c)",
+            "Description": "Institutions",
+            "Name of Shareholder": "-",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "d)",
+            "Description": "Any Others",
+            "Name of Shareholder": "-",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "Sub Total(A)(2)",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "8,44,79,781",
+            "col_5": "25.97"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "Total Shareholding of Promoter and Promoter Group (A) = (A)(1)+(A)(2)",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "8,44,79,781",
+            "col_5": "25.97"
+          },
+          {
+            "Sr. no.": "(B)",
+            "Description": "Public shareholding",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "",
+            "col_5": ""
+          },
+          {
+            "Sr. no.": "1",
+            "Description": "Institutions",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "",
+            "col_5": ""
+          },
+          {
+            "Sr. no.": "a)",
+            "Description": "Mutual Funds",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "2,23,65,552",
+            "col_5": "6.88"
+          },
+          {
+            "Sr. no.": "b)",
+            "Description": "Financial Institutions / Banks",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "908",
+            "col_5": "0.00"
+          },
+          {
+            "Sr. no.": "c)",
+            "Description": "Central Government/ State Government(s)",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "4",
+            "col_5": "0.00"
+          },
+          {
+            "Sr. no.": "d)",
+            "Description": "Venture Capital Funds",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "e)",
+            "Description": "Insurance Companies",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "65,92,731",
+            "col_5": "2.03"
+          },
+          {
+            "Sr. no.": "f)",
+            "Description": "Foreign Institutional Investors",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "1,600",
+            "col_5": "0.00"
+          },
+          {
+            "Sr. no.": "g)",
+            "Description": "Foreign Venture Capital Investors",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "h)",
+            "Description": "Any Other",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "i)",
+            "Description": "Alternate Investment Funds",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "37,17,712",
+            "col_5": "1.14"
+          },
+          {
+            "Sr. no.": "j)",
+            "Description": "Provident Funds/Pension Funds",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "k)",
+            "Description": "Sovereign Wealth Funds",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "l)",
+            "Description": "NBFC Registered with RBI",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "m)",
+            "Description": "Foreign Portfolio Investors Category I",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "5,06,58,254",
+            "col_5": "15.57"
+          },
+          {
+            "Sr. no.": "n)",
+            "Description": "Foreign Portfolio Investors Category II",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "44,85,490",
+            "col_5": "1.38"
+          },
+          {
+            "Sr. no.": "o)",
+            "Description": "Shareholding by Companies or Bodies Corporate where Central / State Government is a promoter",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "p)",
+            "Description": "Asset Reconstruction Companies",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "q)",
+            "Description": "Foreign Banks",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "4,990",
+            "col_5": "0.00"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "Sub-Total (B)(1)",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "8,78,27,241",
+            "col_5": "27.00"
+          },
+          {
+            "Sr. no.": "2",
+            "Description": "Non-institutions",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "",
+            "col_5": ""
+          },
+          {
+            "Sr. no.": "a)",
+            "Description": "Bodies Corporate",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "49,65,897",
+            "col_5": "1.53"
+          },
+          {
+            "Sr. no.": "b)",
+            "Description": "Individuals",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "",
+            "col_5": ""
+          },
+          {
+            "Sr. no.": "",
+            "Description": "i. Resident Individual shareholders holding nominal share capital up to Rs. 2 lakhs",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "3,22,33,942",
+            "col_5": "9.91"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "ii. Resident Individual shareholders holding nominal share capital in excess of Rs. 2 lakhs",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "95,45,897",
+            "col_5": "2.93"
+          },
+          {
+            "Sr. no.": "c)",
+            "Description": "Any Other",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "",
+            "col_5": ""
+          },
+          {
+            "Sr. no.": "",
+            "Description": "i. Directors and their relatives (excluding independent directors and nominee directors)",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "7,01,986",
+            "col_5": "0.22"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "ii. Key Managerial Personnel",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "30,010",
+            "col_5": "0.01"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "iii. Relatives of promoters (other than ‘immediate relatives’ of promoters disclosed under ‘Promoter and Promoter Group’ category)",
+            "Name of Shareholder": "",
+            "Pre-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          }
+        ]
+      },
+      {
+        "page": 192,
+        "table_index": 1,
+        "row_count": 16,
+        "rows": [
+          {
+            "Sr. no.": "",
+            "Description": "",
+            "Name of Shareholder": "",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "No. of shares",
+            "col_5": "%"
+          },
+          {
+            "Sr. no.": "(A)",
+            "Description": "Shareholding of Promoter and Promoter Group",
+            "Name of Shareholder": "",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "",
+            "col_5": ""
+          },
+          {
+            "Sr. no.": "1",
+            "Description": "Indian",
+            "Name of Shareholder": "-",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "a)",
+            "Description": "Individuals/ Hindu Undivided Family",
+            "Name of Shareholder": "-",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "b)",
+            "Description": "Central Government/ State Government(s)",
+            "Name of Shareholder": "-",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "c)",
+            "Description": "Financial Institutions/ Banks",
+            "Name of Shareholder": "-",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "d)",
+            "Description": "Any Others",
+            "Name of Shareholder": "-",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "Sub Total(A)(1)",
+            "Name of Shareholder": "-",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "2",
+            "Description": "Foreign",
+            "Name of Shareholder": "",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "",
+            "col_5": ""
+          },
+          {
+            "Sr. no.": "a)",
+            "Description": "Individuals (Non-Residents Individuals/Foreign Individuals)",
+            "Name of Shareholder": "",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "b)",
+            "Description": "Bodies Corporate",
+            "Name of Shareholder": "Epsilon Bidco Pte. Ltd.",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "8,44,79,781",
+            "col_5": "16.56"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "",
+            "Name of Shareholder": "Indorama Netherlands B V",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "26,42,21,771",
+            "col_5": "51.80"
+          },
+          {
+            "Sr. no.": "c)",
+            "Description": "Institutions",
+            "Name of Shareholder": "",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "d)",
+            "Description": "Any Others",
+            "Name of Shareholder": "",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "-",
+            "col_5": "-"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "Sub Total(A)(2)",
+            "Name of Shareholder": "",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "34,87,01,552",
+            "col_5": "68.37"
+          },
+          {
+            "Sr. no.": "",
+            "Description": "Total Shareholding of Promoter and Promoter Group (A) = (A)(1)+(A)(2)",
+            "Name of Shareholder": "",
+            "Post-Scheme Shareholding (on a fully diluted basis)": "34,87,01,552",
+            "col_5": "68.37"
+          }
+        ]
+      },
+      {
+        "page": 194,
+        "table_index": 2,
+        "row_count": 3,
+        "rows": [
+          {
+            "Particulars": "Revenue from Operations",
+            "FY 2025-26": "1382.9",
+            "FY 2024-25": "1323.0",
+            "FY 2023-24": "1280.5"
+          },
+          {
+            "Particulars": "Profit after tax",
+            "FY 2025-26": "294.9",
+            "FY 2024-25": "209.9",
+            "FY 2023-24": "176.3"
+          },
+          {
+            "Particulars": "EBITDA",
+            "FY 2025-26": "252.1",
+            "FY 2024-25": "236.6",
+            "FY 2023-24": "247.0"
+          }
+        ]
+      },
+      {
+        "page": 194,
+        "table_index": 3,
+        "row_count": 7,
+        "rows": [
+          {
+            "Particulars": "ASSETS",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Other Non-current Financial assets",
+            "Amount in INR in Crores": "6,450"
+          },
+          {
+            "Particulars": "Trade receivables",
+            "Amount in INR in Crores": "0"
+          },
+          {
+            "Particulars": "Cash and cash equivalents",
+            "Amount in INR in Crores": "15.7"
+          },
+          {
+            "Particulars": "Other financial assets",
+            "Amount in INR in Crores": "0.01"
+          },
+          {
+            "Particulars": "Other current assets",
+            "Amount in INR in Crores": "1.2"
+          },
+          {
+            "Particulars": "Total Assets",
+            "Amount in INR in Crores": "6,467"
+          }
+        ]
+      },
+      {
+        "page": 195,
+        "table_index": 0,
+        "row_count": 7,
+        "rows": [
+          {
+            "Particulars": "LIABILITIES",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Trade Payables",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "a) Total outstanding dues of micro enterprises and small enterprises; and",
+            "Amount in INR in Crores": "0.01"
+          },
+          {
+            "Particulars": "b) Total outstanding dues of creditors other than micro enterprises and small enterprises",
+            "Amount in INR in Crores": "3.52"
+          },
+          {
+            "Particulars": "Other Financial liabilities",
+            "Amount in INR in Crores": "0.25"
+          },
+          {
+            "Particulars": "Other Current liabilities",
+            "Amount in INR in Crores": "0.15"
+          },
+          {
+            "Particulars": "Total Liabilities",
+            "Amount in INR in Crores": "3.93"
+          }
+        ]
+      },
+      {
+        "page": 195,
+        "table_index": 1,
+        "row_count": 38,
+        "rows": [
+          {
+            "Particulars": "ASSETS",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Non-Current Assets",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Property, plant and equipment",
+            "Amount in INR in Crores": "606.4"
+          },
+          {
+            "Particulars": "Right-of-use assets",
+            "Amount in INR in Crores": "95.8"
+          },
+          {
+            "Particulars": "Capital work-in-progress",
+            "Amount in INR in Crores": "31.3"
+          },
+          {
+            "Particulars": "Goodwill*",
+            "Amount in INR in Crores": "101.7"
+          },
+          {
+            "Particulars": "Other intangible assets",
+            "Amount in INR in Crores": "11.7"
+          },
+          {
+            "Particulars": "Non-current Financial Assets",
+            "Amount in INR in Crores": "6910.5"
+          },
+          {
+            "Particulars": "Non-current tax assets (net)",
+            "Amount in INR in Crores": "30.9"
+          },
+          {
+            "Particulars": "Deferred tax assets (net)",
+            "Amount in INR in Crores": "23.0"
+          },
+          {
+            "Particulars": "Other non-current assets",
+            "Amount in INR in Crores": "15.3"
+          },
+          {
+            "Particulars": "Current Assets",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Inventories",
+            "Amount in INR in Crores": "253.9"
+          },
+          {
+            "Particulars": "Financial assets",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Investments",
+            "Amount in INR in Crores": "18.0"
+          },
+          {
+            "Particulars": "Trade receivables",
+            "Amount in INR in Crores": "385.8"
+          },
+          {
+            "Particulars": "Cash and cash equivalents",
+            "Amount in INR in Crores": "29.8"
+          },
+          {
+            "Particulars": "Bank balances other than cash and cash equivalents above",
+            "Amount in INR in Crores": "6.6"
+          },
+          {
+            "Particulars": "Other financial assets",
+            "Amount in INR in Crores": "10.6"
+          },
+          {
+            "Particulars": "Other current assets",
+            "Amount in INR in Crores": "37.7"
+          },
+          {
+            "Particulars": "Total Assets",
+            "Amount in INR in Crores": "8569.0"
+          },
+          {
+            "Particulars": "LIABILITIES",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Non-current liabilities",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Borrowings",
+            "Amount in INR in Crores": "224.5"
+          },
+          {
+            "Particulars": "Lease liabilities",
+            "Amount in INR in Crores": "68.7"
+          },
+          {
+            "Particulars": "Provisions",
+            "Amount in INR in Crores": "24.1"
+          },
+          {
+            "Particulars": "Current liabilities",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Financial liabilities",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "Borrowings",
+            "Amount in INR in Crores": "223.1"
+          },
+          {
+            "Particulars": "Lease liabilities",
+            "Amount in INR in Crores": "23.4"
+          },
+          {
+            "Particulars": "Trade Payables",
+            "Amount in INR in Crores": ""
+          },
+          {
+            "Particulars": "a) Total outstanding dues of micro enterprises and small enterprises; and",
+            "Amount in INR in Crores": "9.1"
+          },
+          {
+            "Particulars": "b) Total outstanding dues of creditors other than micro enterprises and small enterprises",
+            "Amount in INR in Crores": "257.1"
+          },
+          {
+            "Particulars": "Other financial liabilities",
+            "Amount in INR in Crores": "22.2"
+          },
+          {
+            "Particulars": "Income tax liabilities (net)",
+            "Amount in INR in Crores": "1.9"
+          },
+          {
+            "Particulars": "Other current liabilities",
+            "Amount in INR in Crores": "19.4"
+          },
+          {
+            "Particulars": "Provisions",
+            "Amount in INR in Crores": "26.5"
+          },
+          {
+            "Particulars": "Total Liabilities",
+            "Amount in INR in Crores": "900.0"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "e948dbbe-8f55-4ed8-afe0-80036f1d363a",
+    "SCRIP_CD": 544244,
+    "XML_NAME": "ANN_544244_E948DBBE-8F55-4ED8-AFE0-80036F1D363A",
+    "NEWSSUB": "Gala Precision Engineering Ltd - 544244 - Announcement under Regulation 30 (LODR)-Credit Rating",
+    "DT_TM": "2026-12-18T21:07:08.127",
+    "NEWS_DT": "2026-12-18T21:07:08.127",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "b8ac8928-dd41-4235-81c2-078788e21970.pdf",
+    "MORE": "",
+    "HEADLINE": "Reaffirmation of existing credit ratings by CRISIL Ratings Limited and enhancements in rated bank loan facilities from Rs 62 cr to Rs 118 cr with no change in credit ratings or outlook",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/gala-precision-engineering-ltd/galaprec/544244/",
+    "SLONGNAME": "Gala Precision Engineering Ltd",
+    "AGENDA_ID": 46,
+    "TotalPageCnt": 14,
+    "News_submission_dt": "2026-12-18T21:07:08",
+    "DissemDT": "2026-12-18T21:07:08.127",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1216012,
+    "SUBCATNAME": "Credit Rating",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "ffb53ada-f90e-4434-9d0d-62eaeb82b6cf",
+    "SCRIP_CD": 543748,
+    "XML_NAME": "ANN_543748_FFB53ADA-F90E-4434-9D0D-62EAEB82B6CF",
+    "NEWSSUB": "Aarti Pharmalabs Ltd - 543748 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+    "DT_TM": "2026-12-18T21:06:41.34",
+    "NEWS_DT": "2026-12-18T21:06:41.34",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "edaf1d89-3f70-4023-8c1a-d514ad045a5e.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation of Conference Call",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/aarti-pharmalabs-ltd/aartipharm/543748/",
+    "SLONGNAME": "Aarti Pharmalabs Ltd",
+    "AGENDA_ID": 80,
+    "TotalPageCnt": 14,
+    "News_submission_dt": "2026-12-18T21:06:41",
+    "DissemDT": "2026-12-18T21:06:41.34",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 3353449,
+    "SUBCATNAME": "Analyst / Investor Meet",
+    "BSENEWSID": "ffb53ada-f90e-4434-9d0d-62eaeb82b6cf",
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": 15207894,
+    "DataInsDate": "2026-12-18T21:06:41.27",
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "c367faec-326f-4c11-9076-8388b813a5b6",
     "SCRIP_CD": 544516,
     "XML_NAME": "ANN_544516_C367FAEC-326F-4C11-9076-8388B813A5B6",
@@ -7114,435 +8599,6 @@
     "TimeDiff": "00:00:00",
     "Fld_Attachsize": 315055,
     "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "cc4d37b7-85c8-400a-83fa-bf0be30bf5ce",
-    "SCRIP_CD": 532894,
-    "XML_NAME": "ANN_532894_CC4D37B7-85C8-400A-83FA-BF0BE30BF5CE",
-    "NEWSSUB": "Indowind Energy Ltd - 532894 - Announcement under Regulation 30 (LODR)-Change in Management",
-    "DT_TM": "2026-12-18T18:51:34.103",
-    "NEWS_DT": "2026-12-18T18:51:34.103",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "d2c5993b-0ea6-4430-b0d3-1b4d82cefaef.pdf",
-    "MORE": "",
-    "HEADLINE": "Dear sir/Madam,\r\nPFA disclosure under regulation 30 for appointment of Director.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/indowind-energy-ltd/indowind/532894/",
-    "SLONGNAME": "Indowind Energy Ltd",
-    "AGENDA_ID": 124,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-18T18:51:34",
-    "DissemDT": "2026-12-18T18:51:34.103",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 425598,
-    "SUBCATNAME": "Change in Management",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 2,
-        "table_index": 0,
-        "row_count": 6,
-        "rows": [
-          {
-            "S. No.": "1",
-            "Particulars": "Name of the Director",
-            "Details": "Dr. S.R. Shriraam Shekher"
-          },
-          {
-            "S. No.": "2",
-            "Particulars": "DIN",
-            "Details": "01885451"
-          },
-          {
-            "S. No.": "3",
-            "Particulars": "Reason for change viz. appointment, resignation, removal, death or otherwise",
-            "Details": "Appointment as an Additional Director in the category of Non-Executive Independent Director, whose appointment has been approved by the shareholders through Postal Ballot."
-          },
-          {
-            "S. No.": "4",
-            "Particulars": "Date of appointment & term of appointment",
-            "Details": "Appointed with effect from 30th September 2026 for a term of five (5) consecutive years, i.e., up to 29th September 2031 (both days inclusive). The appointment was approved by the shareholders through Postal Ballot on 17th December 2026."
-          },
-          {
-            "S. No.": "5",
-            "Particulars": "Brief profile (in case of appointment)",
-            "Details": "Dr. S.R. Shriraam Shekher, aged 65 years, is an Insolvency Professional, Advocate and Accredited Mediator/Arbitrator based in Chennai. He holds M.Com, MBA, M.L. and Ph.D. qualifications, is a Fellow of AICADR and a Certified Forensic Auditor (ICSI), and is a Certified Independent Director, CSR Professional and Mediator of IICA, Ministry of Corporate Affairs, Government of India (Independent Directors' Databank No. IDDB-DI-202003- 020908). A former Indian Air Force Senior Non- Commissioned Officer (16 years), having 15 years of corporate experience as Promoter Director and CEO and has practised as an Advocate for 14 years. He has served as Interim Resolution Professional, Resolution Professional, Liquidator and Monitoring Committee Chairman in several insolvency matters, and is an empanelled Insolvency Professional with SBI, IOB, IDBI Bank, Indian Bank and PNB."
-          },
-          {
-            "S. No.": "6",
-            "Particulars": "Disclosure of relationships between directors (in case of appointment of a director)",
-            "Details": "Dr. S.R. Shriraam Shekher is not related to any Director or Key Managerial Personnel of the Company"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "12efee44-20c3-4a29-96d5-8e85c0dab7fe",
-    "SCRIP_CD": 543913,
-    "XML_NAME": "ANN_543913_12EFEE44-20C3-4A29-96D5-8E85C0DAB7FE",
-    "NEWSSUB": "Nexus Select Trust - 543913 - Reg 23(5)(i): Disclosure of material issue",
-    "DT_TM": "2026-12-18T18:50:07.437",
-    "NEWS_DT": "2026-12-18T18:50:07.437",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "7e3d9a46-521e-4ddc-9993-863355f37207.pdf",
-    "MORE": "",
-    "HEADLINE": "Nexus Select Trust has informed the Exchange regarding Disclosure of material issue",
-    "CATEGORYNAME": "Others",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/nexus-select-trust/nxst/543913/",
-    "SLONGNAME": "Nexus Select Trust",
-    "AGENDA_ID": null,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-18T18:50:07",
-    "DissemDT": "2026-12-18T18:50:07.437",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 364704,
-    "SUBCATNAME": null,
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "ba4b42d7-ea55-4726-8154-adfff04f06f7",
-    "SCRIP_CD": 532894,
-    "XML_NAME": "ANN_532894_BA4B42D7-EA55-4726-8154-ADFFF04F06F7",
-    "NEWSSUB": "Indowind Energy Ltd - 532894 -  Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
-    "DT_TM": "2026-12-18T18:49:31.11",
-    "NEWS_DT": "2026-12-18T18:49:31.11",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "ab75b038-ead1-4a18-a1e9-b94f4f9f4ab2.pdf",
-    "MORE": "",
-    "HEADLINE": "Dear sir/ Madam,\r\nPFA voting results along with Scrutinizers report for Postal ballot concluded on 17th December 2026.",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/indowind-energy-ltd/indowind/532894/",
-    "SLONGNAME": "Indowind Energy Ltd",
-    "AGENDA_ID": 34,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-18T18:49:31",
-    "DissemDT": "2026-12-18T18:49:31.11",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1771336,
-    "SUBCATNAME": "Postal Ballot",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 3,
-        "table_index": 1,
-        "row_count": 15,
-        "rows": [
-          {
-            "Category": "",
-            "Mode of Voting": "",
-            "No. of Shares Held": "(1)",
-            "No. of Votes Polled": "(2)",
-            "% of Votes Polled on Outstanding Shares": "(3) = [(2)/(1)]×100",
-            "No. of Votes – In Favour": "(4)",
-            "No. of Votes – Against": "(5)",
-            "% of Votes in Favour on Votes Polled": "(6) = [(4)/(2)]×100",
-            "% of Votes Against on Votes Polled": "(7) = [(5)/(2)]×100"
-          },
-          {
-            "Category": "Promoter and Promoter Group",
-            "Mode of Voting": "E-Voting",
-            "No. of Shares Held": "78,499,564",
-            "No. of Votes Polled": "",
-            "% of Votes Polled on Outstanding Shares": "",
-            "No. of Votes – In Favour": "",
-            "No. of Votes – Against": "",
-            "% of Votes in Favour on Votes Polled": "",
-            "% of Votes Against on Votes Polled": ""
-          },
-          {
-            "Category": "",
-            "Mode of Voting": "Poll",
-            "No. of Shares Held": "",
-            "No. of Votes Polled": "",
-            "% of Votes Polled on Outstanding Shares": "",
-            "No. of Votes – In Favour": "",
-            "No. of Votes – Against": "",
-            "% of Votes in Favour on Votes Polled": "",
-            "% of Votes Against on Votes Polled": ""
-          },
-          {
-            "Category": "",
-            "Mode of Voting": "Postal Ballot (if applicable)",
-            "No. of Shares Held": "",
-            "No. of Votes Polled": "64,241,489",
-            "% of Votes Polled on Outstanding Shares": "81.8367",
-            "No. of Votes – In Favour": "64,241,489",
-            "No. of Votes – Against": "0",
-            "% of Votes in Favour on Votes Polled": "100.0000",
-            "% of Votes Against on Votes Polled": "0.0000"
-          },
-          {
-            "Category": "",
-            "Mode of Voting": "Total",
-            "No. of Shares Held": "78,499,564",
-            "No. of Votes Polled": "64,241,489",
-            "% of Votes Polled on Outstanding Shares": "81.8367",
-            "No. of Votes – In Favour": "64,241,489",
-            "No. of Votes – Against": "0",
-            "% of Votes in Favour on Votes Polled": "100.0000",
-            "% of Votes Against on Votes Polled": "0.0000"
-          },
-          {
-            "Category": "Public – Institutions",
-            "Mode of Voting": "E-Voting",
-            "No. of Shares Held": "35,467",
-            "No. of Votes Polled": "",
-            "% of Votes Polled on Outstanding Shares": "",
-            "No. of Votes – In Favour": "",
-            "No. of Votes – Against": "",
-            "% of Votes in Favour on Votes Polled": "",
-            "% of Votes Against on Votes Polled": ""
-          },
-          {
-            "Category": "",
-            "Mode of Voting": "Poll",
-            "No. of Shares Held": "",
-            "No. of Votes Polled": "",
-            "% of Votes Polled on Outstanding Shares": "",
-            "No. of Votes – In Favour": "",
-            "No. of Votes – Against": "",
-            "% of Votes in Favour on Votes Polled": "",
-            "% of Votes Against on Votes Polled": ""
-          },
-          {
-            "Category": "",
-            "Mode of Voting": "Postal Ballot (if applicable)",
-            "No. of Shares Held": "",
-            "No. of Votes Polled": "35,467",
-            "% of Votes Polled on Outstanding Shares": "100.0000",
-            "No. of Votes – In Favour": "35,467",
-            "No. of Votes – Against": "0",
-            "% of Votes in Favour on Votes Polled": "100.0000",
-            "% of Votes Against on Votes Polled": "0.0000"
-          },
-          {
-            "Category": "",
-            "Mode of Voting": "Total",
-            "No. of Shares Held": "35,467",
-            "No. of Votes Polled": "35,467",
-            "% of Votes Polled on Outstanding Shares": "100.0000",
-            "No. of Votes – In Favour": "35,467",
-            "No. of Votes – Against": "0",
-            "% of Votes in Favour on Votes Polled": "100.0000",
-            "% of Votes Against on Votes Polled": "0.0000"
-          },
-          {
-            "Category": "Public – Non Institutions",
-            "Mode of Voting": "E-Voting",
-            "No. of Shares Held": "82,467,139",
-            "No. of Votes Polled": "",
-            "% of Votes Polled on Outstanding Shares": "",
-            "No. of Votes – In Favour": "",
-            "No. of Votes – Against": "",
-            "% of Votes in Favour on Votes Polled": "",
-            "% of Votes Against on Votes Polled": ""
-          },
-          {
-            "Category": "",
-            "Mode of Voting": "Poll",
-            "No. of Shares Held": "",
-            "No. of Votes Polled": "",
-            "% of Votes Polled on Outstanding Shares": "",
-            "No. of Votes – In Favour": "",
-            "No. of Votes – Against": "",
-            "% of Votes in Favour on Votes Polled": "",
-            "% of Votes Against on Votes Polled": ""
-          },
-          {
-            "Category": "",
-            "Mode of Voting": "Postal Ballot (if applicable)",
-            "No. of Shares Held": "",
-            "No. of Votes Polled": "4,276,794",
-            "% of Votes Polled on Outstanding Shares": "5.1861",
-            "No. of Votes – In Favour": "4,227,548",
-            "No. of Votes – Against": "49,246",
-            "% of Votes in Favour on Votes Polled": "98.8485",
-            "% of Votes Against on Votes Polled": "1.1515"
-          },
-          {
-            "Category": "",
-            "Mode of Voting": "Total",
-            "No. of Shares Held": "82,467,139",
-            "No. of Votes Polled": "4,276,794",
-            "% of Votes Polled on Outstanding Shares": "5.1861",
-            "No. of Votes – In Favour": "4,227,548",
-            "No. of Votes – Against": "49,246",
-            "% of Votes in Favour on Votes Polled": "98.8485",
-            "% of Votes Against on Votes Polled": "1.1515"
-          },
-          {
-            "Category": "TOTAL",
-            "Mode of Voting": "",
-            "No. of Shares Held": "161,002,170",
-            "No. of Votes Polled": "68,553,750",
-            "% of Votes Polled on Outstanding Shares": "42.5794",
-            "No. of Votes – In Favour": "68,504,504",
-            "No. of Votes – Against": "49,246",
-            "% of Votes in Favour on Votes Polled": "99.9282",
-            "% of Votes Against on Votes Polled": "0.0718"
-          },
-          {
-            "Category": "Whether Resolution is Passed or Not",
-            "Mode of Voting": "",
-            "No. of Shares Held": "",
-            "No. of Votes Polled": "",
-            "% of Votes Polled on Outstanding Shares": "",
-            "No. of Votes – In Favour": "",
-            "No. of Votes – Against": "",
-            "% of Votes in Favour on Votes Polled": "YES",
-            "% of Votes Against on Votes Polled": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "3ac9a138-7aaf-4e15-aca1-3fa1275b73a5",
-    "SCRIP_CD": 544242,
-    "XML_NAME": "ANN_544242_3AC9A138-7AAF-4E15-ACA1-3FA1275B73A5",
-    "NEWSSUB": "Travels & Rentals Ltd - 544242 - Reason For Non Filing Of Financials For The Half Year Ended 30Th September, 2026.",
-    "DT_TM": "2026-12-18T18:48:29.717",
-    "NEWS_DT": "2026-12-18T18:48:29.717",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "3ffb6c28-da14-4a36-a752-deacb8521d4a.pdf",
-    "MORE": "",
-    "HEADLINE": "Reason for non filing of Financials for the half year ended 30th September, 2026.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/travels--rentals-ltd/travels/544242/",
-    "SLONGNAME": "Travels & Rentals Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-18T18:48:29",
-    "DissemDT": "2026-12-18T18:48:29.717",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 889774,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "42e1b265-54ef-4a85-84ce-11488a9fdaef",
-    "SCRIP_CD": 532929,
-    "XML_NAME": "ANN_532929_42E1B265-54EF-4A85-84CE-11488A9FDAEF",
-    "NEWSSUB": "Brigade Enterprises Ltd - 532929 - Order",
-    "DT_TM": "2026-12-18T18:47:37.463",
-    "NEWS_DT": "2026-12-18T18:47:37.463",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "e5eafebc-fb44-4204-b42c-e68d4a60f656.pdf",
-    "MORE": "",
-    "HEADLINE": "Commercial Tax Department Order",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/brigade-enterprises-ltd/brigade/532929/",
-    "SLONGNAME": "Brigade Enterprises Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-18T18:47:37",
-    "DissemDT": "2026-12-18T18:47:37.463",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 499695,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "310b7339-dcc1-4dfd-bf0c-39a8e523ef1c",
-    "SCRIP_CD": 534623,
-    "XML_NAME": "ANN_534623_310B7339-DCC1-4DFD-BF0C-39A8E523EF1C",
-    "NEWSSUB": "Jupiter Infomedia Ltd - 534623 - Board Meeting Intimation for Raising Of Funds",
-    "DT_TM": "2026-12-18T18:47:20.4",
-    "NEWS_DT": "2026-12-18T18:47:20.4",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "517a4d4d-680d-4a69-897c-dc03b95502eb.pdf",
-    "MORE": "",
-    "HEADLINE": "Jupiter Infomedia Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 23/12/2026 ,inter alia, to consider and approve Raising of Funds by the Company",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/jupiter-infomedia-ltd/jupiterin/534623/",
-    "SLONGNAME": "Jupiter Infomedia Ltd",
-    "AGENDA_ID": 9,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-18T18:47:19",
-    "DissemDT": "2026-12-18T18:47:20.4",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 250070,
-    "SUBCATNAME": "Board Meeting",
     "BSENEWSID": null,
     "INVESTOR_PRESENTATION": null,
     "RECORDID": null,
