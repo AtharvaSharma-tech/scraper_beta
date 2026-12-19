@@ -1,5 +1,43 @@
 [
   {
+    "NEWSID": "f1614d2b-7b83-49ce-9ce6-19aed51f70db",
+    "SCRIP_CD": 526125,
+    "XML_NAME": "ANN_526125_F1614D2B-7B83-49CE-9CE6-19AED51F70DB",
+    "NEWSSUB": "BN Agrochem Ltd - 526125 - Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+    "DT_TM": "2026-12-20T00:14:35.98",
+    "NEWS_DT": "2026-12-20T00:14:35.98",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "7ab1df10-c54b-4e45-ba34-1786553c4a98.pdf",
+    "MORE": "",
+    "HEADLINE": "Pursuant to Regulation 44 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, please find attached herewith scrutinizer report along with voting result .",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/bn-agrochem-ltd/bnagrochem/526125/",
+    "SLONGNAME": "BN Agrochem Ltd",
+    "AGENDA_ID": 48,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-20T00:14:35",
+    "DissemDT": "2026-12-20T00:14:35.98",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 5128417,
+    "SUBCATNAME": "Court Convened Meeting",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The equity‑shareholder meeting for BN Agrochem Ltd (formerly BN Holdings Ltd) was held on **Saturday, 19 December 2026 at 02:00 PM IST** via video‑conferencing/other audio‑visual means, with remote e‑voting facilitated and scrutinized by Mr. Hrishikesh Wagh (appointed by the NCLT).  \n- The meeting approved the **Scheme of Amalgamation** that merges **A1 Agri Global Ltd, B.N. Agritech Ltd and Salasar Balaji Overseas Pvt Ltd**",
+    "key_metrics": {
+      "currency_unit": "in Billions"
+    },
+    "financial_tables": []
+  },
+  {
     "NEWSID": "02fb5d23-585d-4dba-ae66-6ca8e7a70700",
     "SCRIP_CD": 533339,
     "XML_NAME": "ANN_533339_02FB5D23-585D-4DBA-AE66-6CA8E7A70700",
@@ -6363,43 +6401,5 @@
         ]
       }
     ]
-  },
-  {
-    "NEWSID": "7479936e-fc3a-46b6-8ff5-05df94542df2",
-    "SCRIP_CD": 507880,
-    "XML_NAME": "ANN_507880_7479936E-FC3A-46B6-8FF5-05DF94542DF2",
-    "NEWSSUB": "VIP Industries Ltd-$ - 507880 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
-    "DT_TM": "2026-12-19T17:22:12.113",
-    "NEWS_DT": "2026-12-19T17:22:12.113",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "6b05543e-87f6-496e-ae7e-1adfaf01e3cd.pdf",
-    "MORE": "Pursuant to Regulation 30 read with Schedule III Para A of Part A of SEBI (LODR) Regulations, 2015, please find enclosed newspaper advertisement published in The Free Press Journal (English) and Navshakti (Marathi) on Saturday, December 19, 2026, regarding the reminder letter sent to the Shareholders of the Company whose dividend and equity shares are due to transfer to the DEMAT Account of the IEPF Authority.",
-    "HEADLINE": "Pursuant to Regulation 30 read with Schedule III Para A of Part A of SEBI (LODR) Regulations, 2015, please find enclosed newspaper advertisement published in The Free Press Journal (English) ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/vip-industries-ltd/vipind/507880/",
-    "SLONGNAME": "VIP Industries Ltd-$",
-    "AGENDA_ID": 144,
-    "TotalPageCnt": 6,
-    "News_submission_dt": "2026-12-19T17:22:12",
-    "DissemDT": "2026-12-19T17:22:12.113",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 4599635,
-    "SUBCATNAME": "Newspaper Publication",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": []
   }
 ]
