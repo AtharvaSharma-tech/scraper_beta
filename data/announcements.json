@@ -1,5 +1,41 @@
 [
   {
+    "NEWSID": "3d27d242-257b-46e4-85eb-6eeb650b007a",
+    "SCRIP_CD": 543245,
+    "XML_NAME": "ANN_543245_3D27D242-257B-46E4-85EB-6EEB650B007A",
+    "NEWSSUB": "Gland Pharma Ltd - 543245 - Receipt Of EIR From USFDA For Company''s Dundigal Formulation Facility",
+    "DT_TM": "2026-12-19T07:56:30.983",
+    "NEWS_DT": "2026-12-19T07:56:30.983",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "698deac2-56f5-457e-91b5-ab3a2408ca0d.pdf",
+    "MORE": "",
+    "HEADLINE": "Receipt of EIR from USFDA for Company''s Dundigal Formulation Facility",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/gland-pharma-ltd/gland/543245/",
+    "SLONGNAME": "Gland Pharma Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-19T07:56:30",
+    "DissemDT": "2026-12-19T07:56:30.983",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 189492,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The US FDA completed an unannounced cGMP inspection of Gland Pharma’s Dundigal Formulation Facility in Hyderabad from **12 Oct 2026 to 23 Oct 2026** and issued an Establishment Inspection Report (EIR) classifying the site as **“Voluntary Action Indicated” (VAI)**.  \n- The company formally disclosed this outcome in an announcement dated **23 Oct 2026** (re‑issued on 19 Dec 2026).  \n\n*No financial figures or monetary decisions are mentioned in the announcement.*",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "50654c87-cce5-4c9b-8fef-9dc753c3db80",
     "SCRIP_CD": 507984,
     "XML_NAME": "ANN_507984_50654C87-CCE5-4C9B-8FEF-9DC753C3DB80",
@@ -11405,91 +11441,5 @@
       "currency_unit": "₹ in Crores"
     },
     "financial_tables": []
-  },
-  {
-    "NEWSID": "2d67b732-b51b-4c7e-ae4a-95cbdc6e4f41",
-    "SCRIP_CD": 539730,
-    "XML_NAME": "ANN_539730_2D67B732-B51B-4C7E-AE4A-95CBDC6E4F41",
-    "NEWSSUB": "Fredun Pharmaceuticals Ltd - 539730 - Announcement under Regulation 30 (LODR)-Investor Presentation",
-    "DT_TM": "2026-12-18T19:36:25.747",
-    "NEWS_DT": "2026-12-18T19:36:25.747",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "7c1d9095-79f1-4faf-af2a-3ea33b411722.pdf",
-    "MORE": "",
-    "HEADLINE": "Investor Presentation",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/fredun-pharmaceuticals-ltd/fredun/539730/",
-    "SLONGNAME": "Fredun Pharmaceuticals Ltd",
-    "AGENDA_ID": 120,
-    "TotalPageCnt": 13,
-    "News_submission_dt": "2026-12-18T19:36:25",
-    "DissemDT": "2026-12-18T19:36:25.747",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 4580422,
-    "SUBCATNAME": "Investor Presentation",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "",
-      "net_profit": "40",
-      "operating_profit": "2",
-      "total_assets": "642.14",
-      "total_equity": "278.71",
-      "total_debt": "56.31",
-      "eps": "62.33",
-      "roce": "17.35",
-      "roe": "11.91",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 34,
-        "table_index": 8,
-        "row_count": 2,
-        "rows": [
-          {
-            "Net Profit": "Net Profit (%)",
-            "18.83": "7.03%",
-            "9.73": "6.70%",
-            "93.44%": "34 Bps"
-          },
-          {
-            "Net Profit": "EPS (Basic) ₹",
-            "18.83": "11.21",
-            "9.73": "6.87",
-            "93.44%": "63.17%"
-          }
-        ]
-      },
-      {
-        "page": 34,
-        "table_index": 9,
-        "row_count": 2,
-        "rows": [
-          {
-            "Net Profit": "Net Profit (%)",
-            "31.99": "6.45%",
-            "16.50": "6.22%",
-            "93.92%": "23 Bps"
-          },
-          {
-            "Net Profit": "EPS (Basic) ₹",
-            "31.99": "19.05",
-            "16.50": "11.65",
-            "93.92%": "63.52%"
-          }
-        ]
-      }
-    ]
   }
 ]
