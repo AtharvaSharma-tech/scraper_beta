@@ -1,5 +1,41 @@
 [
   {
+    "NEWSID": "d8dfd59b-36e5-4521-bfac-65ff7de16c9b",
+    "SCRIP_CD": 545056,
+    "XML_NAME": "ANN_545056_D8DFD59B-36E5-4521-BFAC-65FF7DE16C9B",
+    "NEWSSUB": "Milestone Gears Ltd - 545056 - Board Meeting Intimation for Intimation Of Board Meeting Scheduled To Be Held On December 30, 2026",
+    "DT_TM": "2026-12-20T09:17:23.373",
+    "NEWS_DT": "2026-12-20T09:17:23.373",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "86d074bd-0851-4eac-a9d1-d2ca7d4ae38a.pdf",
+    "MORE": "Milestone Gears Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 30/12/2026 ,inter alia, to consider and approve the Un-audited Financial Results (Standalone) for Quarter and half year ended September 30, 2026.",
+    "HEADLINE": "Milestone Gears Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 30/12/2026 ,inter alia, to consider and approve the Un-audited Financial Results ....",
+    "CATEGORYNAME": "Board Meeting",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/milestone-gears-ltd/milegears/545056/",
+    "SLONGNAME": "Milestone Gears Ltd",
+    "AGENDA_ID": 9,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-20T09:17:22",
+    "DissemDT": "2026-12-20T09:17:23.373",
+    "TimeDiff": "00:00:01",
+    "Fld_Attachsize": 458221,
+    "SUBCATNAME": "Board Meeting",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Board meeting scheduled:** Milestone Gears Ltd will hold a Board of Directors meeting on **Wednesday, 30 December 2026** to consider and approve the **un‑audited standalone financial results for the quarter and half‑year ended 30 September 2026**.  \n\n- **Trading window closure:** The trading window was closed **from 15 December 2026 until 48 hours after the results are declared** (as previously announced on 15 December 2026). No specific financial figures or quantitative results were",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "f1614d2b-7b83-49ce-9ce6-19aed51f70db",
     "SCRIP_CD": 526125,
     "XML_NAME": "ANN_526125_F1614D2B-7B83-49CE-9CE6-19AED51F70DB",
@@ -6259,147 +6295,5 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
-  },
-  {
-    "NEWSID": "42d69147-a456-432e-af75-7bb71fde7b07",
-    "SCRIP_CD": 538920,
-    "XML_NAME": "ANN_538920_42D69147-A456-432E-AF75-7BB71FDE7B07",
-    "NEWSSUB": "Vintage Coffee And Beverages Ltd - 538920 - Announcement under Regulation 30 (LODR)-Allotment",
-    "DT_TM": "2026-12-19T17:23:38.783",
-    "NEWS_DT": "2026-12-19T17:23:38.783",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "4cf6e5ab-5d0f-473c-a009-3931507dae9f.pdf",
-    "MORE": "",
-    "HEADLINE": "Allotment of 11,00,000 equity shares pursuant to conversion of warrants",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/vintage-coffee-and-beverages-ltd/vincofe/538920/",
-    "SLONGNAME": "Vintage Coffee And Beverages Ltd",
-    "AGENDA_ID": 5,
-    "TotalPageCnt": 6,
-    "News_submission_dt": "2026-12-19T17:23:38",
-    "DissemDT": "2026-12-19T17:23:38.783",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 3679201,
-    "SUBCATNAME": "Allotment of Equity Shares",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 12,
-        "rows": [
-          {
-            "Particulars": "type of securities proposed to be issued (viz. equity shares, convertibles etc.);",
-            "Details": "Equity Shares of face value Rs. 10/- each upon exercise of option of conversion of warrants.",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": ""
-          },
-          {
-            "Particulars": "type of issuance (further public offering, rights issue, depository receipts (ADR/GDR), qualified institutions placement, preferential allotment etc.);",
-            "Details": "Preferential Allotment by conversion of Convertible Warrants into Equity",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": ""
-          },
-          {
-            "Particulars": "total number of securities proposed to be issued or the total amount for which the securities will be issued (approximately);",
-            "Details": "NA",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": ""
-          },
-          {
-            "Particulars": "Names of the Investors",
-            "Details": "",
-            "col_3": "S.No.",
-            "col_4": "Name",
-            "col_5": "Number of warrants converted",
-            "col_6": ""
-          },
-          {
-            "Particulars": "",
-            "Details": "",
-            "col_3": "1.",
-            "col_4": "Tati Sai Teja",
-            "col_5": "7,00,000",
-            "col_6": ""
-          },
-          {
-            "Particulars": "",
-            "Details": "",
-            "col_3": "2.",
-            "col_4": "Vishal Jethalia",
-            "col_5": "2,00,000",
-            "col_6": ""
-          },
-          {
-            "Particulars": "",
-            "Details": "",
-            "col_3": "3.",
-            "col_4": "Mohit Rathi",
-            "col_5": "1,00,000",
-            "col_6": ""
-          },
-          {
-            "Particulars": "",
-            "Details": "",
-            "col_3": "4.",
-            "col_4": "Conjeevaram Jawahar",
-            "col_5": "50,000",
-            "col_6": ""
-          },
-          {
-            "Particulars": "",
-            "Details": "",
-            "col_3": "5.",
-            "col_4": "Dronavalli Sreeya",
-            "col_5": "25,000",
-            "col_6": ""
-          },
-          {
-            "Particulars": "",
-            "Details": "",
-            "col_3": "6.",
-            "col_4": "Yarkali Kranthi Kumar",
-            "col_5": "25,000",
-            "col_6": ""
-          },
-          {
-            "Particulars": "post allotment of securities - outcome of the subscription, issue price / allotted price (in case of convertibles), number of investors;",
-            "Details": "Allotment of 11,00,000 equity shares of face value Rs. 10/- each fully paid up at a premium of Rs. 114/- aggregating to Rs. 13,64,00,000/- at a ratio of 1:1 i.e., one equity share for every warrant exercised Number of investor: 6 (six)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": ""
-          },
-          {
-            "Particulars": "in case of convertibles - intimation on conversion of securities or on lapse of the tenure of the instrument;",
-            "Details": "Exercise of 11,00,000 convertible warrants into 11,00,000 fully paid-up equity shares of Rs. 10/- each",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": ""
-          }
-        ]
-      }
-    ]
   }
 ]
