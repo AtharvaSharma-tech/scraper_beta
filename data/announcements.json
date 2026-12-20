@@ -1,5 +1,1376 @@
 [
   {
+    "NEWSID": "61c1e62c-8402-433e-b6c3-9b88616cb480",
+    "SCRIP_CD": 532113,
+    "XML_NAME": "ANN_532113_61C1E62C-8402-433E-B6C3-9B88616CB480",
+    "NEWSSUB": "Brijlaxmi Leasing & Finance Ltd - 532113 - Revised Notice Of EGM",
+    "DT_TM": "2026-12-20T21:59:14.997",
+    "NEWS_DT": "2026-12-20T21:59:14.997",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "c68adc6c-ceb0-4712-8fa9-257dc279c095.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find attached Revised Notice of EGM",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/brijlaxmi-leasing--finance-ltd/brijleas/532113/",
+    "SLONGNAME": "Brijlaxmi Leasing & Finance Ltd",
+    "AGENDA_ID": 28,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-20T21:59:14",
+    "DissemDT": "2026-12-20T21:59:14.997",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1159224,
+    "SUBCATNAME": "EGM",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Extra‑Ordinary General Meeting (EOGM) – 11 January",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 3,
+        "table_index": 0,
+        "row_count": 10,
+        "rows": [
+          {
+            "Sr. No.": "",
+            "Name of the Proposed Allottees": "",
+            "Category": "",
+            "col_4": "",
+            "No of shares": "proposed to be issue",
+            "col_6": "",
+            "Amount (in Rs)": ""
+          },
+          {
+            "Sr. No.": "",
+            "Name of the Proposed Allottees": "",
+            "Category": "",
+            "col_4": "",
+            "No of shares": "pursuant to",
+            "col_6": "",
+            "Amount (in Rs)": ""
+          },
+          {
+            "Sr. No.": "",
+            "Name of the Proposed Allottees": "",
+            "Category": "",
+            "col_4": "",
+            "No of shares": "unsecure loan",
+            "col_6": "",
+            "Amount (in Rs)": ""
+          },
+          {
+            "Sr. No.": "",
+            "Name of the Proposed Allottees": "",
+            "Category": "",
+            "col_4": "",
+            "No of shares": "conversion",
+            "col_6": "",
+            "Amount (in Rs)": ""
+          },
+          {
+            "Sr. No.": "1",
+            "Name of the Proposed Allottees": "Jay Kishor Chaitanyakishor Chaturvedi",
+            "Category": "Promoter",
+            "col_4": "2000000",
+            "No of shares": "",
+            "col_6": "",
+            "Amount (in Rs)": "20000000"
+          },
+          {
+            "Sr. No.": "2",
+            "Name of the Proposed Allottees": "Siddharth Jaykishor Chaturvedi",
+            "Category": "Promoter",
+            "col_4": "260000",
+            "No of shares": "",
+            "col_6": "",
+            "Amount (in Rs)": "2600000"
+          },
+          {
+            "Sr. No.": "3",
+            "Name of the Proposed Allottees": "Ankur Jaykishor Chaturvedi",
+            "Category": "Promoter",
+            "col_4": "260000",
+            "No of shares": "",
+            "col_6": "",
+            "Amount (in Rs)": "2600000"
+          },
+          {
+            "Sr. No.": "4",
+            "Name of the Proposed Allottees": "*Brijlaxmi Infotech Limited",
+            "Category": "Promoter Group",
+            "col_4": "2500000",
+            "No of shares": "",
+            "col_6": "",
+            "Amount (in Rs)": "25000000"
+          },
+          {
+            "Sr. No.": "",
+            "Name of the Proposed Allottees": "Total",
+            "Category": "",
+            "col_4": "5020000",
+            "No of shares": "",
+            "col_6": "",
+            "Amount (in Rs)": "50200000"
+          },
+          {
+            "Sr. No.": "*Deemed to be promoter group as they don’t hold any equity shares in the Company.",
+            "Name of the Proposed Allottees": "",
+            "Category": "",
+            "col_4": "",
+            "No of shares": "",
+            "col_6": "",
+            "Amount (in Rs)": ""
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "table_index": 0,
+        "row_count": 8,
+        "rows": [
+          {
+            "Sr. No.": "1.",
+            "Name of the Proposed Allottees": "Paresh Shantilal Bagadia",
+            "Category": "Non-promoter",
+            "No of shares": "1000000",
+            "Amount (Rs)": "10000000"
+          },
+          {
+            "Sr. No.": "2.",
+            "Name of the Proposed Allottees": "Bhupesh Vijaykumar Trivedi",
+            "Category": "Non-promoter",
+            "No of shares": "500000",
+            "Amount (Rs)": "5000000"
+          },
+          {
+            "Sr. No.": "3.",
+            "Name of the Proposed Allottees": "Jayendra shah",
+            "Category": "Non-promoter",
+            "No of shares": "500000",
+            "Amount (Rs)": "5000000"
+          },
+          {
+            "Sr. No.": "4.",
+            "Name of the Proposed Allottees": "K V Narayan",
+            "Category": "Non-promoter",
+            "No of shares": "1000000",
+            "Amount (Rs)": "10000000"
+          },
+          {
+            "Sr. No.": "5.",
+            "Name of the Proposed Allottees": "Sagar P Brahmbhatt",
+            "Category": "Non-promoter",
+            "No of shares": "500000",
+            "Amount (Rs)": "5000000"
+          },
+          {
+            "Sr. No.": "6.",
+            "Name of the Proposed Allottees": "Satyaveer Ventures LLP",
+            "Category": "Non-promoter",
+            "No of shares": "500000",
+            "Amount (Rs)": "5000000"
+          },
+          {
+            "Sr. No.": "7.",
+            "Name of the Proposed Allottees": "Jitendra I patel",
+            "Category": "Non-promoter",
+            "No of shares": "50000",
+            "Amount (Rs)": "500000"
+          },
+          {
+            "Sr. No.": "8.",
+            "Name of the Proposed Allottees": "Nanda Dinesh Banger",
+            "Category": "Non-promoter",
+            "No of shares": "500000",
+            "Amount (Rs)": "5000000"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 21,
+        "rows": [
+          {
+            "9.": "10.",
+            "Explicit Finance Limited": "Alpesh Parasmal Kanugo",
+            "Non-promoter": "Non-promoter",
+            "500000": "500000",
+            "5000000": "5000000"
+          },
+          {
+            "9.": "11.",
+            "Explicit Finance Limited": "Ashit Gunvantlal Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "500000",
+            "5000000": "5000000"
+          },
+          {
+            "9.": "12.",
+            "Explicit Finance Limited": "Virendra Patel",
+            "Non-promoter": "Non-promoter",
+            "500000": "1000000",
+            "5000000": "10000000"
+          },
+          {
+            "9.": "13.",
+            "Explicit Finance Limited": "Janendrakumar Dulichand Bhardwaj",
+            "Non-promoter": "Non-promoter",
+            "500000": "500000",
+            "5000000": "5000000"
+          },
+          {
+            "9.": "14.",
+            "Explicit Finance Limited": "Abdulrajjak Ibrahim Mafat",
+            "Non-promoter": "Non-promoter",
+            "500000": "50000",
+            "5000000": "500000"
+          },
+          {
+            "9.": "15.",
+            "Explicit Finance Limited": "Anil More",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "9.": "16.",
+            "Explicit Finance Limited": "Rohit Gandhi",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "9.": "17.",
+            "Explicit Finance Limited": "Janak Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "9.": "18.",
+            "Explicit Finance Limited": "Vilash Sinde",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "9.": "19.",
+            "Explicit Finance Limited": "Rajiv Chaturvedi",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "9.": "20.",
+            "Explicit Finance Limited": "Manisha Anant shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "1000000",
+            "5000000": "10000000"
+          },
+          {
+            "9.": "21.",
+            "Explicit Finance Limited": "Anant Hasmukhlal Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "1800000",
+            "5000000": "18000000"
+          },
+          {
+            "9.": "22.",
+            "Explicit Finance Limited": "Panna Hasmukh Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "300000",
+            "5000000": "3000000"
+          },
+          {
+            "9.": "23.",
+            "Explicit Finance Limited": "Hiral sadariya",
+            "Non-promoter": "Non-promoter",
+            "500000": "200000",
+            "5000000": "2000000"
+          },
+          {
+            "9.": "24.",
+            "Explicit Finance Limited": "Mehul Prakash Smart",
+            "Non-promoter": "Non-promoter",
+            "500000": "150000",
+            "5000000": "1500000"
+          },
+          {
+            "9.": "25.",
+            "Explicit Finance Limited": "Bharatiben Chetanbhai Patel",
+            "Non-promoter": "Non-promoter",
+            "500000": "150000",
+            "5000000": "1500000"
+          },
+          {
+            "9.": "26.",
+            "Explicit Finance Limited": "Vaibhav Bhupendra Rathod",
+            "Non-promoter": "Non-promoter",
+            "500000": "150000",
+            "5000000": "1500000"
+          },
+          {
+            "9.": "27.",
+            "Explicit Finance Limited": "Sanjay Patel",
+            "Non-promoter": "Non-promoter",
+            "500000": "150000",
+            "5000000": "1500000"
+          },
+          {
+            "9.": "28.",
+            "Explicit Finance Limited": "Aryan Ashish Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "100000",
+            "5000000": "1000000"
+          },
+          {
+            "9.": "29.",
+            "Explicit Finance Limited": "Ashish Hasmukhlal Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "50000",
+            "5000000": "500000"
+          },
+          {
+            "9.": "30.",
+            "Explicit Finance Limited": "Darshna Ashish shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "50000",
+            "5000000": "500000"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 0,
+        "row_count": 19,
+        "rows": [
+          {
+            "31.": "32.",
+            "Janki Daxeshkumar Shah": "Preet patel",
+            "Non-promoter": "Non-promoter",
+            "25000": "25000",
+            "250000": "250000"
+          },
+          {
+            "31.": "33.",
+            "Janki Daxeshkumar Shah": "Mehulbhai girishbhai madia",
+            "Non-promoter": "Non-promoter",
+            "25000": "25000",
+            "250000": "250000"
+          },
+          {
+            "31.": "34.",
+            "Janki Daxeshkumar Shah": "Ashutosh upendrabhai patel",
+            "Non-promoter": "Non-promoter",
+            "25000": "25000",
+            "250000": "250000"
+          },
+          {
+            "31.": "35.",
+            "Janki Daxeshkumar Shah": "Kamleshbhai Ashvinbhai Patel",
+            "Non-promoter": "Non-promoter",
+            "25000": "25000",
+            "250000": "250000"
+          },
+          {
+            "31.": "36.",
+            "Janki Daxeshkumar Shah": "Nayan Rameshbhai Trivedi",
+            "Non-promoter": "Non-promoter",
+            "25000": "25000",
+            "250000": "250000"
+          },
+          {
+            "31.": "37.",
+            "Janki Daxeshkumar Shah": "Dhara Nayan Trivedi",
+            "Non-promoter": "Non-promoter",
+            "25000": "25000",
+            "250000": "250000"
+          },
+          {
+            "31.": "38.",
+            "Janki Daxeshkumar Shah": "Tejal Mehul Smart",
+            "Non-promoter": "Non-promoter",
+            "25000": "25000",
+            "250000": "250000"
+          },
+          {
+            "31.": "39.",
+            "Janki Daxeshkumar Shah": "Milan B Doshi",
+            "Non-promoter": "Non-promoter",
+            "25000": "100000",
+            "250000": "1000000"
+          },
+          {
+            "31.": "40.",
+            "Janki Daxeshkumar Shah": "Reena Rathod",
+            "Non-promoter": "Non-promoter",
+            "25000": "50000",
+            "250000": "500000"
+          },
+          {
+            "31.": "41.",
+            "Janki Daxeshkumar Shah": "Manorama Ashvin Talati",
+            "Non-promoter": "Non-promoter",
+            "25000": "50000",
+            "250000": "500000"
+          },
+          {
+            "31.": "42.",
+            "Janki Daxeshkumar Shah": "Vishal R Mehta",
+            "Non-promoter": "Non-promoter",
+            "25000": "500000",
+            "250000": "5000000"
+          },
+          {
+            "31.": "43.",
+            "Janki Daxeshkumar Shah": "Amee Vishal Mehta",
+            "Non-promoter": "Non-promoter",
+            "25000": "500000",
+            "250000": "5000000"
+          },
+          {
+            "31.": "44.",
+            "Janki Daxeshkumar Shah": "Surbhi Jain",
+            "Non-promoter": "Non-promoter",
+            "25000": "750000",
+            "250000": "7500000"
+          },
+          {
+            "31.": "45.",
+            "Janki Daxeshkumar Shah": "Ankush Jain",
+            "Non-promoter": "Non-promoter",
+            "25000": "750000",
+            "250000": "7500000"
+          },
+          {
+            "31.": "46.",
+            "Janki Daxeshkumar Shah": "Srinivas Saganti",
+            "Non-promoter": "Non-promoter",
+            "25000": "50000",
+            "250000": "500000"
+          },
+          {
+            "31.": "47.",
+            "Janki Daxeshkumar Shah": "Shushilkumar Agarwal",
+            "Non-promoter": "Non-promoter",
+            "25000": "20000",
+            "250000": "200000"
+          },
+          {
+            "31.": "48.",
+            "Janki Daxeshkumar Shah": "Kirti sameer Sawant",
+            "Non-promoter": "Non-promoter",
+            "25000": "10000",
+            "250000": "100000"
+          },
+          {
+            "31.": "49.",
+            "Janki Daxeshkumar Shah": "Kavita Shah",
+            "Non-promoter": "Non-promoter",
+            "25000": "500000",
+            "250000": "5000000"
+          },
+          {
+            "31.": "",
+            "Janki Daxeshkumar Shah": "Total",
+            "Non-promoter": "",
+            "25000": "15280000",
+            "250000": "152800000"
+          }
+        ]
+      },
+      {
+        "page": 21,
+        "table_index": 0,
+        "row_count": 7,
+        "rows": [
+          {
+            "Name of the Promoter/Promoter group": "",
+            "col_2": "Jaykishor Chaitanyakishor",
+            "Amount of Unsecured Loan (in Rs) as on December 14, 2026": "3,35,50,767",
+            "Amount of Unsecured Loan proposed to be converted into equity": "2,00,00,000",
+            "Category before allotment of Equity": "Promoter",
+            "Category after allotment of Equity": "Promoter"
+          },
+          {
+            "Name of the Promoter/Promoter group": "",
+            "col_2": "Chaturvedi",
+            "Amount of Unsecured Loan (in Rs) as on December 14, 2026": "",
+            "Amount of Unsecured Loan proposed to be converted into equity": "",
+            "Category before allotment of Equity": "",
+            "Category after allotment of Equity": ""
+          },
+          {
+            "Name of the Promoter/Promoter group": "Siddharth Jaykishor Chaturvedi",
+            "col_2": "",
+            "Amount of Unsecured Loan (in Rs) as on December 14, 2026": "44,60,162",
+            "Amount of Unsecured Loan proposed to be converted into equity": "26,00,000",
+            "Category before allotment of Equity": "Promoter",
+            "Category after allotment of Equity": "Promoter"
+          },
+          {
+            "Name of the Promoter/Promoter group": "Ankur Jaykishor Chaturvedi",
+            "col_2": "",
+            "Amount of Unsecured Loan (in Rs) as on December 14, 2026": "1,04,52,884",
+            "Amount of Unsecured Loan proposed to be converted into equity": "26,00,000",
+            "Category before allotment of Equity": "Promoter",
+            "Category after allotment of Equity": "Promoter"
+          },
+          {
+            "Name of the Promoter/Promoter group": "*Brijlaxmi Infotech Limited",
+            "col_2": "",
+            "Amount of Unsecured Loan (in Rs) as on December 14, 2026": "5,96,07,905",
+            "Amount of Unsecured Loan proposed to be converted into equity": "2,50,00,000",
+            "Category before allotment of Equity": "Promoter Group",
+            "Category after allotment of Equity": "Promoter Group"
+          },
+          {
+            "Name of the Promoter/Promoter group": "Total",
+            "col_2": "",
+            "Amount of Unsecured Loan (in Rs) as on December 14, 2026": "10,80,71,718",
+            "Amount of Unsecured Loan proposed to be converted into equity": "5,02,00,000",
+            "Category before allotment of Equity": "",
+            "Category after allotment of Equity": ""
+          },
+          {
+            "Name of the Promoter/Promoter group": "*Deemed to be promoter group as they don’t hold any equity shares in the Company.",
+            "col_2": "",
+            "Amount of Unsecured Loan (in Rs) as on December 14, 2026": "",
+            "Amount of Unsecured Loan proposed to be converted into equity": "",
+            "Category before allotment of Equity": "",
+            "Category after allotment of Equity": ""
+          }
+        ]
+      },
+      {
+        "page": 22,
+        "table_index": 0,
+        "row_count": 3,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Name of the Proposed Allottees": "Jaykishor Chaitanyakishor Chaturvedi",
+            "Category": "Promoter",
+            "Type of security": "Equity Shares",
+            "No of security to be issued.": "2000000"
+          },
+          {
+            "Sr. No.": "2",
+            "Name of the Proposed Allottees": "Siddharth Jaykishor Chaturvedi,",
+            "Category": "Promoter",
+            "Type of security": "Equity Shares",
+            "No of security to be issued.": "260000"
+          },
+          {
+            "Sr. No.": "3",
+            "Name of the Proposed Allottees": "Ankur Jaykishor Chaturvedi",
+            "Category": "Promoter",
+            "Type of security": "Equity Shares",
+            "No of security to be issued.": "260000"
+          }
+        ]
+      },
+      {
+        "page": 28,
+        "table_index": 0,
+        "row_count": 22,
+        "rows": [
+          {
+            "5.": "6.",
+            "Sagar P Brahmbhatt": "Satyaveer Ventures LLP",
+            "Non-promoter": "Non-promoter",
+            "500000": "500000",
+            "5000000": "5000000"
+          },
+          {
+            "5.": "7.",
+            "Sagar P Brahmbhatt": "Jitendra I patel",
+            "Non-promoter": "Non-promoter",
+            "500000": "50000",
+            "5000000": "500000"
+          },
+          {
+            "5.": "8.",
+            "Sagar P Brahmbhatt": "Nanda Dinesh Banger",
+            "Non-promoter": "Non-promoter",
+            "500000": "500000",
+            "5000000": "5000000"
+          },
+          {
+            "5.": "9.",
+            "Sagar P Brahmbhatt": "Explicit Finance Limited",
+            "Non-promoter": "Non-promoter",
+            "500000": "500000",
+            "5000000": "5000000"
+          },
+          {
+            "5.": "10.",
+            "Sagar P Brahmbhatt": "Alpesh Parasmal Kanugo",
+            "Non-promoter": "Non-promoter",
+            "500000": "500000",
+            "5000000": "5000000"
+          },
+          {
+            "5.": "11.",
+            "Sagar P Brahmbhatt": "Ashit Gunvantlal Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "500000",
+            "5000000": "5000000"
+          },
+          {
+            "5.": "12.",
+            "Sagar P Brahmbhatt": "Virendra Patel",
+            "Non-promoter": "Non-promoter",
+            "500000": "1000000",
+            "5000000": "10000000"
+          },
+          {
+            "5.": "13.",
+            "Sagar P Brahmbhatt": "Janendrakumar Dulichand Bhardwaj",
+            "Non-promoter": "Non-promoter",
+            "500000": "500000",
+            "5000000": "5000000"
+          },
+          {
+            "5.": "14.",
+            "Sagar P Brahmbhatt": "Abdulrajjak Ibrahim Mafat",
+            "Non-promoter": "Non-promoter",
+            "500000": "50000",
+            "5000000": "500000"
+          },
+          {
+            "5.": "15.",
+            "Sagar P Brahmbhatt": "Anil More",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "5.": "16.",
+            "Sagar P Brahmbhatt": "Rohit Gandhi",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "5.": "17.",
+            "Sagar P Brahmbhatt": "Janak Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "5.": "18.",
+            "Sagar P Brahmbhatt": "Vilash Sinde",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "5.": "19.",
+            "Sagar P Brahmbhatt": "Rajiv Chaturvedi",
+            "Non-promoter": "Non-promoter",
+            "500000": "20000",
+            "5000000": "200000"
+          },
+          {
+            "5.": "20.",
+            "Sagar P Brahmbhatt": "Manisha Anant shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "1000000",
+            "5000000": "10000000"
+          },
+          {
+            "5.": "21.",
+            "Sagar P Brahmbhatt": "Anant Hasmukhlal Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "1800000",
+            "5000000": "18000000"
+          },
+          {
+            "5.": "22.",
+            "Sagar P Brahmbhatt": "Panna Hasmukh Shah",
+            "Non-promoter": "Non-promoter",
+            "500000": "200000",
+            "5000000": "2000000"
+          },
+          {
+            "5.": "23.",
+            "Sagar P Brahmbhatt": "Hiral sadariya",
+            "Non-promoter": "Non-promoter",
+            "500000": "100000",
+            "5000000": "1000000"
+          },
+          {
+            "5.": "24.",
+            "Sagar P Brahmbhatt": "Mehul Prakash Smart",
+            "Non-promoter": "Non-promoter",
+            "500000": "200000",
+            "5000000": "2000000"
+          },
+          {
+            "5.": "25.",
+            "Sagar P Brahmbhatt": "Bharatiben Chetanbhai Patel",
+            "Non-promoter": "Non-promoter",
+            "500000": "150000",
+            "5000000": "1500000"
+          },
+          {
+            "5.": "26.",
+            "Sagar P Brahmbhatt": "Vaibhav Bhupendra Rathod",
+            "Non-promoter": "Non-promoter",
+            "500000": "150000",
+            "5000000": "1500000"
+          },
+          {
+            "5.": "27.",
+            "Sagar P Brahmbhatt": "Sanjay Patel",
+            "Non-promoter": "Non-promoter",
+            "500000": "150000",
+            "5000000": "1500000"
+          }
+        ]
+      },
+      {
+        "page": 29,
+        "table_index": 0,
+        "row_count": 22,
+        "rows": [
+          {
+            "28.": "29.",
+            "Aryan Ashish Shah": "Ashish Hasmukhlal Shah",
+            "Non-promoter": "Non-promoter",
+            "60000": "60000",
+            "600000": "600000"
+          },
+          {
+            "28.": "30.",
+            "Aryan Ashish Shah": "Darshna Ashish shah",
+            "Non-promoter": "Non-promoter",
+            "60000": "60000",
+            "600000": "600000"
+          },
+          {
+            "28.": "31.",
+            "Aryan Ashish Shah": "Janki Daxeshkumar Shah",
+            "Non-promoter": "Non-promoter",
+            "60000": "35000",
+            "600000": "350000"
+          },
+          {
+            "28.": "32.",
+            "Aryan Ashish Shah": "Preet patel",
+            "Non-promoter": "Non-promoter",
+            "60000": "35000",
+            "600000": "350000"
+          },
+          {
+            "28.": "33.",
+            "Aryan Ashish Shah": "Mehulbhai girishbhai madia",
+            "Non-promoter": "Non-promoter",
+            "60000": "35000",
+            "600000": "350000"
+          },
+          {
+            "28.": "34.",
+            "Aryan Ashish Shah": "Ashutosh upendrabhai patel",
+            "Non-promoter": "Non-promoter",
+            "60000": "35000",
+            "600000": "350000"
+          },
+          {
+            "28.": "35.",
+            "Aryan Ashish Shah": "Kamleshbhai Ashvinbhai Patel",
+            "Non-promoter": "Non-promoter",
+            "60000": "35000",
+            "600000": "350000"
+          },
+          {
+            "28.": "36.",
+            "Aryan Ashish Shah": "Nayan Rameshbhai Trivedi",
+            "Non-promoter": "Non-promoter",
+            "60000": "35000",
+            "600000": "350000"
+          },
+          {
+            "28.": "37.",
+            "Aryan Ashish Shah": "Dhara Nayan Trivedi",
+            "Non-promoter": "Non-promoter",
+            "60000": "35000",
+            "600000": "350000"
+          },
+          {
+            "28.": "38.",
+            "Aryan Ashish Shah": "Tejal Mehul Smart",
+            "Non-promoter": "Non-promoter",
+            "60000": "35000",
+            "600000": "350000"
+          },
+          {
+            "28.": "39.",
+            "Aryan Ashish Shah": "Milan B Doshi",
+            "Non-promoter": "Non-promoter",
+            "60000": "200000",
+            "600000": "2000000"
+          },
+          {
+            "28.": "40.",
+            "Aryan Ashish Shah": "Reena Rathod",
+            "Non-promoter": "Non-promoter",
+            "60000": "50000",
+            "600000": "500000"
+          },
+          {
+            "28.": "41.",
+            "Aryan Ashish Shah": "Manorama Ashvin Talati",
+            "Non-promoter": "Non-promoter",
+            "60000": "40000",
+            "600000": "400000"
+          },
+          {
+            "28.": "42.",
+            "Aryan Ashish Shah": "Vishal R Mehta",
+            "Non-promoter": "Non-promoter",
+            "60000": "500000",
+            "600000": "5000000"
+          },
+          {
+            "28.": "43.",
+            "Aryan Ashish Shah": "Amee Vishal Mehta",
+            "Non-promoter": "Non-promoter",
+            "60000": "500000",
+            "600000": "5000000"
+          },
+          {
+            "28.": "44.",
+            "Aryan Ashish Shah": "Surbhi Jain",
+            "Non-promoter": "Non-promoter",
+            "60000": "750000",
+            "600000": "7500000"
+          },
+          {
+            "28.": "45.",
+            "Aryan Ashish Shah": "CG Investment Services LLP",
+            "Non-promoter": "Non-promoter",
+            "60000": "750000",
+            "600000": "7500000"
+          },
+          {
+            "28.": "46.",
+            "Aryan Ashish Shah": "Srinivas Saganti",
+            "Non-promoter": "Non-promoter",
+            "60000": "50000",
+            "600000": "500000"
+          },
+          {
+            "28.": "47.",
+            "Aryan Ashish Shah": "Shushilkumar Agarwal",
+            "Non-promoter": "Non-promoter",
+            "60000": "20000",
+            "600000": "200000"
+          },
+          {
+            "28.": "48.",
+            "Aryan Ashish Shah": "Kirti sameer Sawant",
+            "Non-promoter": "Non-promoter",
+            "60000": "10000",
+            "600000": "100000"
+          },
+          {
+            "28.": "49.",
+            "Aryan Ashish Shah": "Kavita Shah",
+            "Non-promoter": "Non-promoter",
+            "60000": "500000",
+            "600000": "5000000"
+          },
+          {
+            "28.": "",
+            "Aryan Ashish Shah": "Total",
+            "Non-promoter": "",
+            "60000": "15280000",
+            "600000": "152800000"
+          }
+        ]
+      },
+      {
+        "page": 34,
+        "table_index": 0,
+        "row_count": 21,
+        "rows": [
+          {
+            "7.": "8.",
+            "Jitendra I patel": "Nanda Dinesh Banger",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "500000",
+            "0.19": "1.87",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "9.",
+            "Jitendra I patel": "Explicit Finance Limited",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "500000",
+            "0.19": "1.87",
+            "-": "Gopal Bhagwatilal Dave",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "10.",
+            "Jitendra I patel": "Alpesh Parasmal Kanugo",
+            "Public/non promoter": "Public/non promoter",
+            "0": "100",
+            "0.00": "0.00",
+            "50000": "500100",
+            "0.19": "1.87",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "11.",
+            "Jitendra I patel": "Ashit Gunvantlal Shah",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "500000",
+            "0.19": "1.87",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "12.",
+            "Jitendra I patel": "Virendra Patel",
+            "Public/non promoter": "Public/non promoter",
+            "0": "197373",
+            "0.00": "3.05",
+            "50000": "1197373",
+            "0.19": "4.47",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "13.",
+            "Jitendra I patel": "Janendrakumar Dulichand Bhardwaj",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "500000",
+            "0.19": "1.87",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "14.",
+            "Jitendra I patel": "Abdulrajjak Ibrahim Mafat",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "50000",
+            "0.19": "0.19",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "15.",
+            "Jitendra I patel": "Anil More",
+            "Public/non promoter": "Public/non promoter",
+            "0": "440",
+            "0.00": "0.01",
+            "50000": "20440",
+            "0.19": "0.08",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "16.",
+            "Jitendra I patel": "Rohit Gandhi",
+            "Public/non promoter": "Public/non promoter",
+            "0": "150",
+            "0.00": "0.00",
+            "50000": "20150",
+            "0.19": "0.08",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "17.",
+            "Jitendra I patel": "Janak Shah",
+            "Public/non promoter": "Public/non promoter",
+            "0": "39",
+            "0.00": "0.00",
+            "50000": "20039",
+            "0.19": "0.07",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "18.",
+            "Jitendra I patel": "Vilash Sinde",
+            "Public/non promoter": "Public/non promoter",
+            "0": "10",
+            "0.00": "0.00",
+            "50000": "20010",
+            "0.19": "0.07",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "19.",
+            "Jitendra I patel": "Rajiv Chaturvedi",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "20000",
+            "0.19": "0.07",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "20.",
+            "Jitendra I patel": "Manisha Anant shah",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "1000000",
+            "0.19": "3.74",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "21.",
+            "Jitendra I patel": "Anant Hasmukhlal Shah",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "1800000",
+            "0.19": "6.73",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "22.",
+            "Jitendra I patel": "Panna Hasmukh Shah",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "200000",
+            "0.19": "0.75",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "23.",
+            "Jitendra I patel": "Hiral sadariya",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "100000",
+            "0.19": "0.37",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "24.",
+            "Jitendra I patel": "Mehul Prakash Smart",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "200000",
+            "0.19": "0.75",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "25.",
+            "Jitendra I patel": "Bharatiben Chetanbhai Patel",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "150000",
+            "0.19": "0.56",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "26.",
+            "Jitendra I patel": "Vaibhav Bhupendra Rathod",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "150000",
+            "0.19": "0.56",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "27.",
+            "Jitendra I patel": "Sanjay Patel",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "150000",
+            "0.19": "0.56",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "7.": "28.",
+            "Jitendra I patel": "Aryan Ashish Shah",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "50000": "60000",
+            "0.19": "0.22",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          }
+        ]
+      },
+      {
+        "page": 35,
+        "table_index": 0,
+        "row_count": 20,
+        "rows": [
+          {
+            "29.": "30.",
+            "Ashish Hasmukhlal Shah": "Darshna Ashish shah",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "60000",
+            "0.22": "0.22",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "31.",
+            "Ashish Hasmukhlal Shah": "Janki Daxeshkumar Shah",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "35000",
+            "0.22": "0.13",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "32.",
+            "Ashish Hasmukhlal Shah": "Preet patel",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "35000",
+            "0.22": "0.13",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "33.",
+            "Ashish Hasmukhlal Shah": "Mehulbhai girishbhai madia",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "35000",
+            "0.22": "0.13",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "34.",
+            "Ashish Hasmukhlal Shah": "Ashutosh upendrabhai patel",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "35000",
+            "0.22": "0.13",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "35.",
+            "Ashish Hasmukhlal Shah": "Kamleshbhai Ashvinbhai Patel",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "35000",
+            "0.22": "0.13",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "36.",
+            "Ashish Hasmukhlal Shah": "Nayan Rameshbhai Trivedi",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "35000",
+            "0.22": "0.13",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "37.",
+            "Ashish Hasmukhlal Shah": "Dhara Nayan Trivedi",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "35000",
+            "0.22": "0.13",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "38.",
+            "Ashish Hasmukhlal Shah": "Tejal Mehul Smart",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "35000",
+            "0.22": "0.13",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "39.",
+            "Ashish Hasmukhlal Shah": "Milan B Doshi",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "200000",
+            "0.22": "0.75",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "40.",
+            "Ashish Hasmukhlal Shah": "Reena Rathod",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "50000",
+            "0.22": "0.19",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "41.",
+            "Ashish Hasmukhlal Shah": "Manorama Ashvin Talati",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "40000",
+            "0.22": "0.15",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "42.",
+            "Ashish Hasmukhlal Shah": "Vishal R Mehta",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "500000",
+            "0.22": "1.87",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "43.",
+            "Ashish Hasmukhlal Shah": "Amee Vishal Mehta",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "500000",
+            "0.22": "1.87",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "44.",
+            "Ashish Hasmukhlal Shah": "Surbhi Jain",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "750000",
+            "0.22": "2.80",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "45.",
+            "Ashish Hasmukhlal Shah": "CG Investment Services LLP",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "750000",
+            "0.22": "2.80",
+            "-": "Vishalkumar Rashnikant Mehta",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "46.",
+            "Ashish Hasmukhlal Shah": "Srinivas Saganti",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "50000",
+            "0.22": "0.19",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "47.",
+            "Ashish Hasmukhlal Shah": "Shushilkumar Agarwal",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "20000",
+            "0.22": "0.07",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "48.",
+            "Ashish Hasmukhlal Shah": "Kirti sameer Sawant",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "10000",
+            "0.22": "0.04",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          },
+          {
+            "29.": "49.",
+            "Ashish Hasmukhlal Shah": "Kavita Shah",
+            "Public/non promoter": "Public/non promoter",
+            "0": "0",
+            "0.00": "0.00",
+            "60000": "500000",
+            "0.22": "1.87",
+            "-": "-",
+            "Public/non promoter_1": "Public/non promoter"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "c4ebaec6-dc26-42af-825f-da2f62db4f75",
     "SCRIP_CD": 544824,
     "XML_NAME": "ANN_544824_C4EBAEC6-DC26-42AF-825F-DA2F62DB4F75",
@@ -8286,42 +9657,6 @@
     "TimeDiff": "00:00:00",
     "Fld_Attachsize": 1517715,
     "SUBCATNAME": "Court Convened Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "991e2440-5ecd-47ea-ac5f-821ecbf688ee",
-    "SCRIP_CD": 523890,
-    "XML_NAME": "ANN_523890_991E2440-5ECD-47EA-AC5F-821ECBF688EE",
-    "NEWSSUB": "DS Kulkarni Developers Ltd - 523890 - Board Meeting Outcome for Held On December 19, 2026",
-    "DT_TM": "2026-12-19T18:23:24.91",
-    "NEWS_DT": "2026-12-19T18:23:24.91",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "de4de361-75b6-49dc-8ed2-236b6bf16362.pdf",
-    "MORE": "",
-    "HEADLINE": "Outcome of Board Meeting held on December 19, 2026.",
-    "CATEGORYNAME": "Others",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/ds-kulkarni-developers-ltd/dskulkarni/523890/",
-    "SLONGNAME": "DS Kulkarni Developers Ltd",
-    "AGENDA_ID": 223,
-    "TotalPageCnt": 7,
-    "News_submission_dt": "2026-12-19T18:23:23",
-    "DissemDT": "2026-12-19T18:23:24.91",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 734145,
-    "SUBCATNAME": "Outcome without intimation",
     "BSENEWSID": null,
     "INVESTOR_PRESENTATION": null,
     "RECORDID": null,
