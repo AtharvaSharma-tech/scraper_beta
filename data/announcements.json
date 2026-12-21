@@ -1,5 +1,997 @@
 [
   {
+    "NEWSID": "bfae4ee2-09ac-49da-bf1f-dd8ac29f0cb8",
+    "SCRIP_CD": 545051,
+    "XML_NAME": "ANN_545051_BFAE4EE2-09AC-49DA-BF1F-DD8AC29F0CB8",
+    "NEWSSUB": "Travelstack Tech Ltd - 545051 - Financial Results For The Period Ended September 30, 2026",
+    "DT_TM": "2026-12-22T00:27:07.7",
+    "NEWS_DT": "2026-12-22T00:27:07.7",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
+    "MORE": "",
+    "HEADLINE": "Travelstack Tech Limited has informed the Exchange regarding Financial Results for the period ended September 30, 2026.",
+    "CATEGORYNAME": "Result",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/travelstack-tech-ltd/travelplus/545051/",
+    "SLONGNAME": "Travelstack Tech Ltd",
+    "AGENDA_ID": 30,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-22T00:27:07",
+    "DissemDT": "2026-12-22T00:27:07.7",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 8988524,
+    "SUBCATNAME": "Financial Results",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Board approval of interim results (Dec 21 2026):** The Board approved the unaudited financial results for the quarter and the half‑year ended 30 September 2026, and recorded the limited‑review reports of the statutory auditors, which found no material misstatement.  \n\n- **Shareholder vote on employee stock plan:** The Board also approved the issuance of a postal ballot to seek shareholder consent for ratifying the “Casa2 Stays Employee Stock Option Plan 2017.”  \n\n*No specific monetary figures or detailed financial metrics were disclosed in the announcement.*",
+    "key_metrics": {
+      "revenue": "2",
+      "net_profit": "",
+      "operating_profit": "",
+      "total_assets": "384.4",
+      "total_equity": "206.5",
+      "total_debt": "4",
+      "face_value": "1",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 12,
+        "rows": [
+          {
+            "Particulars": "ASSETS NON-CURRENT ASSETS (a) Property, plant and equipment (b) Right-of-use asset (c) Intangible assets (d) Financial assets (i) Other financial assets (e) Deferred tax assets (Net) (f) Income tax assets (Net) (g) Other non current assets TOTAL NON-CURRENT ASSETS (A) CURRENT ASSETS (a) Financial assets (i) Investments (ii) Trade receivables (iii) Cash and cash equivalents (iv) Bank balances other than (iii) above (v) Other financial assets (b) Other current assets TOTAL CURRENT ASSETS (B) TOTAL ASSETS (A+B) EQUITY AND LIABILITIES EQUITY (a) Equity share capital (b) Instruments entirely equity in nature (c) Other Equity TOTAL EQUITY (C) LIABILITIES NON-CURRENT LIABILITIES (a) Financial Liabilities (i) Borrowings (ii) Lease Liabilities (b) Provisions TOTAL NON CURRENT LIABILITIES (D) CURRENT LIABILITIES (a) Financial liabilities (i) Borrowings (ii) Lease Liabilities (iii) Trade payables - Total Outstanding dues to micro & small enterprises - Total Outstanding dues to creditors other than micro & small enterprises (iv) Other financial liabilities (b) Other current liabilities (c) Provisions TOTAL CURRENT LIABILITIES (E) TOTAL EQUITY AND LIABILITIES (C+D+E)",
+            "As at September 30, 2026 (Unaudited)": "4.90 6 5.56 0.18 5 5.61 3 69.08 1 62.55 1 1.50",
+            "As at March 31, 2026 (Audited)": "5.75 80.99 0.26 60.61 3 75.08 2 01.69 10.81"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "669.38",
+            "As at March 31, 2026 (Audited)": "7 35.19"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "7 1.63 1,315.33 1 78.34 1,056.21 7 7.14 4 76.39",
+            "As at March 31, 2026 (Audited)": "25.37 9 55.48 33.30 9 40.31 1 05.47 4 27.20"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "3,175.04",
+            "As at March 31, 2026 (Audited)": "2 ,487.13"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "3,844.42",
+            "As at March 31, 2026 (Audited)": "3 ,222.32"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "1 41.69 - 1,923.31",
+            "As at March 31, 2026 (Audited)": "41.14 63.34 1,829.97"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "2,065.00",
+            "As at March 31, 2026 (Audited)": "1 ,934.45"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "4 8.16 4 6.15 4 7.42",
+            "As at March 31, 2026 (Audited)": "- 64.44 44.30"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "141.73",
+            "As at March 31, 2026 (Audited)": "108.74"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "1,050.16 3 5.36 1.82 2 18.19 261.91 6 2.47 7.78",
+            "As at March 31, 2026 (Audited)": "8 00.34 32.97 0.66 1 63.14 81.22 93.67 7.13"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "1,637.69",
+            "As at March 31, 2026 (Audited)": "1 ,179.13"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "3,844.42",
+            "As at March 31, 2026 (Audited)": "3 ,222.32"
+          }
+        ]
+      },
+      {
+        "page": 27,
+        "table_index": 1,
+        "row_count": 8,
+        "rows": [
+          {
+            "₹ Cr": "Adjusted EBITDA",
+            "Q2 FY2": "6.",
+            "6 Q2 FY2": "6 12.",
+            "7 H1 FY26": "2 8.1",
+            "H1 FY27": "20.3"
+          },
+          {
+            "₹ Cr": "Share-based payments (non-cash) (4.0) (2.3) (7.6) (4.2)",
+            "Q2 FY2": "",
+            "6 Q2 FY2": "",
+            "7 H1 FY26": "",
+            "H1 FY27": ""
+          },
+          {
+            "₹ Cr": "Depreciation and amortisation (1.2) (0.9) (2.4) (1.7)",
+            "Q2 FY2": "",
+            "6 Q2 FY2": "",
+            "7 H1 FY26": "",
+            "H1 FY27": ""
+          },
+          {
+            "₹ Cr": "Finance costs (1.9) (2.7) (3.3) (5.2)",
+            "Q2 FY2": "",
+            "6 Q2 FY2": "",
+            "7 H1 FY26": "",
+            "H1 FY27": ""
+          },
+          {
+            "₹ Cr": "Profit / (loss) before tax",
+            "Q2 FY2": "(0.5",
+            "6 Q2 FY2": ") 6.3",
+            "7 H1 FY26": "(5.2)",
+            "H1 FY27": "9.3"
+          },
+          {
+            "₹ Cr": "Tax credit / (charge) 37.4 (0.6) 37.4 (0.6)",
+            "Q2 FY2": "",
+            "6 Q2 FY2": "",
+            "7 H1 FY26": "",
+            "H1 FY27": ""
+          },
+          {
+            "₹ Cr": "Reported PAT",
+            "Q2 FY2": "36.",
+            "6 Q2 FY2": "9 5.8",
+            "7 H1 FY26": "32.2",
+            "H1 FY27": "8.7"
+          },
+          {
+            "₹ Cr": "Adjusted PAT",
+            "Q2 FY2": "3.",
+            "6 Q2 FY2": "6 8.6",
+            "7 H1 FY26": "2.4",
+            "H1 FY27": "13.5"
+          }
+        ]
+      },
+      {
+        "page": 32,
+        "table_index": 1,
+        "row_count": 15,
+        "rows": [
+          {
+            "Particulars (₹ Cr)": "Revenue from operations 277.3 219.5 26.3% 233.3 18.8% 510.6 400.4 27.5%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Service cost 230.0 180.3 27.6% 191.8 20.0% 421.8 327.5 28.8%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Gross profit",
+            "Q2 FY2": "47.",
+            "7 Q2 FY2": "2 39.",
+            "6 YoY": "2 20.6%",
+            "Q1 FY2": "41.",
+            "7 QoQ": "6 13.6%",
+            "H1 FY27": "88.8",
+            "H1 FY26": "72.8",
+            "YoY": "21.9%"
+          },
+          {
+            "Particulars (₹ Cr)": "Employee expenses (excl. ESOP) 20.9 21.2 (1.2%) 20.3 2.9% 41.3 41.2 0.3%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Other expenses 16.1 13.4 20.4% 15.8 2.2% 31.9 27.5 15.8%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Other income 2.0 2.0 (2.9%) 2.7 (27.2%) 4.7 3.9 19.0%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Adjusted EBITDA¹",
+            "Q2 FY2": "12.",
+            "7 Q2 FY2": "2 6.",
+            "6 YoY": "6 83.2%",
+            "Q1 FY2": "8.",
+            "7 QoQ": "2 48.7%",
+            "H1 FY27": "20.3",
+            "H1 FY26": "8.1",
+            "YoY": "2.5x"
+          },
+          {
+            "Particulars (₹ Cr)": "ESOP expense (non-cash) 2.3 4.0 (42.5%) 1.9 24.4% 4.2 7.6 (44.9%)",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "EBITDA²",
+            "Q2 FY2": "9.",
+            "7 Q2 FY2": "8 2.",
+            "6 YoY": "6 3.8x",
+            "Q1 FY2": "6.",
+            "7 QoQ": "3 56.0%",
+            "H1 FY27": "16.2",
+            "H1 FY26": "0.5",
+            "YoY": "n.m."
+          },
+          {
+            "Particulars (₹ Cr)": "Depreciation and amortisation 0.9 1.2 (28.3%) 0.9 0.9% 1.7 2.4 (28.7%)",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Finance costs 2.7 1.9 42.6% 2.5 7.7% 5.2 3.3 55.6%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Exceptional items – – – – –",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Profit / (loss) before tax",
+            "Q2 FY2": "6.",
+            "7 Q2 FY2": "3 (0.5",
+            "6 YoY": ") n.m.",
+            "Q1 FY2": "3.",
+            "7 QoQ": "0 2.1x",
+            "H1 FY27": "9.3",
+            "H1 FY26": "(5.2)",
+            "YoY": "n.m."
+          },
+          {
+            "Particulars (₹ Cr)": "Tax credit / (expense)³ (0.6) 37.4 – (0.6) 37.4",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Profit / (loss) after tax",
+            "Q2 FY2": "5.",
+            "7 Q2 FY2": "8 36.",
+            "6 YoY": "9 n.m.",
+            "Q1 FY2": "3.",
+            "7 QoQ": "0 1.9x",
+            "H1 FY27": "8.7",
+            "H1 FY26": "32.2",
+            "YoY": "n.m."
+          }
+        ]
+      },
+      {
+        "page": 33,
+        "table_index": 2,
+        "row_count": 10,
+        "rows": [
+          {
+            "Equity & Liabilities (₹ Cr)": "Share capital³ 14.2 10.4",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Other equity 192.3 183.0",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Total equity",
+            "Sep-26": "206.5",
+            "Mar-26": "193.4"
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Lease liabilities 8.2 9.7",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Borrowings 109.8 80.0",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Trade payables 22.0 16.4",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Statutory dues 2.7 3.0",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Other liabilities⁴ 29.8 14.5",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Provisions 5.5 5.1",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Total equity and liabilities",
+            "Sep-26": "384.4",
+            "Mar-26": "322.2"
+          }
+        ]
+      },
+      {
+        "page": 34,
+        "table_index": 1,
+        "row_count": 14,
+        "rows": [
+          {
+            "col_1": "ax 9.3 (5.2) 5.6",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "yments 4.2 7.6 15.6",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "d amortisation 1.7 2.4 4.4",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": ", net of interest income 1.0 (0.2) (0.0)",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "0.6 1.0 2.8",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "before working capital",
+            "H1 FY27": "16.8",
+            "H1 FY26": "5.6",
+            "FY26": "28.3"
+          },
+          {
+            "col_1": "in working capital (21.1) (13.7) (54.9)",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "fund, net 3.9 (3.2) (9.3)",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "d in) operating activities",
+            "H1 FY27": "(0.5)",
+            "H1 FY26": "(11.3)",
+            "FY26": "(35.9)"
+          },
+          {
+            "col_1": "d in) investing activities²",
+            "H1 FY27": "(8.9)",
+            "H1 FY26": "4.5",
+            "FY26": "(1.5)"
+          },
+          {
+            "col_1": "ing activities",
+            "H1 FY27": "23.9",
+            "H1 FY26": "4.8",
+            "FY26": "34.0"
+          },
+          {
+            "col_1": "ase) in cash and cash equivalents 14.5 (2.0) (3.3)",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "lents at period end 17.8 4.7 3.3",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "ces at period end³ 123.5 94.1 97.4",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "b40ac87c-7b31-4c71-ad3e-4bd5770b1340",
+    "SCRIP_CD": 545051,
+    "XML_NAME": "ANN_545051_B40AC87C-7B31-4C71-AD3E-4BD5770B1340",
+    "NEWSSUB": "Travelstack Tech Ltd - 545051 - Board Meeting Outcome for Outcome Of The Board Meeting",
+    "DT_TM": "2026-12-22T00:17:36.723",
+    "NEWS_DT": "2026-12-22T00:17:36.723",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "074aef1f-4c4a-4405-96c9-2d92d83154dc.pdf",
+    "MORE": "",
+    "HEADLINE": "Travelstack Tech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "CATEGORYNAME": "Board Meeting",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/travelstack-tech-ltd/travelplus/545051/",
+    "SLONGNAME": "Travelstack Tech Ltd",
+    "AGENDA_ID": 198,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-22T00:17:30",
+    "DissemDT": "2026-12-22T00:17:36.723",
+    "TimeDiff": "00:00:06",
+    "Fld_Attachsize": 8988524,
+    "SUBCATNAME": "Outcome of Board Meeting",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Board meeting (21 Dec 2026)** – The directors approved the unaudited financial results for the quarter and the half‑year ended 30 Sept 2026 (the results were reviewed by the statutory auditors, but no specific revenue,",
+    "key_metrics": {
+      "revenue": "2",
+      "net_profit": "",
+      "operating_profit": "",
+      "total_assets": "384.4",
+      "total_equity": "206.5",
+      "total_debt": "4",
+      "face_value": "1",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 12,
+        "rows": [
+          {
+            "Particulars": "ASSETS NON-CURRENT ASSETS (a) Property, plant and equipment (b) Right-of-use asset (c) Intangible assets (d) Financial assets (i) Other financial assets (e) Deferred tax assets (Net) (f) Income tax assets (Net) (g) Other non current assets TOTAL NON-CURRENT ASSETS (A) CURRENT ASSETS (a) Financial assets (i) Investments (ii) Trade receivables (iii) Cash and cash equivalents (iv) Bank balances other than (iii) above (v) Other financial assets (b) Other current assets TOTAL CURRENT ASSETS (B) TOTAL ASSETS (A+B) EQUITY AND LIABILITIES EQUITY (a) Equity share capital (b) Instruments entirely equity in nature (c) Other Equity TOTAL EQUITY (C) LIABILITIES NON-CURRENT LIABILITIES (a) Financial Liabilities (i) Borrowings (ii) Lease Liabilities (b) Provisions TOTAL NON CURRENT LIABILITIES (D) CURRENT LIABILITIES (a) Financial liabilities (i) Borrowings (ii) Lease Liabilities (iii) Trade payables - Total Outstanding dues to micro & small enterprises - Total Outstanding dues to creditors other than micro & small enterprises (iv) Other financial liabilities (b) Other current liabilities (c) Provisions TOTAL CURRENT LIABILITIES (E) TOTAL EQUITY AND LIABILITIES (C+D+E)",
+            "As at September 30, 2026 (Unaudited)": "4.90 6 5.56 0.18 5 5.61 3 69.08 1 62.55 1 1.50",
+            "As at March 31, 2026 (Audited)": "5.75 80.99 0.26 60.61 3 75.08 2 01.69 10.81"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "669.38",
+            "As at March 31, 2026 (Audited)": "7 35.19"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "7 1.63 1,315.33 1 78.34 1,056.21 7 7.14 4 76.39",
+            "As at March 31, 2026 (Audited)": "25.37 9 55.48 33.30 9 40.31 1 05.47 4 27.20"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "3,175.04",
+            "As at March 31, 2026 (Audited)": "2 ,487.13"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "3,844.42",
+            "As at March 31, 2026 (Audited)": "3 ,222.32"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "1 41.69 - 1,923.31",
+            "As at March 31, 2026 (Audited)": "41.14 63.34 1,829.97"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "2,065.00",
+            "As at March 31, 2026 (Audited)": "1 ,934.45"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "4 8.16 4 6.15 4 7.42",
+            "As at March 31, 2026 (Audited)": "- 64.44 44.30"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "141.73",
+            "As at March 31, 2026 (Audited)": "108.74"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "1,050.16 3 5.36 1.82 2 18.19 261.91 6 2.47 7.78",
+            "As at March 31, 2026 (Audited)": "8 00.34 32.97 0.66 1 63.14 81.22 93.67 7.13"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "1,637.69",
+            "As at March 31, 2026 (Audited)": "1 ,179.13"
+          },
+          {
+            "Particulars": "",
+            "As at September 30, 2026 (Unaudited)": "3,844.42",
+            "As at March 31, 2026 (Audited)": "3 ,222.32"
+          }
+        ]
+      },
+      {
+        "page": 27,
+        "table_index": 1,
+        "row_count": 8,
+        "rows": [
+          {
+            "₹ Cr": "Adjusted EBITDA",
+            "Q2 FY2": "6.",
+            "6 Q2 FY2": "6 12.",
+            "7 H1 FY26": "2 8.1",
+            "H1 FY27": "20.3"
+          },
+          {
+            "₹ Cr": "Share-based payments (non-cash) (4.0) (2.3) (7.6) (4.2)",
+            "Q2 FY2": "",
+            "6 Q2 FY2": "",
+            "7 H1 FY26": "",
+            "H1 FY27": ""
+          },
+          {
+            "₹ Cr": "Depreciation and amortisation (1.2) (0.9) (2.4) (1.7)",
+            "Q2 FY2": "",
+            "6 Q2 FY2": "",
+            "7 H1 FY26": "",
+            "H1 FY27": ""
+          },
+          {
+            "₹ Cr": "Finance costs (1.9) (2.7) (3.3) (5.2)",
+            "Q2 FY2": "",
+            "6 Q2 FY2": "",
+            "7 H1 FY26": "",
+            "H1 FY27": ""
+          },
+          {
+            "₹ Cr": "Profit / (loss) before tax",
+            "Q2 FY2": "(0.5",
+            "6 Q2 FY2": ") 6.3",
+            "7 H1 FY26": "(5.2)",
+            "H1 FY27": "9.3"
+          },
+          {
+            "₹ Cr": "Tax credit / (charge) 37.4 (0.6) 37.4 (0.6)",
+            "Q2 FY2": "",
+            "6 Q2 FY2": "",
+            "7 H1 FY26": "",
+            "H1 FY27": ""
+          },
+          {
+            "₹ Cr": "Reported PAT",
+            "Q2 FY2": "36.",
+            "6 Q2 FY2": "9 5.8",
+            "7 H1 FY26": "32.2",
+            "H1 FY27": "8.7"
+          },
+          {
+            "₹ Cr": "Adjusted PAT",
+            "Q2 FY2": "3.",
+            "6 Q2 FY2": "6 8.6",
+            "7 H1 FY26": "2.4",
+            "H1 FY27": "13.5"
+          }
+        ]
+      },
+      {
+        "page": 32,
+        "table_index": 1,
+        "row_count": 15,
+        "rows": [
+          {
+            "Particulars (₹ Cr)": "Revenue from operations 277.3 219.5 26.3% 233.3 18.8% 510.6 400.4 27.5%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Service cost 230.0 180.3 27.6% 191.8 20.0% 421.8 327.5 28.8%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Gross profit",
+            "Q2 FY2": "47.",
+            "7 Q2 FY2": "2 39.",
+            "6 YoY": "2 20.6%",
+            "Q1 FY2": "41.",
+            "7 QoQ": "6 13.6%",
+            "H1 FY27": "88.8",
+            "H1 FY26": "72.8",
+            "YoY": "21.9%"
+          },
+          {
+            "Particulars (₹ Cr)": "Employee expenses (excl. ESOP) 20.9 21.2 (1.2%) 20.3 2.9% 41.3 41.2 0.3%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Other expenses 16.1 13.4 20.4% 15.8 2.2% 31.9 27.5 15.8%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Other income 2.0 2.0 (2.9%) 2.7 (27.2%) 4.7 3.9 19.0%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Adjusted EBITDA¹",
+            "Q2 FY2": "12.",
+            "7 Q2 FY2": "2 6.",
+            "6 YoY": "6 83.2%",
+            "Q1 FY2": "8.",
+            "7 QoQ": "2 48.7%",
+            "H1 FY27": "20.3",
+            "H1 FY26": "8.1",
+            "YoY": "2.5x"
+          },
+          {
+            "Particulars (₹ Cr)": "ESOP expense (non-cash) 2.3 4.0 (42.5%) 1.9 24.4% 4.2 7.6 (44.9%)",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "EBITDA²",
+            "Q2 FY2": "9.",
+            "7 Q2 FY2": "8 2.",
+            "6 YoY": "6 3.8x",
+            "Q1 FY2": "6.",
+            "7 QoQ": "3 56.0%",
+            "H1 FY27": "16.2",
+            "H1 FY26": "0.5",
+            "YoY": "n.m."
+          },
+          {
+            "Particulars (₹ Cr)": "Depreciation and amortisation 0.9 1.2 (28.3%) 0.9 0.9% 1.7 2.4 (28.7%)",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Finance costs 2.7 1.9 42.6% 2.5 7.7% 5.2 3.3 55.6%",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Exceptional items – – – – –",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Profit / (loss) before tax",
+            "Q2 FY2": "6.",
+            "7 Q2 FY2": "3 (0.5",
+            "6 YoY": ") n.m.",
+            "Q1 FY2": "3.",
+            "7 QoQ": "0 2.1x",
+            "H1 FY27": "9.3",
+            "H1 FY26": "(5.2)",
+            "YoY": "n.m."
+          },
+          {
+            "Particulars (₹ Cr)": "Tax credit / (expense)³ (0.6) 37.4 – (0.6) 37.4",
+            "Q2 FY2": "",
+            "7 Q2 FY2": "",
+            "6 YoY": "",
+            "Q1 FY2": "",
+            "7 QoQ": "",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "YoY": ""
+          },
+          {
+            "Particulars (₹ Cr)": "Profit / (loss) after tax",
+            "Q2 FY2": "5.",
+            "7 Q2 FY2": "8 36.",
+            "6 YoY": "9 n.m.",
+            "Q1 FY2": "3.",
+            "7 QoQ": "0 1.9x",
+            "H1 FY27": "8.7",
+            "H1 FY26": "32.2",
+            "YoY": "n.m."
+          }
+        ]
+      },
+      {
+        "page": 33,
+        "table_index": 2,
+        "row_count": 10,
+        "rows": [
+          {
+            "Equity & Liabilities (₹ Cr)": "Share capital³ 14.2 10.4",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Other equity 192.3 183.0",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Total equity",
+            "Sep-26": "206.5",
+            "Mar-26": "193.4"
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Lease liabilities 8.2 9.7",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Borrowings 109.8 80.0",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Trade payables 22.0 16.4",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Statutory dues 2.7 3.0",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Other liabilities⁴ 29.8 14.5",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Provisions 5.5 5.1",
+            "Sep-26": "",
+            "Mar-26": ""
+          },
+          {
+            "Equity & Liabilities (₹ Cr)": "Total equity and liabilities",
+            "Sep-26": "384.4",
+            "Mar-26": "322.2"
+          }
+        ]
+      },
+      {
+        "page": 34,
+        "table_index": 1,
+        "row_count": 14,
+        "rows": [
+          {
+            "col_1": "ax 9.3 (5.2) 5.6",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "yments 4.2 7.6 15.6",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "d amortisation 1.7 2.4 4.4",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": ", net of interest income 1.0 (0.2) (0.0)",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "0.6 1.0 2.8",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "before working capital",
+            "H1 FY27": "16.8",
+            "H1 FY26": "5.6",
+            "FY26": "28.3"
+          },
+          {
+            "col_1": "in working capital (21.1) (13.7) (54.9)",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "fund, net 3.9 (3.2) (9.3)",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "d in) operating activities",
+            "H1 FY27": "(0.5)",
+            "H1 FY26": "(11.3)",
+            "FY26": "(35.9)"
+          },
+          {
+            "col_1": "d in) investing activities²",
+            "H1 FY27": "(8.9)",
+            "H1 FY26": "4.5",
+            "FY26": "(1.5)"
+          },
+          {
+            "col_1": "ing activities",
+            "H1 FY27": "23.9",
+            "H1 FY26": "4.8",
+            "FY26": "34.0"
+          },
+          {
+            "col_1": "ase) in cash and cash equivalents 14.5 (2.0) (3.3)",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "lents at period end 17.8 4.7 3.3",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          },
+          {
+            "col_1": "ces at period end³ 123.5 94.1 97.4",
+            "H1 FY27": "",
+            "H1 FY26": "",
+            "FY26": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "fc5ba109-8580-4001-8753-5573796492ae",
     "SCRIP_CD": 544995,
     "XML_NAME": "ANN_544995_FC5BA109-8580-4001-8753-5573796492AE",
@@ -15916,120 +16908,5 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
-  },
-  {
-    "NEWSID": "62230739-ca69-4e78-bbff-8fb35ab2f960",
-    "SCRIP_CD": 540404,
-    "XML_NAME": "ANN_540404_62230739-CA69-4E78-BBFF-8FB35AB2F960",
-    "NEWSSUB": "Prime Fresh Ltd - 540404 - Announcement under Regulation 30 (LODR)-Investor Presentation",
-    "DT_TM": "2026-12-21T18:41:40.85",
-    "NEWS_DT": "2026-12-21T18:41:40.85",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "0a41e95c-111b-42a9-9615-e5cfae095b84.pdf",
-    "MORE": "",
-    "HEADLINE": "Revised Investor Presentation Q2/H1-FY27",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/prime-fresh-ltd/primefresh/540404/",
-    "SLONGNAME": "Prime Fresh Ltd",
-    "AGENDA_ID": 120,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-21T18:41:40",
-    "DissemDT": "2026-12-21T18:41:40.85",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 20989941,
-    "SUBCATNAME": "Investor Presentation",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "",
-      "net_profit": "48 mn",
-      "operating_profit": "6",
-      "total_equity": "1091.0",
-      "total_debt": "13.9",
-      "eps": "3.18",
-      "roce": "19",
-      "roe": "17",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "2200b70a-e5da-4bb7-89ac-66fe1db96a8b",
-    "SCRIP_CD": 544886,
-    "XML_NAME": "ANN_544886_2200B70A-E5DA-4BB7-89AC-66FE1DB96A8B",
-    "NEWSSUB": "Tempsens Instruments (India) Ltd - 544886 - Announcement under Regulation 30 (LODR)-Change in Management",
-    "DT_TM": "2026-12-21T18:41:39.027",
-    "NEWS_DT": "2026-12-21T18:41:39.027",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "0445fe9f-fece-40b4-ac95-61eb9633aac7.pdf",
-    "MORE": "",
-    "HEADLINE": "Cessation of M/s Ashok Kumar Mehta & Associates, as internal Auditor of the Company with effect from December 21, 2026",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/tempsens-instruments-(india)-ltd/tempsens/544886/",
-    "SLONGNAME": "Tempsens Instruments (India) Ltd",
-    "AGENDA_ID": 124,
-    "TotalPageCnt": 12,
-    "News_submission_dt": "2026-12-21T18:41:39",
-    "DissemDT": "2026-12-21T18:41:39.027",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 2916103,
-    "SUBCATNAME": "Change in Management",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 2,
-        "table_index": 0,
-        "row_count": 5,
-        "rows": [
-          {
-            "Sr. No": "1",
-            "Particulars": "Name of Internal Auditor",
-            "Details": "M/S ASHOK KUMAR MEHTA & ASSOCIATES, Chartered Accountants, (FRN: 011191C)"
-          },
-          {
-            "Sr. No": "2",
-            "Particulars": "Reason for change viz. appointment, resignation, removal, death or otherwise",
-            "Details": "Resignation of Internal Auditor due to pre-occupation and other personal reasons."
-          },
-          {
-            "Sr. No": "3",
-            "Particulars": "Date of appointment / cessation (as applicable) & term of appointment",
-            "Details": "Date of Cessation: December 21, 2026."
-          },
-          {
-            "Sr. No": "4",
-            "Particulars": "Brief profile (in case of appointment)",
-            "Details": "Not Applicable"
-          },
-          {
-            "Sr. No": "5",
-            "Particulars": "Disclosure of relationships between directors (in case of appointment of Auditor)",
-            "Details": "Not Applicable"
-          }
-        ]
-      }
-    ]
   }
 ]
