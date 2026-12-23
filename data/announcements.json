@@ -1,5 +1,895 @@
 [
   {
+    "NEWSID": "ae70cab6-e653-4525-9483-bc7f5a4d019f",
+    "SCRIP_CD": 544802,
+    "XML_NAME": "ANN_544802_AE70CAB6-E653-4525-9483-BC7F5A4D019F",
+    "NEWSSUB": "Waterways Leisure Tourism Ltd - 544802 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
+    "DT_TM": "2026-12-23T20:56:35.947",
+    "NEWS_DT": "2026-12-23T20:56:35.947",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "9c66ad6b-8591-4db8-9848-a2193811002d.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find attached Postal Ballot outcome dated December 23, 2026 i.e. Scrutinizer Report and Voting Results",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/waterways-leisure-tourism-ltd/cordelia/544802/",
+    "SLONGNAME": "Waterways Leisure Tourism Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 19,
+    "News_submission_dt": "2026-12-23T20:56:35",
+    "DissemDT": "2026-12-23T20:56:35.947",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 2402708,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 17,
+        "rows": [
+          {
+            "Waterways Leisure Tourism Limited": "Resolution Required :Ordinary",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "1 - Appointment of Mr. Nishikant Upadhyay (DIN: 07779721) as a Director of the Company",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Whether promoter/ promoter group are interested in the agenda/resolution?",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Category",
+            "col_2": "Mode of Voting",
+            "col_3": "No. of shares held",
+            "col_4": "No. of votes polled",
+            "col_5": "% of Votes Polled on outstanding shares",
+            "col_6": "No. of Votes – in favour",
+            "col_7": "No. of Votes –Against",
+            "col_8": "% of Votes in favour on votes polled",
+            "col_9": "% of Votes against on votes polled"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "",
+            "col_3": "[1]",
+            "col_4": "[2]",
+            "col_5": "[3]={[2]/[1]}*100",
+            "col_6": "[4]",
+            "col_7": "[5]",
+            "col_8": "[6]={[4]/[2]}*100",
+            "col_9": "[7]={[5]/[2]}*100"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Promoter and Promoter Group",
+            "col_2": "E-Voting",
+            "col_3": "646819800",
+            "col_4": "646819800",
+            "col_5": "100.0000",
+            "col_6": "646819800",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "646819800",
+            "col_5": "100.0000",
+            "col_6": "646819800",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Public Institutions",
+            "col_2": "E-Voting",
+            "col_3": "24679250",
+            "col_4": "1774830",
+            "col_5": "7.1916",
+            "col_6": "1774830",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "1774830",
+            "col_5": "7.1916",
+            "col_6": "1774830",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Public Non Institutions",
+            "col_2": "E-Voting",
+            "col_3": "52446380",
+            "col_4": "2018572",
+            "col_5": "3.8488",
+            "col_6": "2018192",
+            "col_7": "380",
+            "col_8": "99.9812",
+            "col_9": "0.0188"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "2018572",
+            "col_5": "3.8488",
+            "col_6": "2018192",
+            "col_7": "380",
+            "col_8": "99.9812",
+            "col_9": "0.0188"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Total",
+            "col_2": "",
+            "col_3": "723945430",
+            "col_4": "650613202",
+            "col_5": "89.8705",
+            "col_6": "650612822",
+            "col_7": "380",
+            "col_8": "99.9999",
+            "col_9": "0.0001"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 0,
+        "row_count": 17,
+        "rows": [
+          {
+            "Waterways Leisure Tourism Limited": "Resolution Required :Special",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "2 - Appointment of, and payment of Remuneration to, Mr. Nishikant Upadhyay (DIN: 07779721) as an Executive Director & CFO of the Company",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Whether promoter/ promoter group are interested in the agenda/resolution?",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Category",
+            "col_2": "Mode of Voting",
+            "col_3": "No. of shares held",
+            "col_4": "No. of votes polled",
+            "col_5": "% of Votes Polled on outstanding shares",
+            "col_6": "No. of Votes – in favour",
+            "col_7": "No. of Votes –Against",
+            "col_8": "% of Votes in favour on votes polled",
+            "col_9": "% of Votes against on votes polled"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "",
+            "col_3": "[1]",
+            "col_4": "[2]",
+            "col_5": "[3]={[2]/[1]}*100",
+            "col_6": "[4]",
+            "col_7": "[5]",
+            "col_8": "[6]={[4]/[2]}*100",
+            "col_9": "[7]={[5]/[2]}*100"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Promoter and Promoter Group",
+            "col_2": "E-Voting",
+            "col_3": "646819800",
+            "col_4": "646819800",
+            "col_5": "100.0000",
+            "col_6": "646819800",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "646819800",
+            "col_5": "100.0000",
+            "col_6": "646819800",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Public Institutions",
+            "col_2": "E-Voting",
+            "col_3": "24679250",
+            "col_4": "1774830",
+            "col_5": "7.1916",
+            "col_6": "1774830",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "1774830",
+            "col_5": "7.1916",
+            "col_6": "1774830",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Public Non Institutions",
+            "col_2": "E-Voting",
+            "col_3": "52446380",
+            "col_4": "2018572",
+            "col_5": "3.8488",
+            "col_6": "2018192",
+            "col_7": "380",
+            "col_8": "99.9812",
+            "col_9": "0.0188"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "2018572",
+            "col_5": "3.8488",
+            "col_6": "2018192",
+            "col_7": "380",
+            "col_8": "99.9812",
+            "col_9": "0.0188"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Total",
+            "col_2": "",
+            "col_3": "723945430",
+            "col_4": "650613202",
+            "col_5": "89.8705",
+            "col_6": "650612822",
+            "col_7": "380",
+            "col_8": "99.9999",
+            "col_9": "0.0001"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "2b692391-2db2-4c3b-85b1-de3103099528",
+    "SCRIP_CD": 544802,
+    "XML_NAME": "ANN_544802_2B692391-2DB2-4C3B-85B1-DE3103099528",
+    "NEWSSUB": "Waterways Leisure Tourism Ltd - 544802 -  Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+    "DT_TM": "2026-12-23T20:53:57.43",
+    "NEWS_DT": "2026-12-23T20:53:57.43",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "7443edf6-1930-426e-8f12-efed134b62ed.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find the attached Postal Ballot Outcome dated December 23, 2026 i.e. Scrutinizer Report and Voting Results.",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/waterways-leisure-tourism-ltd/cordelia/544802/",
+    "SLONGNAME": "Waterways Leisure Tourism Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 19,
+    "News_submission_dt": "2026-12-23T20:53:57",
+    "DissemDT": "2026-12-23T20:53:57.43",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 2402708,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 7,
+        "table_index": 0,
+        "row_count": 17,
+        "rows": [
+          {
+            "Waterways Leisure Tourism Limited": "Resolution Required :Ordinary",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "1 - Appointment of Mr. Nishikant Upadhyay (DIN: 07779721) as a Director of the Company",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Whether promoter/ promoter group are interested in the agenda/resolution?",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Category",
+            "col_2": "Mode of Voting",
+            "col_3": "No. of shares held",
+            "col_4": "No. of votes polled",
+            "col_5": "% of Votes Polled on outstanding shares",
+            "col_6": "No. of Votes – in favour",
+            "col_7": "No. of Votes –Against",
+            "col_8": "% of Votes in favour on votes polled",
+            "col_9": "% of Votes against on votes polled"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "",
+            "col_3": "[1]",
+            "col_4": "[2]",
+            "col_5": "[3]={[2]/[1]}*100",
+            "col_6": "[4]",
+            "col_7": "[5]",
+            "col_8": "[6]={[4]/[2]}*100",
+            "col_9": "[7]={[5]/[2]}*100"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Promoter and Promoter Group",
+            "col_2": "E-Voting",
+            "col_3": "646819800",
+            "col_4": "646819800",
+            "col_5": "100.0000",
+            "col_6": "646819800",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "646819800",
+            "col_5": "100.0000",
+            "col_6": "646819800",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Public Institutions",
+            "col_2": "E-Voting",
+            "col_3": "24679250",
+            "col_4": "1774830",
+            "col_5": "7.1916",
+            "col_6": "1774830",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "1774830",
+            "col_5": "7.1916",
+            "col_6": "1774830",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Public Non Institutions",
+            "col_2": "E-Voting",
+            "col_3": "52446380",
+            "col_4": "2018572",
+            "col_5": "3.8488",
+            "col_6": "2018192",
+            "col_7": "380",
+            "col_8": "99.9812",
+            "col_9": "0.0188"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "2018572",
+            "col_5": "3.8488",
+            "col_6": "2018192",
+            "col_7": "380",
+            "col_8": "99.9812",
+            "col_9": "0.0188"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Total",
+            "col_2": "",
+            "col_3": "723945430",
+            "col_4": "650613202",
+            "col_5": "89.8705",
+            "col_6": "650612822",
+            "col_7": "380",
+            "col_8": "99.9999",
+            "col_9": "0.0001"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 0,
+        "row_count": 17,
+        "rows": [
+          {
+            "Waterways Leisure Tourism Limited": "Resolution Required :Special",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "2 - Appointment of, and payment of Remuneration to, Mr. Nishikant Upadhyay (DIN: 07779721) as an Executive Director & CFO of the Company",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Whether promoter/ promoter group are interested in the agenda/resolution?",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Category",
+            "col_2": "Mode of Voting",
+            "col_3": "No. of shares held",
+            "col_4": "No. of votes polled",
+            "col_5": "% of Votes Polled on outstanding shares",
+            "col_6": "No. of Votes – in favour",
+            "col_7": "No. of Votes –Against",
+            "col_8": "% of Votes in favour on votes polled",
+            "col_9": "% of Votes against on votes polled"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "",
+            "col_3": "[1]",
+            "col_4": "[2]",
+            "col_5": "[3]={[2]/[1]}*100",
+            "col_6": "[4]",
+            "col_7": "[5]",
+            "col_8": "[6]={[4]/[2]}*100",
+            "col_9": "[7]={[5]/[2]}*100"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Promoter and Promoter Group",
+            "col_2": "E-Voting",
+            "col_3": "646819800",
+            "col_4": "646819800",
+            "col_5": "100.0000",
+            "col_6": "646819800",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "646819800",
+            "col_5": "100.0000",
+            "col_6": "646819800",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Public Institutions",
+            "col_2": "E-Voting",
+            "col_3": "24679250",
+            "col_4": "1774830",
+            "col_5": "7.1916",
+            "col_6": "1774830",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "1774830",
+            "col_5": "7.1916",
+            "col_6": "1774830",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Public Non Institutions",
+            "col_2": "E-Voting",
+            "col_3": "52446380",
+            "col_4": "2018572",
+            "col_5": "3.8488",
+            "col_6": "2018192",
+            "col_7": "380",
+            "col_8": "99.9812",
+            "col_9": "0.0188"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "2018572",
+            "col_5": "3.8488",
+            "col_6": "2018192",
+            "col_7": "380",
+            "col_8": "99.9812",
+            "col_9": "0.0188"
+          },
+          {
+            "Waterways Leisure Tourism Limited": "Total",
+            "col_2": "",
+            "col_3": "723945430",
+            "col_4": "650613202",
+            "col_5": "89.8705",
+            "col_6": "650612822",
+            "col_7": "380",
+            "col_8": "99.9999",
+            "col_9": "0.0001"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "7884aed9-591f-4331-9b88-09096b2c359f",
+    "SCRIP_CD": 544853,
+    "XML_NAME": "ANN_544853_7884AED9-591F-4331-9B88-09096B2C359F",
+    "NEWSSUB": "Juniper Green Energy Ltd - 544853 - Announcement under Regulation 30 (LODR)-Credit Rating",
+    "DT_TM": "2026-12-23T20:47:58.697",
+    "NEWS_DT": "2026-12-23T20:47:58.697",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "b996fe92-e460-4205-9b49-afea66ce59c4.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation regarding Credit Rating of the Wholly Owned Subsidiary",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/juniper-green-energy-ltd/jnpr/544853/",
+    "SLONGNAME": "Juniper Green Energy Ltd",
+    "AGENDA_ID": 46,
+    "TotalPageCnt": 19,
+    "News_submission_dt": "2026-12-23T20:47:58",
+    "DissemDT": "2026-12-23T20:47:58.697",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 913566,
+    "SUBCATNAME": "Credit Rating",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "",
+      "net_profit": "2.9",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
     "NEWSID": "e74b0320-2f7f-4bc5-bc9e-a55121c36f87",
     "SCRIP_CD": 545050,
     "XML_NAME": "ANN_545050_E74B0320-2F7F-4BC5-BC9E-A55121C36F87",
@@ -8479,275 +9369,5 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
-  },
-  {
-    "NEWSID": "2991b2d7-c903-4c5e-a3c5-a2c77efe3949",
-    "SCRIP_CD": 538897,
-    "XML_NAME": "ANN_538897_2991B2D7-C903-4C5E-A3C5-A2C77EFE3949",
-    "NEWSSUB": "Shri Niwas Leasing And Finance Ltd - 538897 - Board Meeting Outcome for Outcome Of The Board Meeting Held Today I.E On December 23, 2026",
-    "DT_TM": "2026-12-23T18:21:07.663",
-    "NEWS_DT": "2026-12-23T18:21:07.663",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "18968717-9229-4687-b597-02099ceb6212.pdf",
-    "MORE": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Meeting of the Board of Directors of the Company was held today, i.e., Wednesday, December 23, 2026, at the Registered Office of the Company, wherein the Board, inter-alia, considered and approved the agendas as mentioned in attached outcome of the board meeting.",
-    "HEADLINE": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Meeting of the Board of Directors of the Company ....",
-    "CATEGORYNAME": "Board Meeting",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/shri-niwas-leasing-and-finance-ltd/shriniwas/538897/",
-    "SLONGNAME": "Shri Niwas Leasing And Finance Ltd",
-    "AGENDA_ID": 198,
-    "TotalPageCnt": 17,
-    "News_submission_dt": "2026-12-23T18:21:06",
-    "DissemDT": "2026-12-23T18:21:07.663",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 516819,
-    "SUBCATNAME": "Outcome of Board Meeting",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 13,
-        "rows": [
-          {
-            "S. No.": "1",
-            "Particulars": "Type of securities proposed to be issued",
-            "Details": "Unlisted 1% Cumulative Non-Convertible Redeemable Preference Shares of Rs. 10/- each"
-          },
-          {
-            "S. No.": "2",
-            "Particulars": "Type of issuance",
-            "Details": "Preferential issue on private placement basis for consideration other than cash, by way of conversion of outstanding unsecured loans"
-          },
-          {
-            "S. No.": "3",
-            "Particulars": "Total number of securities proposed to be issued or the total amount for which the securities will be issued",
-            "Details": "Up to 46,51,92,000 Preference Shares aggregating up to Rs. 11,62,98,00,000/-"
-          },
-          {
-            "S. No.": "4",
-            "Particulars": "Names of the investors and number of securities proposed to be allotted",
-            "Details": "Blue Bell Finance Limited – 6,80,00,000 Edoptica Retail India Limited – 6,80,00,000 Intellectual Finvest Private Ltd – 6,80,00,000 Shanta Agencies Private Limited – 5,04,00,000 Twinkle Mercantiles & Credits Private Limited – 21,07,92,000"
-          },
-          {
-            "S. No.": "5",
-            "Particulars": "Number of investors",
-            "Details": "5 (Five)"
-          },
-          {
-            "S. No.": "6",
-            "Particulars": "Issue price",
-            "Details": "Rs. 25/- per Preference Share (including a premium of Rs. 15/- per share)"
-          },
-          {
-            "S. No.": "7",
-            "Particulars": "Whether proposed to be listed",
-            "Details": "No"
-          },
-          {
-            "S. No.": "8",
-            "Particulars": "Tenure of the instrument – date of allotment and date of maturity",
-            "Details": "Allotment within 15 days from the date of approval of the Members; redeemable within a period not exceeding 20 (twenty) years from the date of allotment, in accordance with Section 55 of the Companies Act, 2013"
-          },
-          {
-            "S. No.": "9",
-            "Particulars": "Coupon / dividend offered, schedule of payment",
-            "Details": "1% per annum, cumulative"
-          },
-          {
-            "S. No.": "10",
-            "Particulars": "Special rights / privileges attached to the instrument",
-            "Details": "Non-convertible; voting rights only as provided under Section 47(2) of the Companies Act, 2013; priority over Equity Shares as to dividend and repayment of capital"
-          },
-          {
-            "S. No.": "11",
-            "Particulars": "Charge / security, if any",
-            "Details": "Not Applicable"
-          },
-          {
-            "S. No.": "12",
-            "Particulars": "Delay in payment of interest / principal for more than three months from the due date or default in payment",
-            "Details": "Not Applicable"
-          },
-          {
-            "S. No.": "13",
-            "Particulars": "Details of redemption",
-            "Details": "Out of the profits of the Company available for distribution as dividend or out of the proceeds of a fresh issue of shares made for the purpose of redemption, in accordance with Section 55 of the Companies Act, 2013"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "1bdf12a9-0941-4b44-9294-a1b05cee3a30",
-    "SCRIP_CD": 530843,
-    "XML_NAME": "ANN_530843_1BDF12A9-0941-4B44-9294-A1B05CEE3A30",
-    "NEWSSUB": "Cupid Ltd-$ - 530843 - Intimation Of Disclosure Under Regulation 29(2) Of SEBI (SAST) Regulations, 2011",
-    "DT_TM": "2026-12-23T18:21:05.647",
-    "NEWS_DT": "2026-12-23T18:21:05.647",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "5c6c8187-2c93-4332-8205-724e4e36b56a.pdf",
-    "MORE": "",
-    "HEADLINE": "Cupid Limited is hereby informing BSE about Intimation of Disclosure under Regulation 29 (2) of SEBI (SAST) Regulations, 2011",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/cupid-ltd/cupid/530843/",
-    "SLONGNAME": "Cupid Ltd-$",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 17,
-    "News_submission_dt": "2026-12-23T18:21:05",
-    "DissemDT": "2026-12-23T18:21:05.647",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 541066,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 3,
-        "rows": [
-          {
-            "7": "8",
-            "Dateofacquisition/saleofshares/VRordateof receiptof intimation of allotment of shares whichever is applicable": "Equity Share Capital/ total voting capital of the target company before the said acquisition/sale",
-            "Wednesday, December 23, 2026": "Rs. 134,46,60,700 divided into 134,46,60,700 Equity Shares of Re. 1/-"
-          },
-          {
-            "7": "9",
-            "Dateofacquisition/saleofshares/VRordateof receiptof intimation of allotment of shares whichever is applicable": "Equity Share Capital/ total voting capital of the target company after the said acquisition/sale",
-            "Wednesday, December 23, 2026": "Rs. 134,46,60,700 divided into 134,46,60,700 Equity Shares of Re. 1/-"
-          },
-          {
-            "7": "10",
-            "Dateofacquisition/saleofshares/VRordateof receiptof intimation of allotment of shares whichever is applicable": "Total diluted share/ voting capital of the TC after the said acquisition/ sale.",
-            "Wednesday, December 23, 2026": "Rs. 134,70,00,000 divided into 134,70,00,000 Equity Shares of Re. 1/-"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "e80ac47a-34b4-4583-9246-428c287fd9cb",
-    "SCRIP_CD": 532885,
-    "XML_NAME": "ANN_532885_E80AC47A-34B4-4583-9246-428C287FD9CB",
-    "NEWSSUB": "Central Bank of India - 532885 - Announcement under Regulation 30 (LODR)-Appointment of Statutory Auditor/s",
-    "DT_TM": "2026-12-23T18:20:18.34",
-    "NEWS_DT": "2026-12-23T18:20:18.34",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "20c2598e-48c7-4e2f-a357-0900d930afda.pdf",
-    "MORE": "",
-    "HEADLINE": "Appointment of Statutory Central Auditors (SCAs) of the Bank for the FY 2026-27",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/central-bank-of-india/centralbk/532885/",
-    "SLONGNAME": "Central Bank of India",
-    "AGENDA_ID": 156,
-    "TotalPageCnt": 17,
-    "News_submission_dt": "2026-12-23T18:20:18",
-    "DissemDT": "2026-12-23T18:20:18.34",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 935589,
-    "SUBCATNAME": "Appointment of Statutory Auditor/s",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 2,
-        "table_index": 0,
-        "row_count": 8,
-        "rows": [
-          {
-            "Name of the Firm": "Continuing / New",
-            "M/s. AMIT RAY & CO": "Continuing",
-            "M/s. JAIN PARAS BILALA & CO": "Continuing",
-            "M/s. GARG ASHOK & CO": "Continuing",
-            "M/s. TEJ RAJ & PAL": "New"
-          },
-          {
-            "Name of the Firm": "Date of Establishment",
-            "M/s. AMIT RAY & CO": "08/09/1964",
-            "M/s. JAIN PARAS BILALA & CO": "02/09/2002",
-            "M/s. GARG ASHOK & CO": "06/07/1993",
-            "M/s. TEJ RAJ & PAL": "15/06/1964"
-          },
-          {
-            "Name of the Firm": "FRN",
-            "M/s. AMIT RAY & CO": "000483C",
-            "M/s. JAIN PARAS BILALA & CO": "011046C",
-            "M/s. GARG ASHOK & CO": "012127N",
-            "M/s. TEJ RAJ & PAL": "304124E"
-          },
-          {
-            "Name of the Firm": "UCN",
-            "M/s. AMIT RAY & CO": "331107",
-            "M/s. JAIN PARAS BILALA & CO": "293290",
-            "M/s. GARG ASHOK & CO": "104951",
-            "M/s. TEJ RAJ & PAL": "260114"
-          },
-          {
-            "Name of the Firm": "Address",
-            "M/s. AMIT RAY & CO": "5-B, Sardar Patel Marg, Prayagraj – 211001, Uttar Pradesh",
-            "M/s. JAIN PARAS BILALA & CO": "50 KA 2, Jyoti Nagar, Jaipur – 302005, Rajasthan",
-            "M/s. GARG ASHOK & CO": "503 Emmar Colonnade, Sector 66, Golf Course Extn Road, Gurgaon, Gurugram – 122018, Haryana",
-            "M/s. TEJ RAJ & PAL": "HIG -121, Phase-I Kanan Vihar, Patia Bhubaneswar District: Khurda Odisha – Pin-751 024"
-          },
-          {
-            "Name of the Firm": "Email",
-            "M/s. AMIT RAY & CO": "nagbhushan@amitrayco.in jitendra@amitrayco.in",
-            "M/s. JAIN PARAS BILALA & CO": "pbilala@yahoo.com",
-            "M/s. GARG ASHOK & CO": "gargashokca@gmail.com",
-            "M/s. TEJ RAJ & PAL": "tejrajpal@yahoo.co.in"
-          },
-          {
-            "Name of the Firm": "Tenure as SCA in Bank",
-            "M/s. AMIT RAY & CO": "3rd",
-            "M/s. JAIN PARAS BILALA & CO": "3rd",
-            "M/s. GARG ASHOK & CO": "2nd",
-            "M/s. TEJ RAJ & PAL": "1st"
-          },
-          {
-            "Name of the Firm": "No of Full Time Partner",
-            "M/s. AMIT RAY & CO": "14",
-            "M/s. JAIN PARAS BILALA & CO": "27",
-            "M/s. GARG ASHOK & CO": "12",
-            "M/s. TEJ RAJ & PAL": "20"
-          }
-        ]
-      }
-    ]
   }
 ]
