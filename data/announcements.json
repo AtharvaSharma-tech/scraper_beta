@@ -1,5 +1,595 @@
 [
   {
+    "NEWSID": "263c349e-fabd-408f-b030-c30a151ab8c1",
+    "SCRIP_CD": 511702,
+    "XML_NAME": "ANN_511702_263C349E-FABD-408F-B030-C30A151AB8C1",
+    "NEWSSUB": "YOGI Ltd - 511702 -  Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+    "DT_TM": "2026-12-27T16:03:23.387",
+    "NEWS_DT": "2026-12-27T16:03:23.387",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "db00a979-9c65-430e-ae9a-723b51cf73e9.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find the attached Scrutinizer Report and Voting Results",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/yogi-ltd/yogi/511702/",
+    "SLONGNAME": "YOGI Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-27T16:03:23",
+    "DissemDT": "2026-12-27T16:03:23.387",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 883554,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The resolutions listed in YOGI Ltd.’s Postal Ballot Notice dated 05 Nov 2026 were approved with the required majority; the voting results and Scrutinizer’s Report were filed on 27 Dec 2026 (the last day for receipt of ballot forms was 26 Dec 2026).  \n- The Scrutinizer for the ballot was CS Sachin Singh of M/s Sachin Singh & Associates (CS Membership No. 67686), appointed on 05 Nov 2026 and issued the report on 27 Dec 2026.  \n\n*No specific financial figures or monetary decisions are disclosed in the announcement.*",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 20,
+        "rows": [
+          {
+            "Resolution(1)": "Resolution required: (Ordinary / Special)",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "Ordinary",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Resolution(1)": "Whether promoter/promoter group are interested in the agenda/resolution?",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "No",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Resolution(1)": "Description of resolution considered",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "REGULARIZATION OF APPOINTMENT OF MR. RANA GOPAL SINGH (DIN: 09409013) AS AN EXECUTIVE DIRECTOR OF THE COMPANY",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Resolution(1)": "Category",
+            "col_2": "Mode of voting",
+            "col_3": "No. of shares held",
+            "col_4": "No. of votes polled",
+            "col_5": "% of Votes polled on outstanding shares",
+            "col_6": "No. of votes – in favour",
+            "col_7": "No. of votes – against",
+            "col_8": "% of votes in favour on votes polled",
+            "col_9": "% of Votes against on votes polled"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "",
+            "col_3": "(1)",
+            "col_4": "(2)",
+            "col_5": "(3)=[(2)/(1)]*100",
+            "col_6": "(4)",
+            "col_7": "(5)",
+            "col_8": "(6)= [(4)/(2)]*100",
+            "col_9": "(7)= [(5)/(2)]*100"
+          },
+          {
+            "Resolution(1)": "Promoter and Promoter Group",
+            "col_2": "E-Voting",
+            "col_3": "28206081",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Postal Ballot (if applicable)",
+            "col_3": "",
+            "col_4": "28206081",
+            "col_5": "100",
+            "col_6": "28206081",
+            "col_7": "0",
+            "col_8": "100",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Total",
+            "col_3": "28206081",
+            "col_4": "28206081",
+            "col_5": "100",
+            "col_6": "28206081",
+            "col_7": "0",
+            "col_8": "100",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "Public- Institutions",
+            "col_2": "E-Voting",
+            "col_3": "0",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Postal Ballot (if applicable)",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Total",
+            "col_3": "0",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "Public- Non Institutions",
+            "col_2": "E-Voting",
+            "col_3": "16793919",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Postal Ballot (if applicable)",
+            "col_3": "",
+            "col_4": "7833179",
+            "col_5": "46.6429",
+            "col_6": "7833155",
+            "col_7": "24",
+            "col_8": "99.9997",
+            "col_9": "0.0003"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Total",
+            "col_3": "16793919",
+            "col_4": "7833179",
+            "col_5": "46.6429",
+            "col_6": "7833155",
+            "col_7": "24",
+            "col_8": "99.9997",
+            "col_9": "0.0003"
+          },
+          {
+            "Resolution(1)": "Total",
+            "col_2": "",
+            "col_3": "45000000",
+            "col_4": "36039260",
+            "col_5": "80.0872",
+            "col_6": "36039236",
+            "col_7": "24",
+            "col_8": "99.9999",
+            "col_9": "0.0001"
+          },
+          {
+            "Resolution(1)": "Whether resolution is Pass or Not.",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "Yes",
+            "col_9": ""
+          },
+          {
+            "Resolution(1)": "Disclosure of notes on resolution",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 0,
+        "row_count": 4,
+        "rows": [
+          {
+            "Particulars": "Assents",
+            "Number of members (E-voting)": "59",
+            "No. of Votes": "3,60,39,236",
+            "% total number of votes cast": "99.99"
+          },
+          {
+            "Particulars": "Dissents",
+            "Number of members (E-voting)": "5",
+            "No. of Votes": "24",
+            "% total number of votes cast": "0.01"
+          },
+          {
+            "Particulars": "Invalid",
+            "Number of members (E-voting)": "0",
+            "No. of Votes": "0",
+            "% total number of votes cast": "0"
+          },
+          {
+            "Particulars": "Total",
+            "Number of members (E-voting)": "64",
+            "No. of Votes": "3,60,39,260",
+            "% total number of votes cast": "100"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "b2a82f9f-1732-4ee5-a83c-395ef41c16dd",
+    "SCRIP_CD": 511702,
+    "XML_NAME": "ANN_511702_B2A82F9F-1732-4EE5-A83C-395EF41C16DD",
+    "NEWSSUB": "YOGI Ltd - 511702 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
+    "DT_TM": "2026-12-27T16:01:47.843",
+    "NEWS_DT": "2026-12-27T16:01:47.843",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "7c630933-6f02-4d7c-84d4-cb957e7646b8.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find the attached Scrutinizer Report and Voting Results",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/yogi-ltd/yogi/511702/",
+    "SLONGNAME": "YOGI Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-27T16:01:47",
+    "DissemDT": "2026-12-27T16:01:47.843",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 883554,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The Postal Ballot notice dated 05 Nov 2026 sought member approval for certain resolutions, and the ballot closed on",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 0,
+        "row_count": 20,
+        "rows": [
+          {
+            "Resolution(1)": "Resolution required: (Ordinary / Special)",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "Ordinary",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Resolution(1)": "Whether promoter/promoter group are interested in the agenda/resolution?",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "No",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Resolution(1)": "Description of resolution considered",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "REGULARIZATION OF APPOINTMENT OF MR. RANA GOPAL SINGH (DIN: 09409013) AS AN EXECUTIVE DIRECTOR OF THE COMPANY",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          },
+          {
+            "Resolution(1)": "Category",
+            "col_2": "Mode of voting",
+            "col_3": "No. of shares held",
+            "col_4": "No. of votes polled",
+            "col_5": "% of Votes polled on outstanding shares",
+            "col_6": "No. of votes – in favour",
+            "col_7": "No. of votes – against",
+            "col_8": "% of votes in favour on votes polled",
+            "col_9": "% of Votes against on votes polled"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "",
+            "col_3": "(1)",
+            "col_4": "(2)",
+            "col_5": "(3)=[(2)/(1)]*100",
+            "col_6": "(4)",
+            "col_7": "(5)",
+            "col_8": "(6)= [(4)/(2)]*100",
+            "col_9": "(7)= [(5)/(2)]*100"
+          },
+          {
+            "Resolution(1)": "Promoter and Promoter Group",
+            "col_2": "E-Voting",
+            "col_3": "28206081",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Postal Ballot (if applicable)",
+            "col_3": "",
+            "col_4": "28206081",
+            "col_5": "100",
+            "col_6": "28206081",
+            "col_7": "0",
+            "col_8": "100",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Total",
+            "col_3": "28206081",
+            "col_4": "28206081",
+            "col_5": "100",
+            "col_6": "28206081",
+            "col_7": "0",
+            "col_8": "100",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "Public- Institutions",
+            "col_2": "E-Voting",
+            "col_3": "0",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Postal Ballot (if applicable)",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Total",
+            "col_3": "0",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "Public- Non Institutions",
+            "col_2": "E-Voting",
+            "col_3": "16793919",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0",
+            "col_9": "0"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Postal Ballot (if applicable)",
+            "col_3": "",
+            "col_4": "7833179",
+            "col_5": "46.6429",
+            "col_6": "7833155",
+            "col_7": "24",
+            "col_8": "99.9997",
+            "col_9": "0.0003"
+          },
+          {
+            "Resolution(1)": "",
+            "col_2": "Total",
+            "col_3": "16793919",
+            "col_4": "7833179",
+            "col_5": "46.6429",
+            "col_6": "7833155",
+            "col_7": "24",
+            "col_8": "99.9997",
+            "col_9": "0.0003"
+          },
+          {
+            "Resolution(1)": "Total",
+            "col_2": "",
+            "col_3": "45000000",
+            "col_4": "36039260",
+            "col_5": "80.0872",
+            "col_6": "36039236",
+            "col_7": "24",
+            "col_8": "99.9999",
+            "col_9": "0.0001"
+          },
+          {
+            "Resolution(1)": "Whether resolution is Pass or Not.",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "Yes",
+            "col_9": ""
+          },
+          {
+            "Resolution(1)": "Disclosure of notes on resolution",
+            "col_2": "",
+            "col_3": "",
+            "col_4": "",
+            "col_5": "",
+            "col_6": "",
+            "col_7": "",
+            "col_8": "",
+            "col_9": ""
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 0,
+        "row_count": 4,
+        "rows": [
+          {
+            "Particulars": "Assents",
+            "Number of members (E-voting)": "59",
+            "No. of Votes": "3,60,39,236",
+            "% total number of votes cast": "99.99"
+          },
+          {
+            "Particulars": "Dissents",
+            "Number of members (E-voting)": "5",
+            "No. of Votes": "24",
+            "% total number of votes cast": "0.01"
+          },
+          {
+            "Particulars": "Invalid",
+            "Number of members (E-voting)": "0",
+            "No. of Votes": "0",
+            "% total number of votes cast": "0"
+          },
+          {
+            "Particulars": "Total",
+            "Number of members (E-voting)": "64",
+            "No. of Votes": "3,60,39,260",
+            "% total number of votes cast": "100"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "8cfa6ee2-8730-4080-bbd4-63e20dfd91ff",
     "SCRIP_CD": 537785,
     "XML_NAME": "ANN_537785_8CFA6EE2-8730-4080-BBD4-63E20DFD91FF",
@@ -6039,81 +6629,6 @@
     "key_metrics": {
       "currency_unit": "₹ in Crores"
     },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "f521d891-b806-45db-999b-45913bf02999",
-    "SCRIP_CD": 544750,
-    "XML_NAME": "ANN_544750_F521D891-B806-45DB-999B-45913BF02999",
-    "NEWSSUB": "Om Power Transmission Ltd - 544750 - Intimation Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Acquisition Of The Balance Equity Shares Of OPTL Green Energy Private Limited",
-    "DT_TM": "2026-12-26T18:07:10.803",
-    "NEWS_DT": "2026-12-26T18:07:10.803",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "ca89edb8-0b4a-49ad-9e39-7a917478eb16.pdf",
-    "MORE": "",
-    "HEADLINE": "Acquisition of the balance equity shares of OPTL Green Energy Private Limited",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/om-power-transmission-ltd/ompower/544750/",
-    "SLONGNAME": "Om Power Transmission Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-26T18:07:10",
-    "DissemDT": "2026-12-26T18:07:10.803",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 371558,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "revenue": "",
-      "currency_unit": "₹ in Lakhs"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "0137ecdc-f0bb-4330-8287-8daef993a77f",
-    "SCRIP_CD": 521246,
-    "XML_NAME": "ANN_521246_0137ECDC-F0BB-4330-8287-8DAEF993A77F",
-    "NEWSSUB": "Paras Petrofils Ltd - 521246 - Closure of Trading Window",
-    "DT_TM": "2026-12-26T18:06:29.81",
-    "NEWS_DT": "2026-12-26T18:06:29.81",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "c8875091-b004-4083-a77a-e64508f0c01a.pdf",
-    "MORE": "",
-    "HEADLINE": "Intimation for closure of trading window",
-    "CATEGORYNAME": "Insider Trading / SAST",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/paras-petrofils-ltd/paraspetro/521246/",
-    "SLONGNAME": "Paras Petrofils Ltd",
-    "AGENDA_ID": 66,
-    "TotalPageCnt": 9,
-    "News_submission_dt": "2026-12-26T18:06:29",
-    "DissemDT": "2026-12-26T18:06:29.81",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 442785,
-    "SUBCATNAME": "Closure of Trading Window",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
     "financial_tables": []
   }
 ]
