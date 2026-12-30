@@ -1,5 +1,433 @@
 [
   {
+    "NEWSID": "ad8315c6-9392-484b-b2cf-38d0b41956b1",
+    "SCRIP_CD": 531209,
+    "XML_NAME": "ANN_531209_AD8315C6-9392-484B-B2CF-38D0B41956B1",
+    "NEWSSUB": "Nucleus Software Exports Ltd - 531209 - Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "DT_TM": "2026-12-30T22:07:19.18",
+    "NEWS_DT": "2026-12-30T22:07:19.18",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "c960fc15-2f79-4ad3-862a-1382b06bb9c7.pdf",
+    "MORE": "",
+    "HEADLINE": "Please find enclosed herewith the Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/nucleus-software-exports-ltd/nucleus/531209/",
+    "SLONGNAME": "Nucleus Software Exports Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 20,
+    "News_submission_dt": "2026-12-30T22:07:19",
+    "DissemDT": "2026-12-30T22:07:19.18",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 394338,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 5,
+        "rows": [
+          {
+            "S. No.": "1",
+            "Particulars": "Name of the authority",
+            "Details/Information": "Deputy Commissioner, Goods and Service tax department, Uttar Pradesh"
+          },
+          {
+            "S. No.": "2",
+            "Particulars": "Nature and details of the action(s) taken, initiated or order(s) passed",
+            "Details/Information": "Assessing officer passed the order against the Company for the FY 2022-23 wherein a demand of Rs. 1,01,17,078/- (including interest of Rs. 41,65,856/- and penalty of Rs. 5,41,020/-) has been raised by the department."
+          },
+          {
+            "S. No.": "3",
+            "Particulars": "Date of receipt of direction or order, including any ad-interim or interim orders, or any other communication from the authority.",
+            "Details/Information": "December 30, 2026"
+          },
+          {
+            "S. No.": "4",
+            "Particulars": "Details of the violation(s)/contravention(s) committed or alleged to be committed",
+            "Details/Information": "The Company has received an order from the GST Department raising a demand in respect of certain transactions and E-Way Bills, on which the Department is of the view that GST was applicable and payable."
+          },
+          {
+            "S. No.": "5",
+            "Particulars": "Impact on financial, operation or other activities of the listed entity, quantifiable in monetary terms to the extent possible",
+            "Details/Information": "There is no impact on the financial, operations or other activities of the Company. The Company is reviewing the order and will take appropriate course of action, including filing an appeal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "4b700beb-904a-490d-90c2-de601519c00b",
+    "SCRIP_CD": 544562,
+    "XML_NAME": "ANN_544562_4B700BEB-904A-490D-90C2-DE601519C00B",
+    "NEWSSUB": "Advance Agrolife Ltd - 544562 - Intimation Under Regulations 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('SEBI Listing Regulations')",
+    "DT_TM": "2026-12-30T22:03:35.013",
+    "NEWS_DT": "2026-12-30T22:03:35.013",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "d3ed9ab9-54c3-4a6b-a348-f7b219584198.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/advance-agrolife-ltd/advance/544562/",
+    "SLONGNAME": "Advance Agrolife Ltd",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 20,
+    "News_submission_dt": "2026-12-30T22:03:35",
+    "DissemDT": "2026-12-30T22:03:35.013",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 588011,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "14c4f322-4bd7-4a19-a1aa-2556a362f07c",
+    "SCRIP_CD": 514177,
+    "XML_NAME": "ANN_514177_14C4F322-4BD7-4A19-A1AA-2556A362F07C",
+    "NEWSSUB": "Impera Worldwide Ltd - 514177 - Closure of Trading Window",
+    "DT_TM": "2026-12-30T22:02:03.62",
+    "NEWS_DT": "2026-12-30T22:02:03.62",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "cd672e1d-c00a-4fc6-a52c-f232646207ab.pdf",
+    "MORE": "",
+    "HEADLINE": "Enclosed herewith the intimation of closure of trading window for the quarter ended december 31, 2026.",
+    "CATEGORYNAME": "Insider Trading / SAST",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/impera-worldwide-ltd/impera/514177/",
+    "SLONGNAME": "Impera Worldwide Ltd",
+    "AGENDA_ID": 66,
+    "TotalPageCnt": 20,
+    "News_submission_dt": "2026-12-30T22:02:03",
+    "DissemDT": "2026-12-30T22:02:03.62",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 296950,
+    "SUBCATNAME": "Closure of Trading Window",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "4fd30992-4356-4cf2-95a1-6994f60f2ab8",
+    "SCRIP_CD": 533274,
+    "XML_NAME": "ANN_533274_4FD30992-4356-4CF2-95A1-6994F60F2AB8",
+    "NEWSSUB": "Prestige Estates Projects Ltd - 533274 - Announcement under Regulation 30 (LODR)-Acquisition",
+    "DT_TM": "2026-12-30T22:00:17.69",
+    "NEWS_DT": "2026-12-30T22:00:17.69",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "96c19086-8f4d-4b1b-8435-bdc4d5ebe34b.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation regarding acquisition of partnership interest in M/s. Nexgrid Data Ventures and M/s. Nexgrid Realtors.",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/prestige-estates-projects-ltd/prestige/533274/",
+    "SLONGNAME": "Prestige Estates Projects Ltd",
+    "AGENDA_ID": 2,
+    "TotalPageCnt": 20,
+    "News_submission_dt": "2026-12-30T22:00:17",
+    "DissemDT": "2026-12-30T22:00:17.69",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 259527,
+    "SUBCATNAME": "Acquisition",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": ""
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "82724e0c-0381-44df-a078-9458bdf5bdc4",
+    "SCRIP_CD": 533339,
+    "XML_NAME": "ANN_533339_82724E0C-0381-44DF-A078-9458BDF5BDC4",
+    "NEWSSUB": "ZEN Technologies Ltd - 533339 - Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+    "DT_TM": "2026-12-30T21:59:37.877",
+    "NEWS_DT": "2026-12-30T21:59:37.877",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "421f0b8f-dfb7-4eb8-942f-ad2603638981.pdf",
+    "MORE": "",
+    "HEADLINE": "Transfer of equity shares pursuant to the exercise of options granted under the Zen Technologies Limited Employee Stock Option Plan 2021",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/zen-technologies-ltd/zentec/533339/",
+    "SLONGNAME": "ZEN Technologies Ltd",
+    "AGENDA_ID": 115,
+    "TotalPageCnt": 20,
+    "News_submission_dt": "2026-12-30T21:59:37",
+    "DissemDT": "2026-12-30T21:59:37.877",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 576443,
+    "SUBCATNAME": "Allotment of ESOP / ESPS",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "face_value": "1"
+    },
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "50340afa-350d-4d91-a298-230dd6e48ef9",
+    "SCRIP_CD": 500825,
+    "XML_NAME": "ANN_500825_50340AFA-350D-4D91-A298-230DD6E48EF9",
+    "NEWSSUB": "Britannia Industries Ltd - 500825 -  Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+    "DT_TM": "2026-12-30T21:52:47.55",
+    "NEWS_DT": "2026-12-30T21:52:47.55",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "68245832-a20f-4561-9301-2deae2e9f764.pdf",
+    "MORE": "",
+    "HEADLINE": "Scrutinizer''s Report on the Voting results of the Postal Ballot",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/britannia-industries-ltd/britannia/500825/",
+    "SLONGNAME": "Britannia Industries Ltd",
+    "AGENDA_ID": 34,
+    "TotalPageCnt": 20,
+    "News_submission_dt": "2026-12-30T21:52:47",
+    "DissemDT": "2026-12-30T21:52:47.55",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 2475694,
+    "SUBCATNAME": "Postal Ballot",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {},
+    "financial_tables": [
+      {
+        "page": 2,
+        "table_index": 0,
+        "row_count": 15,
+        "rows": [
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "Category",
+            "col_2": "Mode of Voting",
+            "col_3": "No. of shares held",
+            "col_4": "No. of votes polled",
+            "col_5": "% of Votes Polled on outstanding shares",
+            "col_6": "No. of Votes – in favour",
+            "col_7": "No. of Votes –Against",
+            "col_8": "% of Votes in favour on votes polled",
+            "col_9": "% of Votes against on votes polled"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "",
+            "col_3": "[1]",
+            "col_4": "[2]",
+            "col_5": "[3]={[2]/[1]}*100",
+            "col_6": "[4]",
+            "col_7": "[5]",
+            "col_8": "[6]={[4]/[2]}*100",
+            "col_9": "[7]={[5]/[2]}*100"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "Promoter and Promoter Group",
+            "col_2": "E-Voting",
+            "col_3": "12,17,52,892",
+            "col_4": "12,17,52,892",
+            "col_5": "100.0000",
+            "col_6": "12,17,52,892",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "12,17,52,892",
+            "col_5": "100.0000",
+            "col_6": "12,17,52,892",
+            "col_7": "0",
+            "col_8": "100.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "Public Institutions",
+            "col_2": "E-Voting",
+            "col_3": "8,28,71,260",
+            "col_4": "7,25,42,176",
+            "col_5": "87.5360",
+            "col_6": "6,96,03,591",
+            "col_7": "29,38,585",
+            "col_8": "95.9491",
+            "col_9": "4.0509"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "7,25,42,176",
+            "col_5": "87.5360",
+            "col_6": "6,96,03,591",
+            "col_7": "29,38,585",
+            "col_8": "95.9491",
+            "col_9": "4.0509"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "Public Non Institutions",
+            "col_2": "E-Voting",
+            "col_3": "3,62,44,144",
+            "col_4": "1,35,921",
+            "col_5": "0.3750",
+            "col_6": "1,30,103",
+            "col_7": "5,818",
+            "col_8": "95.7196",
+            "col_9": "4.2804"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "Poll",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "Postal Ballot",
+            "col_3": "",
+            "col_4": "0",
+            "col_5": "0.0000",
+            "col_6": "0",
+            "col_7": "0",
+            "col_8": "0.0000",
+            "col_9": "0.0000"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "",
+            "col_2": "Total",
+            "col_3": "",
+            "col_4": "1,35,921",
+            "col_5": "0.3750",
+            "col_6": "1,30,103",
+            "col_7": "5,818",
+            "col_8": "95.7196",
+            "col_9": "4.2804"
+          },
+          {
+            "Date of AGM / Postal Ballot 30 December 2026 Total number of shareholders on record date 2,74,954 (i.e. number of folios on 27 November, 2026 - cut-off date for voting purpose) No. of shareholders present in the meeting either in person or through proxy: Not applicable Promoters and promoter group: Public: No. of Shareholders attended the meeting through Video Conferencing (i.e. number of Not applicable Promoters and promoter group: Public: % of Votes Polled % of Votes in No. of votes No. of Votes – in No. of Votes % of Votes against No. of shares held on outstanding favour on votes Category Mode of Voting polled favour –Against on votes polled shares polled [1] [2] [3]={[2]/[1]}*100 [4] [5] [6]={[4]/[2]}*100 [7]={[5]/[2]}*100 E-Voting 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 Promoter and Poll 0 0.0000 0 0 0.0000 0.0000 Promoter 12,17,52,892 Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Group Total 12,17,52,892 100.0000 12,17,52,892 0 100.0000 0.0000 E-Voting 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 Public Poll 0 0.0000 0 0 0.0000 0.0000 8,28,71,260 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 7,25,42,176 87.5360 6,96,03,591 29,38,585 95.9491 4.0509 E-Voting 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Public Non Poll 0 0.0000 0 0 0.0000 0.0000 3,62,44,144 Institutions Postal Ballot 0 0.0000 0 0 0.0000 0.0000 Total 1,35,921 0.3750 1,30,103 5,818 95.7196 4.2804 Total 24,08,68,296 19,44,30,989 80.7209 19,14,86,586 29,44,403 98.4856 1.5144": "Total",
+            "col_2": "",
+            "col_3": "24,08,68,296",
+            "col_4": "19,44,30,989",
+            "col_5": "80.7209",
+            "col_6": "19,14,86,586",
+            "col_7": "29,44,403",
+            "col_8": "98.4856",
+            "col_9": "1.5144"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "72c6c242-ef1e-4667-a3ee-49cffce77673",
     "SCRIP_CD": 532083,
     "XML_NAME": "ANN_532083_72C6C242-EF1E-4667-A3EE-49CFFCE77673",
@@ -13604,1184 +14032,6 @@
     "TimeDiff": "00:00:00",
     "Fld_Attachsize": 1130168,
     "SUBCATNAME": "AGM",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "303db5d7-5da3-4102-8ac6-fc1a221ce5f0",
-    "SCRIP_CD": 544091,
-    "XML_NAME": "ANN_544091_303DB5D7-5DA3-4102-8AC6-FC1A221CE5F0",
-    "NEWSSUB": "Qualitek Labs Ltd - 544091 - Announcement under Regulation 30 (LODR)-Allotment",
-    "DT_TM": "2026-12-30T19:15:12.633",
-    "NEWS_DT": "2026-12-30T19:15:12.633",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "3e9cf297-fa2e-4efa-b57f-258bb869b439.pdf",
-    "MORE": "",
-    "HEADLINE": "Qualitek Labs Limited has informed the Exchange regarding the allotment of Equity Shares through Preferential Issue.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/qualitek-labs-ltd/qll/544091/",
-    "SLONGNAME": "Qualitek Labs Ltd",
-    "AGENDA_ID": 5,
-    "TotalPageCnt": 18,
-    "News_submission_dt": "2026-12-30T19:15:12",
-    "DissemDT": "2026-12-30T19:15:12.633",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 643130,
-    "SUBCATNAME": "Allotment of Equity Shares",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 1,
-        "table_index": 0,
-        "row_count": 17,
-        "rows": [
-          {
-            "Sr. No.": "1.",
-            "Name of the Allottees": "Ashish Rameshchandra Kacholia",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "1,73,200"
-          },
-          {
-            "Sr. No.": "2.",
-            "Name of the Allottees": "Nutan Talwar",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "18,000"
-          },
-          {
-            "Sr. No.": "3.",
-            "Name of the Allottees": "Jagattaraini Tieup Private Limited",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "16,000"
-          },
-          {
-            "Sr. No.": "4.",
-            "Name of the Allottees": "Priyanka Tibrewal",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "8,800"
-          },
-          {
-            "Sr. No.": "5.",
-            "Name of the Allottees": "RNR Wealth Management Private Limited",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "8,000"
-          },
-          {
-            "Sr. No.": "6.",
-            "Name of the Allottees": "Gohil Atulbhai",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "7.",
-            "Name of the Allottees": "Amit Bindra",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "8.",
-            "Name of the Allottees": "Rahul Kumar",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "9.",
-            "Name of the Allottees": "AU Consulting Partners through its Partners Nidhi Gupta and Girish Joshi",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "10.",
-            "Name of the Allottees": "Preety Agarwal",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "11.",
-            "Name of the Allottees": "Priti Agarwal",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "12.",
-            "Name of the Allottees": "Sachin Gupta",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "13.",
-            "Name of the Allottees": "Sachin Kumar Bairasia",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "14.",
-            "Name of the Allottees": "Tasha Zafar",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "2,000"
-          },
-          {
-            "Sr. No.": "15.",
-            "Name of the Allottees": "Nidhi Gupta",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "16.",
-            "Name of the Allottees": "Neetu Nahar",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "17.",
-            "Name of the Allottees": "Mahesh Kumar Kheria",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          }
-        ]
-      },
-      {
-        "page": 2,
-        "table_index": 0,
-        "row_count": 4,
-        "rows": [
-          {
-            "18.": "19.",
-            "Darshan Dilipkumar Shah HUF": "Himanshi Kritarth Patel",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "5,600": "5,600"
-          },
-          {
-            "18.": "20.",
-            "Darshan Dilipkumar Shah HUF": "H&A Ventures through its Partners Priyanka Himanshu Jain and Shipra Abhishek Bhutra",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "5,600": "4,800"
-          },
-          {
-            "18.": "21.",
-            "Darshan Dilipkumar Shah HUF": "Kamal Grover",
-            "Non-Promoter/Public": "Promoter",
-            "5,600": "1,200"
-          },
-          {
-            "18.": "Total",
-            "Darshan Dilipkumar Shah HUF": "",
-            "Non-Promoter/Public": "",
-            "5,600": "3,04,800"
-          }
-        ]
-      },
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 14,
-        "rows": [
-          {
-            "Type of securities Allotted": "Type of issuance",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "Preferential allotment of equity shares in accordance with the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018 (“ICDR Regulations”), read with the Companies Act, 2013 and rules made thereunder.",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "Total number of securities proposed to be issued or total amount for which the securities will be issued (approximately)",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "No of Securities: 3,04,800 Subscription Amount (100%): ₹15,80,54,040/- (Rupees Fifteen Crore Eighty Lakh Fifty-Four Thousand and Forty Only)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "Additional Information in case of Preferential Issue",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "Names of the Investors",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "Sr. No.",
-            "col_4": "Name of the Allottees",
-            "col_5": "Category (Promoter/ Non- Promoter)",
-            "col_6": "No. of Equity Shares allotted",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "1.",
-            "col_4": "Ashish Rameshchandra Kacholia",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "1,73,200",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "2.",
-            "col_4": "Jagattaraini Tieup Private Limited",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "16,000",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "3.",
-            "col_4": "Nutan Talwar",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "18,000",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "4.",
-            "col_4": "Priyanka Tibrewal",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "8,800",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "5.",
-            "col_4": "RNR Wealth Management Private Limited",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "8,000",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "6.",
-            "col_4": "Gohil Atulbhai",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "7.",
-            "col_4": "Amit Bindra",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "8.",
-            "col_4": "Rahul Kumar",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "9.",
-            "col_4": "AU Consulting Partners through its Partners Nidhi Gupta and Girish Joshi",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "10.",
-            "col_4": "Preety Agarwal",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          }
-        ]
-      },
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 18,
-        "rows": [
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "12.",
-            "Priti Agarwal": "Sachin Gupta",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "13.",
-            "Priti Agarwal": "Sachin Kumar Bairasia",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "14.",
-            "Priti Agarwal": "Tasha Zafar",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "2,000",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "15.",
-            "Priti Agarwal": "Nidhi Gupta",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "16.",
-            "Priti Agarwal": "Neetu Nahar",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "17.",
-            "Priti Agarwal": "Mahesh Kumar Kheria",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "18.",
-            "Priti Agarwal": "Darshan Dilipkumar Shah HUF",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "19.",
-            "Priti Agarwal": "Himanshi Kritarth Patel",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "20.",
-            "Priti Agarwal": "H&A Ventures through its Partners Priyanka Himanshu Jain and Shipra Abhishek Bhutra",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "4,800",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "21.",
-            "Priti Agarwal": "Kamal Grover",
-            "col_5": "",
-            "Non-Promoter/Public": "Promoter",
-            "col_7": "",
-            "5,600": "1,200",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "Total",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "3,04,800",
-            "col_9": ""
-          },
-          {
-            "col_1": "Post Allotment of Securities",
-            "col_2": "Particulars Number of Amount Equity Shares Existing Paid-up Equity 1,16,52,031 11,65,20,310 Share Capital Post-Allotment Paid-up 1,19,56,831 11,95,68,310 Equity Share Capital",
-            "11.": "Particulars",
-            "Priti Agarwal": "",
-            "col_5": "Number of Equity Shares",
-            "Non-Promoter/Public": "",
-            "col_7": "Amount",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "Existing Paid-up Equity Share Capital",
-            "Priti Agarwal": "",
-            "col_5": "1,16,52,031",
-            "Non-Promoter/Public": "",
-            "col_7": "11,65,20,310",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "Post-Allotment Paid-up Equity Share Capital",
-            "Priti Agarwal": "",
-            "col_5": "1,19,56,831",
-            "Non-Promoter/Public": "",
-            "col_7": "11,95,68,310",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "Issue Price/ Allotted Price",
-            "col_2": "Rs. 518.55/- (Rupees Five Hundred Eighteen and Fifty-Five Paisa Only)",
-            "11.": "",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "Number of Investors",
-            "col_2": "21",
-            "11.": "",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "In case of convertibles - intimation on conversion of securities or on lapse of the tenure of the instrument",
-            "col_2": "Not Applicable",
-            "11.": "",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "Any cancellation or termination of proposal for issuance of securities including reasons thereof",
-            "col_2": "Not Applicable",
-            "11.": "",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "",
-            "col_9": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "a1c63a83-f535-40f2-a3ca-832f6336a352",
-    "SCRIP_CD": 512115,
-    "XML_NAME": "ANN_512115_A1C63A83-F535-40F2-A3CA-832F6336A352",
-    "NEWSSUB": "Rose Merc Ltd - 512115 - Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Submission Of Application To The Reserve Bank Of India For Authorization To Operate As A Payment Aggregator - Online.",
-    "DT_TM": "2026-12-30T19:14:03.907",
-    "NEWS_DT": "2026-12-30T19:14:03.907",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "7039f95d-42dc-40dc-9415-fa67f529eeef.pdf",
-    "MORE": "",
-    "HEADLINE": "As per the Annexure enclosed herewith.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/rose-merc-ltd/rosemer/512115/",
-    "SLONGNAME": "Rose Merc Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 18,
-    "News_submission_dt": "2026-12-30T19:14:03",
-    "DissemDT": "2026-12-30T19:14:03.907",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 3481821,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "fcc33536-6880-4ef3-ab7c-1bc21a2471e2",
-    "SCRIP_CD": 530027,
-    "XML_NAME": "ANN_530027_FCC33536-6880-4EF3-AB7C-1BC21A2471E2",
-    "NEWSSUB": "Aadi Industries Ltd - 530027 - Announcement Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Responsibility) Regulations, 2015.",
-    "DT_TM": "2026-12-30T19:11:58.293",
-    "NEWS_DT": "2026-12-30T19:11:58.293",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "0262fe7f-0e99-4a2f-a0e9-fa73e6ed058c.pdf",
-    "MORE": "",
-    "HEADLINE": "Stakeholder are hereby informed that the company in its 31st AGM has approved the appointment of Director as mentioned in attached pdf.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/aadi-industries-ltd/aadiind/530027/",
-    "SLONGNAME": "Aadi Industries Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 18,
-    "News_submission_dt": "2026-12-30T19:11:58",
-    "DissemDT": "2026-12-30T19:11:58.293",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 279824,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "ffed3341-db88-49c8-9a08-ab19b5827efe",
-    "SCRIP_CD": 544091,
-    "XML_NAME": "ANN_544091_FFED3341-DB88-49C8-9A08-AB19B5827EFE",
-    "NEWSSUB": "Qualitek Labs Ltd - 544091 - Board Meeting Outcome for Outcome Of The Meeting Dated December 30, 2026",
-    "DT_TM": "2026-12-30T19:11:51.54",
-    "NEWS_DT": "2026-12-30T19:11:51.54",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "b1b3aa38-99b3-4c7b-8c4e-053e868c49e8.pdf",
-    "MORE": "",
-    "HEADLINE": "Qualitek Labs Limited has informed the Exchange regarding outcome of the Board Meeting dated December 30, 2026.",
-    "CATEGORYNAME": "Others",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/qualitek-labs-ltd/qll/544091/",
-    "SLONGNAME": "Qualitek Labs Ltd",
-    "AGENDA_ID": 223,
-    "TotalPageCnt": 18,
-    "News_submission_dt": "2026-12-30T19:11:50",
-    "DissemDT": "2026-12-30T19:11:51.54",
-    "TimeDiff": "00:00:01",
-    "Fld_Attachsize": 643130,
-    "SUBCATNAME": "Outcome without intimation",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 1,
-        "table_index": 0,
-        "row_count": 17,
-        "rows": [
-          {
-            "Sr. No.": "1.",
-            "Name of the Allottees": "Ashish Rameshchandra Kacholia",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "1,73,200"
-          },
-          {
-            "Sr. No.": "2.",
-            "Name of the Allottees": "Nutan Talwar",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "18,000"
-          },
-          {
-            "Sr. No.": "3.",
-            "Name of the Allottees": "Jagattaraini Tieup Private Limited",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "16,000"
-          },
-          {
-            "Sr. No.": "4.",
-            "Name of the Allottees": "Priyanka Tibrewal",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "8,800"
-          },
-          {
-            "Sr. No.": "5.",
-            "Name of the Allottees": "RNR Wealth Management Private Limited",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "8,000"
-          },
-          {
-            "Sr. No.": "6.",
-            "Name of the Allottees": "Gohil Atulbhai",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "7.",
-            "Name of the Allottees": "Amit Bindra",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "8.",
-            "Name of the Allottees": "Rahul Kumar",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "9.",
-            "Name of the Allottees": "AU Consulting Partners through its Partners Nidhi Gupta and Girish Joshi",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "10.",
-            "Name of the Allottees": "Preety Agarwal",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "11.",
-            "Name of the Allottees": "Priti Agarwal",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "12.",
-            "Name of the Allottees": "Sachin Gupta",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "13.",
-            "Name of the Allottees": "Sachin Kumar Bairasia",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "14.",
-            "Name of the Allottees": "Tasha Zafar",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "2,000"
-          },
-          {
-            "Sr. No.": "15.",
-            "Name of the Allottees": "Nidhi Gupta",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "16.",
-            "Name of the Allottees": "Neetu Nahar",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          },
-          {
-            "Sr. No.": "17.",
-            "Name of the Allottees": "Mahesh Kumar Kheria",
-            "Category (Promoter/ Non-promoter)": "Non-Promoter/Public",
-            "No. of Equity Shares allotted": "5,600"
-          }
-        ]
-      },
-      {
-        "page": 2,
-        "table_index": 0,
-        "row_count": 4,
-        "rows": [
-          {
-            "18.": "19.",
-            "Darshan Dilipkumar Shah HUF": "Himanshi Kritarth Patel",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "5,600": "5,600"
-          },
-          {
-            "18.": "20.",
-            "Darshan Dilipkumar Shah HUF": "H&A Ventures through its Partners Priyanka Himanshu Jain and Shipra Abhishek Bhutra",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "5,600": "4,800"
-          },
-          {
-            "18.": "21.",
-            "Darshan Dilipkumar Shah HUF": "Kamal Grover",
-            "Non-Promoter/Public": "Promoter",
-            "5,600": "1,200"
-          },
-          {
-            "18.": "Total",
-            "Darshan Dilipkumar Shah HUF": "",
-            "Non-Promoter/Public": "",
-            "5,600": "3,04,800"
-          }
-        ]
-      },
-      {
-        "page": 3,
-        "table_index": 0,
-        "row_count": 14,
-        "rows": [
-          {
-            "Type of securities Allotted": "Type of issuance",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "Preferential allotment of equity shares in accordance with the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018 (“ICDR Regulations”), read with the Companies Act, 2013 and rules made thereunder.",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "Total number of securities proposed to be issued or total amount for which the securities will be issued (approximately)",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "No of Securities: 3,04,800 Subscription Amount (100%): ₹15,80,54,040/- (Rupees Fifteen Crore Eighty Lakh Fifty-Four Thousand and Forty Only)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "Additional Information in case of Preferential Issue",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "Names of the Investors",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "Sr. No.",
-            "col_4": "Name of the Allottees",
-            "col_5": "Category (Promoter/ Non- Promoter)",
-            "col_6": "No. of Equity Shares allotted",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "1.",
-            "col_4": "Ashish Rameshchandra Kacholia",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "1,73,200",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "2.",
-            "col_4": "Jagattaraini Tieup Private Limited",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "16,000",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "3.",
-            "col_4": "Nutan Talwar",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "18,000",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "4.",
-            "col_4": "Priyanka Tibrewal",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "8,800",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "5.",
-            "col_4": "RNR Wealth Management Private Limited",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "8,000",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "6.",
-            "col_4": "Gohil Atulbhai",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "7.",
-            "col_4": "Amit Bindra",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "8.",
-            "col_4": "Rahul Kumar",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "9.",
-            "col_4": "AU Consulting Partners through its Partners Nidhi Gupta and Girish Joshi",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          },
-          {
-            "Type of securities Allotted": "",
-            "Equity Shares of face value Rs. 10 (Rupees Ten) each.": "",
-            "col_3": "10.",
-            "col_4": "Preety Agarwal",
-            "col_5": "Non-Promoter/Public",
-            "col_6": "5,600",
-            "col_7": ""
-          }
-        ]
-      },
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 18,
-        "rows": [
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "12.",
-            "Priti Agarwal": "Sachin Gupta",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "13.",
-            "Priti Agarwal": "Sachin Kumar Bairasia",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "14.",
-            "Priti Agarwal": "Tasha Zafar",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "2,000",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "15.",
-            "Priti Agarwal": "Nidhi Gupta",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "16.",
-            "Priti Agarwal": "Neetu Nahar",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "17.",
-            "Priti Agarwal": "Mahesh Kumar Kheria",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "18.",
-            "Priti Agarwal": "Darshan Dilipkumar Shah HUF",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "19.",
-            "Priti Agarwal": "Himanshi Kritarth Patel",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "5,600",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "20.",
-            "Priti Agarwal": "H&A Ventures through its Partners Priyanka Himanshu Jain and Shipra Abhishek Bhutra",
-            "col_5": "",
-            "Non-Promoter/Public": "Non-Promoter/Public",
-            "col_7": "",
-            "5,600": "4,800",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "21.",
-            "Priti Agarwal": "Kamal Grover",
-            "col_5": "",
-            "Non-Promoter/Public": "Promoter",
-            "col_7": "",
-            "5,600": "1,200",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "Total",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "3,04,800",
-            "col_9": ""
-          },
-          {
-            "col_1": "Post Allotment of Securities",
-            "col_2": "Particulars Number of Amount Equity Shares Existing Paid-up Equity 1,16,52,031 11,65,20,310 Share Capital Post-Allotment Paid-up 1,19,56,831 11,95,68,310 Equity Share Capital",
-            "11.": "Particulars",
-            "Priti Agarwal": "",
-            "col_5": "Number of Equity Shares",
-            "Non-Promoter/Public": "",
-            "col_7": "Amount",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "Existing Paid-up Equity Share Capital",
-            "Priti Agarwal": "",
-            "col_5": "1,16,52,031",
-            "Non-Promoter/Public": "",
-            "col_7": "11,65,20,310",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "",
-            "col_2": "",
-            "11.": "Post-Allotment Paid-up Equity Share Capital",
-            "Priti Agarwal": "",
-            "col_5": "1,19,56,831",
-            "Non-Promoter/Public": "",
-            "col_7": "11,95,68,310",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "Issue Price/ Allotted Price",
-            "col_2": "Rs. 518.55/- (Rupees Five Hundred Eighteen and Fifty-Five Paisa Only)",
-            "11.": "",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "Number of Investors",
-            "col_2": "21",
-            "11.": "",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "In case of convertibles - intimation on conversion of securities or on lapse of the tenure of the instrument",
-            "col_2": "Not Applicable",
-            "11.": "",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "",
-            "col_9": ""
-          },
-          {
-            "col_1": "Any cancellation or termination of proposal for issuance of securities including reasons thereof",
-            "col_2": "Not Applicable",
-            "11.": "",
-            "Priti Agarwal": "",
-            "col_5": "",
-            "Non-Promoter/Public": "",
-            "col_7": "",
-            "5,600": "",
-            "col_9": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "a931485c-09dc-4f69-9612-d93e19b885fa",
-    "SCRIP_CD": 524548,
-    "XML_NAME": "ANN_524548_A931485C-09DC-4F69-9612-D93E19B885FA",
-    "NEWSSUB": "Sharma East India Hospitals & Medical Research Ltd - 524548 - Closure of Trading Window",
-    "DT_TM": "2026-12-30T19:11:25.047",
-    "NEWS_DT": "2026-12-30T19:11:25.047",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "414bd8dd-27dd-44c8-986c-530fa2f1e800.pdf",
-    "MORE": "",
-    "HEADLINE": "Closer of trading window for the quarter ended 31-12-2025\r\n",
-    "CATEGORYNAME": "Insider Trading / SAST",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/sharma-east-india-hospitals--medical-research-ltd/sharmeh/524548/",
-    "SLONGNAME": "Sharma East India Hospitals & Medical Research Ltd",
-    "AGENDA_ID": 66,
-    "TotalPageCnt": 18,
-    "News_submission_dt": "2026-12-30T19:11:25",
-    "DissemDT": "2026-12-30T19:11:25.047",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 615659,
-    "SUBCATNAME": "Closure of Trading Window",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "563204e8-de6e-4df6-af31-7327d5870fed",
-    "SCRIP_CD": 500365,
-    "XML_NAME": "ANN_500365_563204E8-DE6E-4DF6-AF31-7327D5870FED",
-    "NEWSSUB": "Welspun Specialty Solutions Ltd - 500365 - Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
-    "DT_TM": "2026-12-30T19:09:35.277",
-    "NEWS_DT": "2026-12-30T19:09:35.277",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "e1d998f9-714b-4377-9bc1-dc18150be785.pdf",
-    "MORE": "",
-    "HEADLINE": "Notice of Postal Ballot dated December 24, 2026",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/welspun-specialty-solutions-ltd/welsplsol/500365/",
-    "SLONGNAME": "Welspun Specialty Solutions Ltd",
-    "AGENDA_ID": 34,
-    "TotalPageCnt": 18,
-    "News_submission_dt": "2026-12-30T19:09:35",
-    "DissemDT": "2026-12-30T19:09:35.277",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1086626,
-    "SUBCATNAME": "Postal Ballot",
     "BSENEWSID": null,
     "INVESTOR_PRESENTATION": null,
     "RECORDID": null,
