@@ -1,5 +1,41 @@
 [
   {
+    "NEWSID": "5026480f-87a7-4833-ba3d-a99b39cde00d",
+    "SCRIP_CD": 526967,
+    "XML_NAME": "ANN_526967_5026480F-87A7-4833-BA3D-A99B39CDE00D",
+    "NEWSSUB": "Heera Ispat Ltd - 526967 - Closure of Trading Window",
+    "DT_TM": "2026-12-30T06:11:01.487",
+    "NEWS_DT": "2026-12-30T06:11:01.487",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "197ad073-cc1a-4a7c-8565-45d14c658834.pdf",
+    "MORE": "",
+    "HEADLINE": "Intimation of Trading Window as per SEBI (Prohibition and Insider Trading) Regulation, 2015",
+    "CATEGORYNAME": "Insider Trading / SAST",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/heera-ispat-ltd/heeraisp/526967/",
+    "SLONGNAME": "Heera Ispat Ltd",
+    "AGENDA_ID": 66,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2026-12-30T06:11:01",
+    "DissemDT": "2026-12-30T06:11:01.487",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 190785,
+    "SUBCATNAME": "Closure of Trading Window",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- The trading window for Heera Ispat Ltd. will be **closed for all designated persons and their relatives from January 1 2027 until 48 hours after the unaudited financial results for the quarter ended December 31 2026 are announced** (both days inclusive).  \n- The **date of the board meeting** to consider those unaudited results will be communicated later.  \n\n*No specific financial figures or monetary decisions are disclosed in the announcement.*",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "2c6c832f-b97c-4ad3-8c94-f0f28de93cd9",
     "SCRIP_CD": 500189,
     "XML_NAME": "ANN_500189_2C6C832F-B97C-4AD3-8C94-F0F28DE93CD9",
@@ -14483,135 +14519,5 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
-  },
-  {
-    "NEWSID": "e5c30b39-0c4b-47b2-96e9-b125a809073d",
-    "SCRIP_CD": 500183,
-    "XML_NAME": "ANN_500183_E5C30B39-0C4B-47B2-96E9-B125A809073D",
-    "NEWSSUB": "HFCL Ltd - 500183 - Disclosures Under Regulation 29(2) Of SEBI (Substantial Acquisition Of Shares And Takeovers) Regulations, 2011",
-    "DT_TM": "2026-12-29T19:53:50.42",
-    "NEWS_DT": "2026-12-29T19:53:50.42",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "5ff81067-e3f0-43aa-b33a-ef7e0ae6f95d.pdf",
-    "MORE": "In compliance with Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 ('SAST Regulations'), as amended, please find enclosed the requisite disclosure received from MNV Alliances Private Limited, a promoter group entity, in respect of its acquisition of 4,00,000 equity shares of the Company.",
-    "HEADLINE": "In compliance with Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 ('SAST Regulations'), as amended, please find enclosed the requisite disclosure ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/hfcl-ltd/hfcl/500183/",
-    "SLONGNAME": "HFCL Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 25,
-    "News_submission_dt": "2026-12-29T19:53:50",
-    "DissemDT": "2026-12-29T19:53:50.42",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 545585,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "in Millions"
-    },
-    "financial_tables": [
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 14,
-        "rows": [
-          {
-            "e) Total (a+b+c+d)": "After the acquisition/ sale, holding of:",
-            "4,00,000": "",
-            "0.03": "",
-            "0.02": ""
-          },
-          {
-            "e) Total (a+b+c+d)": "a) Shares carrying voting rights",
-            "4,00,000": "",
-            "0.03": "",
-            "0.02": ""
-          },
-          {
-            "e) Total (a+b+c+d)": "MNV Alliances Private Limited",
-            "4,00,000": "1,11,00,000",
-            "0.03": "0.73",
-            "0.02": "0.69"
-          },
-          {
-            "e) Total (a+b+c+d)": "PACs",
-            "4,00,000": "43,30,44,594",
-            "0.03": "28.29",
-            "0.02": "26.97"
-          },
-          {
-            "e) Total (a+b+c+d)": "b) Shares encumbered with the acquirer",
-            "4,00,000": "-",
-            "0.03": "-",
-            "0.02": "-"
-          },
-          {
-            "e) Total (a+b+c+d)": "c) Voting rights (VR) otherwise than by shares",
-            "4,00,000": "-",
-            "0.03": "-",
-            "0.02": "-"
-          },
-          {
-            "e) Total (a+b+c+d)": "d) Warrants/ convertible securities/ any other instrument that entitles the acquirer to receive shares carrying voting rights in the TC (specify holding in each category) after acquisition",
-            "4,00,000": "-",
-            "0.03": "-",
-            "0.02": "-"
-          },
-          {
-            "e) Total (a+b+c+d)": "e) Total (a+b+c+d)**",
-            "4,00,000": "44,41,44,594",
-            "0.03": "29.02",
-            "0.02": "27.66"
-          },
-          {
-            "e) Total (a+b+c+d)": "f) % Change in holding on account of Purchase",
-            "4,00,000": "",
-            "0.03": "+0.03",
-            "0.02": "+0.02"
-          },
-          {
-            "e) Total (a+b+c+d)": "Mode of acquisition/ sale (e.g. open market/ off-market/ public issue/ rights issue/ preferential allotment/ inter-se transfer etc.).",
-            "4,00,000": "Open Market",
-            "0.03": "",
-            "0.02": ""
-          },
-          {
-            "e) Total (a+b+c+d)": "Date of acquisition/ sale of shares/ VR or date of receipt of intimation of allotment of shares, whichever is applicable",
-            "4,00,000": "December 29, 2026",
-            "0.03": "",
-            "0.02": ""
-          },
-          {
-            "e) Total (a+b+c+d)": "Equity share capital/ total voting capital of the TC before the said acquisition / sale (*)",
-            "4,00,000": "1,53,06,02,463 Equity Shares of Re.1/- each, aggregating to Rs. 1,53,06,02,463 /- only.",
-            "0.03": "",
-            "0.02": ""
-          },
-          {
-            "e) Total (a+b+c+d)": "Equity share capital/ total voting capital of the TC after the said acquisition / sale /",
-            "4,00,000": "1,53,06,02,463 Equity Shares of Re.1/- each, aggregating to Rs. 1,53,06,02,463 /- only.",
-            "0.03": "",
-            "0.02": ""
-          },
-          {
-            "e) Total (a+b+c+d)": "Total diluted share/ voting capital of the TC after the said acquisition / sale/ Warrant Allotment***",
-            "4,00,000": "1,60,56,02,463 Equity Shares of Re.1/- each, aggregating to Rs. 1,60,56,02,463 /- only.",
-            "0.03": "",
-            "0.02": ""
-          }
-        ]
-      }
-    ]
   }
 ]
