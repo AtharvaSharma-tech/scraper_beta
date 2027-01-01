@@ -1,5 +1,41 @@
 [
   {
+    "NEWSID": "d1c155d9-0939-4318-b1d1-217b8c9bdefa",
+    "SCRIP_CD": 532051,
+    "XML_NAME": "ANN_532051_D1C155D9-0939-4318-B1D1-217B8C9BDEFA",
+    "NEWSSUB": "Swelect Energy Systems Ltd-$ - 532051 - Commissioning Of 5 MW Solar Power Plant Of SWELECT Sunpower Plus Private Limited (Subsidiary Company Of SWELECT Energy Systems Limited).",
+    "DT_TM": "2027-01-01T07:46:05.52",
+    "NEWS_DT": "2027-01-01T07:46:05.52",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "b5a970fc-4fb4-4cb3-8bb2-1bbe0fd262df.pdf",
+    "MORE": "",
+    "HEADLINE": "SWELECT Energy Systems Limited has informed the exchange regarding Commissioning of 5 MW Solar Power Plant of SWELECT Sunpower Plus Private Limited (Subsidiary Company)",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/swelect-energy-systems-ltd/swelectes/532051/",
+    "SLONGNAME": "Swelect Energy Systems Ltd-$",
+    "AGENDA_ID": 1,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2027-01-01T07:46:05",
+    "DissemDT": "2027-01-01T07:46:05.52",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 3325960,
+    "SUBCATNAME": "General",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Commissioning details:** A 5 MW solar power plant of SWELECT Sunpower Plus Private Limited (a subsidiary of Swelect Energy Systems Ltd.) was commissioned on 31 December 2026 at Urlakatte Pallagatte Village, Jagaluru Taluk, Davanagere District, Karnataka, and is connected at the 11 kV level to the existing 66/11 kV KPTCL Pallagatte Sub‑Station.  \n\n- **Operational intent:** The electricity generated will be sold under Karnataka’s Intra‑State Open Access system.  \n\n*No specific financial figures (e.g., investment cost, revenue, profit) are disclosed in the announcement.*",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
     "NEWSID": "28c0da9e-36d1-4d60-ba96-cf91b39c5438",
     "SCRIP_CD": 542446,
     "XML_NAME": "ANN_542446_28C0DA9E-36D1-4D60-BA96-CF91B39C5438",
@@ -9512,389 +9548,5 @@
     "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
-  },
-  {
-    "NEWSID": "2e73fd84-3057-45da-b568-365757bb72cf",
-    "SCRIP_CD": 532134,
-    "XML_NAME": "ANN_532134_2E73FD84-3057-45DA-B568-365757BB72CF",
-    "NEWSSUB": "Bank of Baroda - 532134 - Announcement under Regulation 30 (LODR)-Credit Rating",
-    "DT_TM": "2026-12-31T19:42:59.287",
-    "NEWS_DT": "2026-12-31T19:42:59.287",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "9c53437f-c76e-4a3f-8e22-9be7957c32e0.pdf",
-    "MORE": "",
-    "HEADLINE": "Credit Rating",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/bank-of-baroda/bankbaroda/532134/",
-    "SLONGNAME": "Bank of Baroda",
-    "AGENDA_ID": 46,
-    "TotalPageCnt": 19,
-    "News_submission_dt": "2026-12-31T19:42:59",
-    "DissemDT": "2026-12-31T19:42:59.287",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 423646,
-    "SUBCATNAME": "Credit Rating",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "net_profit": "5",
-      "total_equity": "2",
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": [
-      {
-        "page": 4,
-        "table_index": 0,
-        "row_count": 6,
-        "rows": [
-          {
-            "As on/for the year ended": "Total assets",
-            "col_2": "Rs cr",
-            "(H1) Sep-26": "21,32,159",
-            "Mar-26": "20,09,164",
-            "Mar-25": "17,81,247"
-          },
-          {
-            "As on/for the year ended": "Total income (net of interest expenses)",
-            "col_2": "Rs cr",
-            "(H1) Sep-26": "35,902",
-            "Mar-26": "63,439",
-            "Mar-25": "62,306"
-          },
-          {
-            "As on/for the year ended": "PAT",
-            "col_2": "Rs cr",
-            "(H1) Sep-26": "7,810",
-            "Mar-26": "20,021",
-            "Mar-25": "19,581"
-          },
-          {
-            "As on/for the year ended": "Gross NPA",
-            "col_2": "%",
-            "(H1) Sep-26": "1.8",
-            "Mar-26": "1.9",
-            "Mar-25": "2.3"
-          },
-          {
-            "As on/for the year ended": "Overall CAR (for banks)",
-            "col_2": "%",
-            "(H1) Sep-26": "16.6",
-            "Mar-26": "15.8",
-            "Mar-25": "17.2"
-          },
-          {
-            "As on/for the year ended": "RoA",
-            "col_2": "%",
-            "(H1) Sep-26": "0.8",
-            "Mar-26": "1.1",
-            "Mar-25": "1.2"
-          }
-        ]
-      },
-      {
-        "page": 4,
-        "table_index": 1,
-        "row_count": 4,
-        "rows": [
-          {
-            "As on/for the": "Total assets",
-            "col_2": "Rs crore",
-            "(H1) Sep-26": "22,31,467",
-            "Mar-26": "21,01,502",
-            "Mar-25": "18,61,774"
-          },
-          {
-            "As on/for the": "Total income (net of interest expenses)",
-            "col_2": "Rs crore",
-            "(H1) Sep-26": "43,139",
-            "Mar-26": "74,965",
-            "Mar-25": "74,619"
-          },
-          {
-            "As on/for the": "PAT[5]",
-            "col_2": "Rs crore",
-            "(H1) Sep-26": "8,212",
-            "Mar-26": "19,477",
-            "Mar-25": "20,459"
-          },
-          {
-            "As on/for the": "RoA",
-            "col_2": "%",
-            "(H1) Sep-26": "0.8",
-            "Mar-26": "1.0",
-            "Mar-25": "1.2"
-          }
-        ]
-      },
-      {
-        "page": 6,
-        "table_index": 1,
-        "row_count": 24,
-        "rows": [
-          {
-            "Names of Entities Consolidated": "BOBCARD Limited",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "BOB Capital Markets Limited",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Baroda Global Shared Services Limited",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Baroda Sun Technologies Ltd",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Baroda BNP Paribas Asset Management India Private Limited",
-            "Extent of Consolidation": "50.1%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Baroda BNP Paribas Trustee India Private Limited",
-            "Extent of Consolidation": "50.1%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "BOB Securities & Giltedge Limited",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "BOB Pension Fund Management Company Limited",
-            "Extent of Consolidation": "Capital yet to be infused#",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Bank of Baroda (Botswana) Limited",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Bank of Baroda (Guyana) Inc",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Bank of Baroda (New Zealand) Limited",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Bank of Baroda (Tanzania) Limited",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Bank of Baroda (UK) Limited",
-            "Extent of Consolidation": "100%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Bank of Baroda (Kenya) Limited",
-            "Extent of Consolidation": "86.7%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Nainital Bank Limited",
-            "Extent of Consolidation": "98.62%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Indo-Zambia Bank Limited",
-            "Extent of Consolidation": "20%",
-            "Rationale for Consolidation": "Associate"
-          },
-          {
-            "Names of Entities Consolidated": "IndiaFirst Life Insurance Company Limited",
-            "Extent of Consolidation": "64.86%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "India Infradebt Limited",
-            "Extent of Consolidation": "40.99%",
-            "Rationale for Consolidation": "Joint Venture"
-          },
-          {
-            "Names of Entities Consolidated": "Baroda UP Bank*",
-            "Extent of Consolidation": "35%",
-            "Rationale for Consolidation": "Associate"
-          },
-          {
-            "Names of Entities Consolidated": "Baroda Rajasthan Kshetriya Gramin Bank*",
-            "Extent of Consolidation": "35%",
-            "Rationale for Consolidation": "Associate"
-          },
-          {
-            "Names of Entities Consolidated": "Baroda Gujarat Gramin Bank*",
-            "Extent of Consolidation": "35%",
-            "Rationale for Consolidation": "Associate"
-          },
-          {
-            "Names of Entities Consolidated": "Bank of Baroda (Uganda) Limited",
-            "Extent of Consolidation": "80%",
-            "Rationale for Consolidation": "Subsidiary"
-          },
-          {
-            "Names of Entities Consolidated": "Gujarat Gramin Bank**",
-            "Extent of Consolidation": "35%",
-            "Rationale for Consolidation": "Associate"
-          },
-          {
-            "Names of Entities Consolidated": "Uttar Pradesh Gramin Bank**",
-            "Extent of Consolidation": "35%",
-            "Rationale for Consolidation": "Associate"
-          }
-        ]
-      },
-      {
-        "page": 7,
-        "table_index": 1,
-        "row_count": 25,
-        "rows": [
-          {
-            "Sr. No.": "1",
-            "Instrument / activity Name": "Listed/Proposed to be listed Bonds/Debentures/Preference Shares (all securities)",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "2",
-            "Instrument / activity Name": "Unlisted/Proposed to be unlisted Bonds/Debentures/ Preference Shares (all securities)",
-            "Regulator of the instruments": "MCA"
-          },
-          {
-            "Sr. No.": "3",
-            "Instrument / activity Name": "Listed PTCs / Securitisation Notes (originated by entities regulated by RBI)+ $",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "4",
-            "Instrument / activity Name": "Listed PTCs / Securitisation Notes (originated by entities not regulated by RBI)+",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "5",
-            "Instrument / activity Name": "Unlisted PTCs / Securitisation Notes (originated by entities regulated by RBI)+",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "6",
-            "Instrument / activity Name": "Listed Commercial Paper and NCDs with original maturity less than 1 year",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "7",
-            "Instrument / activity Name": "Unlisted Commercial Paper and NCDs with original maturity less than 1 year",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "8",
-            "Instrument / activity Name": "Loan Facilities (Fund/Non-Fund Based) from Bank/NBFCs/NHB/FIs^",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "9",
-            "Instrument / activity Name": "External Commercial Borrowings and other similar borrowings",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "10",
-            "Instrument / activity Name": "Certificates of Deposit",
-            "Regulator of the instruments": "*"
-          },
-          {
-            "Sr. No.": "11a",
-            "Instrument / activity Name": "Fixed Deposits raised by NBFCs,HFCs, FIs",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "11b",
-            "Instrument / activity Name": "Fixed Deposits raised by Banks",
-            "Regulator of the instruments": "*"
-          },
-          {
-            "Sr. No.": "12",
-            "Instrument / activity Name": "Fixed Deposits raised by corporates other than NBFCs, Banks, HFCs, FIs",
-            "Regulator of the instruments": "MCA"
-          },
-          {
-            "Sr. No.": "13",
-            "Instrument / activity Name": "Inter Corporate Deposits/Loans extended by Corporates",
-            "Regulator of the instruments": "MCA"
-          },
-          {
-            "Sr. No.": "14",
-            "Instrument / activity Name": "Borrowing programme ~",
-            "Regulator of the instruments": "-"
-          },
-          {
-            "Sr. No.": "15",
-            "Instrument / activity Name": "Issuer Ratings #",
-            "Regulator of the instruments": "-"
-          },
-          {
-            "Sr. No.": "16",
-            "Instrument / activity Name": "Credit Ratings for Capital Protection Oriented Schemes (by Mutual Funds and AIFs)",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "17",
-            "Instrument / activity Name": "Credit quality ratings (CQRs) for Mutual Fund Schemes and Schemes of AIFs",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "18",
-            "Instrument / activity Name": "Listed Security Receipts $",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "19",
-            "Instrument / activity Name": "Unlisted Security Receipts",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "20",
-            "Instrument / activity Name": "Independent Credit Evaluation (ICE)",
-            "Regulator of the instruments": "RBI"
-          },
-          {
-            "Sr. No.": "21",
-            "Instrument / activity Name": "Expected Loss Ratings (for Loan Facilities (Fund/Non-Fund Based) from Bank/NBFCs/NHB/Fis)",
-            "Regulator of the instruments": "*"
-          },
-          {
-            "Sr. No.": "22",
-            "Instrument / activity Name": "Expected Loss Ratings (Listed/Proposed to be listed bonds/debentures/preference share (all securities))",
-            "Regulator of the instruments": "SEBI"
-          },
-          {
-            "Sr. No.": "23",
-            "Instrument / activity Name": "Expected Loss Ratings (Unlisted/Proposed to be unlisted Bonds/Debentures/ Preference share (all securities))",
-            "Regulator of the instruments": "MCA"
-          },
-          {
-            "Sr. No.": "24",
-            "Instrument / activity Name": "Unlisted PTCs / Securitisation Notes (originated by entities not regulated by RBI)+",
-            "Regulator of the instruments": "Investor-side regulator such as IRDAI, PFRDA @"
-          }
-        ]
-      }
-    ]
   }
 ]
