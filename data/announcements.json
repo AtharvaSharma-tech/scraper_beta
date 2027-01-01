@@ -1,5 +1,75 @@
 [
   {
+    "NEWSID": "981569b4-000f-4eab-ac96-6f1791a49f4c",
+    "SCRIP_CD": 532648,
+    "XML_NAME": "ANN_532648_981569B4-000F-4EAB-AC96-6F1791A49F4C",
+    "NEWSSUB": "Yes Bank Ltd - 532648 - Extra-Ordinary General Meeting ('EGM') Of The Shareholders Of  YES Bank Limited (\"The Bank\")",
+    "DT_TM": "2027-01-01T21:49:28.137",
+    "NEWS_DT": "2027-01-01T21:49:28.137",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "94a1f887-cc13-4465-a810-6548b846d2b9.pdf",
+    "MORE": "",
+    "HEADLINE": "Notice of Extraordinary General Meeting (\"EGM\")of the Shareholders of YES Bank Limited (\"the Bank\")",
+    "CATEGORYNAME": "AGM/EGM",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/yes-bank-ltd/yesbank/532648/",
+    "SLONGNAME": "Yes Bank Ltd",
+    "AGENDA_ID": 28,
+    "TotalPageCnt": 11,
+    "News_submission_dt": "2027-01-01T21:49:28",
+    "DissemDT": "2027-01-01T21:49:28.137",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 2272465,
+    "SUBCATNAME": "EGM",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Extra‑ordinary General Meeting (EGM) schedule:**  \n  - EGM will be held on **23 January 2027 at 10:00 am (IST)** at Yes Bank House, Mumbai.  \n  - Shareholder eligibility cut‑off date: **18 January 2027**; remote e‑voting runs from **20 January 2027 (10:00",
+    "key_metrics": {
+      "total_assets": "469105 crore",
+      "total_debt": "",
+      "dividend": "",
+      "face_value": "2",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 92,
+        "table_index": 1,
+        "row_count": 5,
+        "rows": [
+          {
+            "Authorised Share Capital": "40,00,00,00,000 Equity Shares of face value of INR 2 each",
+            "Amount in INR": "80,00,00,00,000"
+          },
+          {
+            "Authorised Share Capital": "2,00,00,000 preference shares of INR 100 each",
+            "Amount in INR": "200,00,00,000"
+          },
+          {
+            "Authorised Share Capital": "Total",
+            "Amount in INR": "82,00,00,00,000"
+          },
+          {
+            "Authorised Share Capital": "Issued, Subscribed & Paid-Up Capital",
+            "Amount in INR": "Amount in INR"
+          },
+          {
+            "Authorised Share Capital": "31,38,90,67,719 Equity Shares of face value of INR 2 each",
+            "Amount in INR": "62,778,135,438"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "1d038369-a1a4-421b-b276-2646ec2a61d9",
     "SCRIP_CD": 543965,
     "XML_NAME": "ANN_543965_1D038369-A1A4-421B-B276-2646EC2A61D9",
@@ -12243,44 +12313,6 @@
     "TimeDiff": "00:00:00",
     "Fld_Attachsize": 622472,
     "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {
-      "currency_unit": "₹ in Crores"
-    },
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "767a4c99-d11e-40b0-9edd-b1765aeec8d0",
-    "SCRIP_CD": 500670,
-    "XML_NAME": "ANN_500670_767A4C99-D11E-40B0-9EDD-B1765AEEC8D0",
-    "NEWSSUB": "Gujarat Narmada Valley Fertilizers & Chemicals Ltd - 500670 - Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-    "DT_TM": "2027-01-01T16:50:45.33",
-    "NEWS_DT": "2027-01-01T16:50:45.33",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "829e1895-a937-4449-b9f2-3883392c4337.pdf",
-    "MORE": "",
-    "HEADLINE": "Press Release/Media Release.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/gujarat-narmada-valley-fertilizers--chemicals-ltd/gnfc/500670/",
-    "SLONGNAME": "Gujarat Narmada Valley Fertilizers & Chemicals Ltd",
-    "AGENDA_ID": 35,
-    "TotalPageCnt": 8,
-    "News_submission_dt": "2027-01-01T16:50:45",
-    "DissemDT": "2027-01-01T16:50:45.33",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 305652,
-    "SUBCATNAME": "Press Release / Media Release",
     "BSENEWSID": null,
     "INVESTOR_PRESENTATION": null,
     "RECORDID": null,
