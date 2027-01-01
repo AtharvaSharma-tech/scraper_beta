@@ -1,5 +1,841 @@
 [
   {
+    "NEWSID": "e5ae19e8-27d5-465f-bf55-cf255b33073e",
+    "SCRIP_CD": 544243,
+    "XML_NAME": "ANN_544243_E5AE19E8-27D5-465F-BF55-CF255B33073E",
+    "NEWSSUB": "Baazar Style Retail Ltd - 544243 - Announcement under Regulation 30 (LODR)-Amendments to Memorandum & Articles of Association",
+    "DT_TM": "2027-01-02T00:24:16.81",
+    "NEWS_DT": "2027-01-02T00:24:16.81",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "ab78bc38-842b-4cad-b6d1-9b5d634de6ca.pdf",
+    "MORE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., Friday, January 1, 2027, has, inter alia, considered and approved the alteration of the Memorandum of Association and Articles of Association of the Company.",
+    "HEADLINE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/baazar-style-retail-ltd/stylebaaza/544243/",
+    "SLONGNAME": "Baazar Style Retail Ltd",
+    "AGENDA_ID": 113,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2027-01-02T00:24:16",
+    "DissemDT": "2027-01-02T00:24:16.81",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 3578011,
+    "SUBCATNAME": "Amendments to Memorandum & Articles of Association",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Acquisition approval (Board meeting 01 Jan 2027):** Baazar Style Retail Ltd will acquire 100 % of High Spirit Commercial Ventures Pvt",
+    "key_metrics": {
+      "revenue": "355.78 crore",
+      "face_value": "5",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Financial Year": "2025-26",
+            "Turnover (₹ In Crores)": "355.78"
+          },
+          {
+            "Sr. No.": "2",
+            "Financial Year": "2024-25",
+            "Turnover (₹ In Crores)": "274.86"
+          },
+          {
+            "Sr. No.": "3",
+            "Financial Year": "2023-24",
+            "Turnover (₹ In Crores)": "250.61"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 1,
+        "row_count": 8,
+        "rows": [
+          {
+            "Name of Equity Shareholders": "Tushar Jain",
+            "No of equity shares to be allotted": "14,66,557",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "14,66,557",
+            "% Post allotment": "1.64"
+          },
+          {
+            "Name of Equity Shareholders": "Mulchand Jain",
+            "No of equity shares to be allotted": "97,214",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "97,214",
+            "% Post allotment": "0.11"
+          },
+          {
+            "Name of Equity Shareholders": "Rashmi Jain",
+            "No of equity shares to be allotted": "15,65,990",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,65,990",
+            "% Post allotment": "1.75"
+          },
+          {
+            "Name of Equity Shareholders": "Diya Jain",
+            "No of equity shares to be allotted": "15,74,239",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,74,239",
+            "% Post allotment": "1.76"
+          },
+          {
+            "Name of Equity Shareholders": "Kavita Vora",
+            "No of equity shares to be allotted": "24,002",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "24,002",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Shailesh Vora",
+            "No of equity shares to be allotted": "23,998",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "23,998",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Divyansh Vora",
+            "No of equity shares to be allotted": "48,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,000",
+            "% Post allotment": "0.05"
+          },
+          {
+            "Name of Equity Shareholders": "Total",
+            "No of equity shares to be allotted": "48,00,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,00,000",
+            "% Post allotment": "5.36"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Type of Capital": "",
+            "Pre sub-division/split": "No. of equity share",
+            "col_3": "Face Value (₹)",
+            "col_4": "Total equity share capital (₹)",
+            "Post sub-division/split": "No. of equity share",
+            "col_6": "Face Value (₹)",
+            "col_7": "Total equity share capital (₹)"
+          },
+          {
+            "Type of Capital": "Authorized Equity Share Capital",
+            "Pre sub-division/split": "10,00,00,000",
+            "col_3": "5",
+            "col_4": "50,00,00,000",
+            "Post sub-division/split": "50,00,00,000",
+            "col_6": "1",
+            "col_7": "50,00,00,000"
+          },
+          {
+            "Type of Capital": "Issued, Subscribed and Paid- up Equity Share Capital",
+            "Pre sub-division/split": "8,47,17,353*",
+            "col_3": "5",
+            "col_4": "42,35,86,765",
+            "Post sub-division/split": "44,75,86,765**",
+            "col_6": "1",
+            "col_7": "44,75,86,765"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "d503afbc-0a75-4896-8019-1233e9ffdfb6",
+    "SCRIP_CD": 544243,
+    "XML_NAME": "ANN_544243_D503AFBC-0A75-4896-8019-1233E9FFDFB6",
+    "NEWSSUB": "Baazar Style Retail Ltd - 544243 - Corporate Action-Intimation of Sub division / Stock Split",
+    "DT_TM": "2027-01-02T00:17:54.55",
+    "NEWS_DT": "2027-01-02T00:17:54.55",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "fc4d627a-364e-4b5b-9fab-d1fe563704ed.pdf",
+    "MORE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., Friday, January 01, 2027, has, inter alia, considered and approved the sub-division/ split of the equity share of the Company.",
+    "HEADLINE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the ....",
+    "CATEGORYNAME": "Corp. Action",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/baazar-style-retail-ltd/stylebaaza/544243/",
+    "SLONGNAME": "Baazar Style Retail Ltd",
+    "AGENDA_ID": 39,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2027-01-02T00:17:54",
+    "DissemDT": "2027-01-02T00:17:54.55",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 3578011,
+    "SUBCATNAME": "Sub-division / Stock Split",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Acquisition & Preferential Issue (approved Jan 1 2027):** Baazar Style Retail Ltd will acquire 100 % of High Spirit Commercial Ventures Pvt Ltd for a total consideration of **₹400 crore**, comprising **₹274.80 crore** paid by issuing **4,800,000 equity shares** at **₹572.50 per share** (including a ₹567.50 premium) and **₹125.20 crore** in cash.  \n\n- **Share Sub‑division & Capital Changes (approved Jan 1 2027):",
+    "key_metrics": {
+      "revenue": "355.78 crore",
+      "face_value": "5",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Financial Year": "2025-26",
+            "Turnover (₹ In Crores)": "355.78"
+          },
+          {
+            "Sr. No.": "2",
+            "Financial Year": "2024-25",
+            "Turnover (₹ In Crores)": "274.86"
+          },
+          {
+            "Sr. No.": "3",
+            "Financial Year": "2023-24",
+            "Turnover (₹ In Crores)": "250.61"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 1,
+        "row_count": 8,
+        "rows": [
+          {
+            "Name of Equity Shareholders": "Tushar Jain",
+            "No of equity shares to be allotted": "14,66,557",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "14,66,557",
+            "% Post allotment": "1.64"
+          },
+          {
+            "Name of Equity Shareholders": "Mulchand Jain",
+            "No of equity shares to be allotted": "97,214",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "97,214",
+            "% Post allotment": "0.11"
+          },
+          {
+            "Name of Equity Shareholders": "Rashmi Jain",
+            "No of equity shares to be allotted": "15,65,990",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,65,990",
+            "% Post allotment": "1.75"
+          },
+          {
+            "Name of Equity Shareholders": "Diya Jain",
+            "No of equity shares to be allotted": "15,74,239",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,74,239",
+            "% Post allotment": "1.76"
+          },
+          {
+            "Name of Equity Shareholders": "Kavita Vora",
+            "No of equity shares to be allotted": "24,002",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "24,002",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Shailesh Vora",
+            "No of equity shares to be allotted": "23,998",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "23,998",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Divyansh Vora",
+            "No of equity shares to be allotted": "48,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,000",
+            "% Post allotment": "0.05"
+          },
+          {
+            "Name of Equity Shareholders": "Total",
+            "No of equity shares to be allotted": "48,00,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,00,000",
+            "% Post allotment": "5.36"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Type of Capital": "",
+            "Pre sub-division/split": "No. of equity share",
+            "col_3": "Face Value (₹)",
+            "col_4": "Total equity share capital (₹)",
+            "Post sub-division/split": "No. of equity share",
+            "col_6": "Face Value (₹)",
+            "col_7": "Total equity share capital (₹)"
+          },
+          {
+            "Type of Capital": "Authorized Equity Share Capital",
+            "Pre sub-division/split": "10,00,00,000",
+            "col_3": "5",
+            "col_4": "50,00,00,000",
+            "Post sub-division/split": "50,00,00,000",
+            "col_6": "1",
+            "col_7": "50,00,00,000"
+          },
+          {
+            "Type of Capital": "Issued, Subscribed and Paid- up Equity Share Capital",
+            "Pre sub-division/split": "8,47,17,353*",
+            "col_3": "5",
+            "col_4": "42,35,86,765",
+            "Post sub-division/split": "44,75,86,765**",
+            "col_6": "1",
+            "col_7": "44,75,86,765"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "918748dd-13c8-434c-83aa-36390831d333",
+    "SCRIP_CD": 544243,
+    "XML_NAME": "ANN_544243_918748DD-13C8-434C-83AA-36390831D333",
+    "NEWSSUB": "Baazar Style Retail Ltd - 544243 - Announcement under Regulation 30 (LODR)-Acquisition",
+    "DT_TM": "2027-01-02T00:12:01.773",
+    "NEWS_DT": "2027-01-02T00:12:01.773",
+    "CRITICALNEWS": "1",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "9b73d112-ed7a-4fb2-a728-a302d0091852.pdf",
+    "MORE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., Friday, January 01, 2027, has, inter alia, considered and approved the acquisition of 100% of the share capital of High Spirit Commercial Ventures Private Limited.",
+    "HEADLINE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/baazar-style-retail-ltd/stylebaaza/544243/",
+    "SLONGNAME": "Baazar Style Retail Ltd",
+    "AGENDA_ID": 2,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2027-01-02T00:12:01",
+    "DissemDT": "2027-01-02T00:12:01.773",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 3578011,
+    "SUBCATNAME": "Acquisition",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- **Acquisition of High Spirit Commercial Ventures Pvt. Ltd.:** The Board approved a ₹400 crore purchase of 100 % of the target’s shares, funded by a ₹274.80 crore preferential issue of 4.8 million Baazar Style equity shares at ₹572.50 each (including a ₹567.50 premium) and a cash payment of ₹125.20 crore, subject to shareholder and regulatory approvals.  \n\n- **Capital restructuring & shareholder meeting:** The company approved a 1‑for‑5 share split",
+    "key_metrics": {
+      "revenue": "355.78 crore",
+      "face_value": "5",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Financial Year": "2025-26",
+            "Turnover (₹ In Crores)": "355.78"
+          },
+          {
+            "Sr. No.": "2",
+            "Financial Year": "2024-25",
+            "Turnover (₹ In Crores)": "274.86"
+          },
+          {
+            "Sr. No.": "3",
+            "Financial Year": "2023-24",
+            "Turnover (₹ In Crores)": "250.61"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 1,
+        "row_count": 8,
+        "rows": [
+          {
+            "Name of Equity Shareholders": "Tushar Jain",
+            "No of equity shares to be allotted": "14,66,557",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "14,66,557",
+            "% Post allotment": "1.64"
+          },
+          {
+            "Name of Equity Shareholders": "Mulchand Jain",
+            "No of equity shares to be allotted": "97,214",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "97,214",
+            "% Post allotment": "0.11"
+          },
+          {
+            "Name of Equity Shareholders": "Rashmi Jain",
+            "No of equity shares to be allotted": "15,65,990",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,65,990",
+            "% Post allotment": "1.75"
+          },
+          {
+            "Name of Equity Shareholders": "Diya Jain",
+            "No of equity shares to be allotted": "15,74,239",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,74,239",
+            "% Post allotment": "1.76"
+          },
+          {
+            "Name of Equity Shareholders": "Kavita Vora",
+            "No of equity shares to be allotted": "24,002",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "24,002",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Shailesh Vora",
+            "No of equity shares to be allotted": "23,998",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "23,998",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Divyansh Vora",
+            "No of equity shares to be allotted": "48,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,000",
+            "% Post allotment": "0.05"
+          },
+          {
+            "Name of Equity Shareholders": "Total",
+            "No of equity shares to be allotted": "48,00,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,00,000",
+            "% Post allotment": "5.36"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Type of Capital": "",
+            "Pre sub-division/split": "No. of equity share",
+            "col_3": "Face Value (₹)",
+            "col_4": "Total equity share capital (₹)",
+            "Post sub-division/split": "No. of equity share",
+            "col_6": "Face Value (₹)",
+            "col_7": "Total equity share capital (₹)"
+          },
+          {
+            "Type of Capital": "Authorized Equity Share Capital",
+            "Pre sub-division/split": "10,00,00,000",
+            "col_3": "5",
+            "col_4": "50,00,00,000",
+            "Post sub-division/split": "50,00,00,000",
+            "col_6": "1",
+            "col_7": "50,00,00,000"
+          },
+          {
+            "Type of Capital": "Issued, Subscribed and Paid- up Equity Share Capital",
+            "Pre sub-division/split": "8,47,17,353*",
+            "col_3": "5",
+            "col_4": "42,35,86,765",
+            "Post sub-division/split": "44,75,86,765**",
+            "col_6": "1",
+            "col_7": "44,75,86,765"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "947783c3-b316-47e5-9019-9276a3b06b2d",
+    "SCRIP_CD": 544243,
+    "XML_NAME": "ANN_544243_947783C3-B316-47E5-9019-9276A3B06B2D",
+    "NEWSSUB": "Baazar Style Retail Ltd - 544243 - Announcement under Regulation 30 (LODR)-Issue of Securities",
+    "DT_TM": "2027-01-02T00:06:30.283",
+    "NEWS_DT": "2027-01-02T00:06:30.283",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "6c743e67-58ae-433f-99c4-470ce0153d4a.pdf",
+    "MORE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., Friday, January 01, 2027, has, inter alia, considered and approved the Preferential Issue of Equity Shares.",
+    "HEADLINE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/baazar-style-retail-ltd/stylebaaza/544243/",
+    "SLONGNAME": "Baazar Style Retail Ltd",
+    "AGENDA_ID": 132,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2027-01-02T00:06:30",
+    "DissemDT": "2027-01-02T00:06:30.283",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 3578011,
+    "SUBCATNAME": "Issue of Securities",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "355.78 crore",
+      "face_value": "5",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Financial Year": "2025-26",
+            "Turnover (₹ In Crores)": "355.78"
+          },
+          {
+            "Sr. No.": "2",
+            "Financial Year": "2024-25",
+            "Turnover (₹ In Crores)": "274.86"
+          },
+          {
+            "Sr. No.": "3",
+            "Financial Year": "2023-24",
+            "Turnover (₹ In Crores)": "250.61"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 1,
+        "row_count": 8,
+        "rows": [
+          {
+            "Name of Equity Shareholders": "Tushar Jain",
+            "No of equity shares to be allotted": "14,66,557",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "14,66,557",
+            "% Post allotment": "1.64"
+          },
+          {
+            "Name of Equity Shareholders": "Mulchand Jain",
+            "No of equity shares to be allotted": "97,214",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "97,214",
+            "% Post allotment": "0.11"
+          },
+          {
+            "Name of Equity Shareholders": "Rashmi Jain",
+            "No of equity shares to be allotted": "15,65,990",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,65,990",
+            "% Post allotment": "1.75"
+          },
+          {
+            "Name of Equity Shareholders": "Diya Jain",
+            "No of equity shares to be allotted": "15,74,239",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,74,239",
+            "% Post allotment": "1.76"
+          },
+          {
+            "Name of Equity Shareholders": "Kavita Vora",
+            "No of equity shares to be allotted": "24,002",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "24,002",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Shailesh Vora",
+            "No of equity shares to be allotted": "23,998",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "23,998",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Divyansh Vora",
+            "No of equity shares to be allotted": "48,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,000",
+            "% Post allotment": "0.05"
+          },
+          {
+            "Name of Equity Shareholders": "Total",
+            "No of equity shares to be allotted": "48,00,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,00,000",
+            "% Post allotment": "5.36"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Type of Capital": "",
+            "Pre sub-division/split": "No. of equity share",
+            "col_3": "Face Value (₹)",
+            "col_4": "Total equity share capital (₹)",
+            "Post sub-division/split": "No. of equity share",
+            "col_6": "Face Value (₹)",
+            "col_7": "Total equity share capital (₹)"
+          },
+          {
+            "Type of Capital": "Authorized Equity Share Capital",
+            "Pre sub-division/split": "10,00,00,000",
+            "col_3": "5",
+            "col_4": "50,00,00,000",
+            "Post sub-division/split": "50,00,00,000",
+            "col_6": "1",
+            "col_7": "50,00,00,000"
+          },
+          {
+            "Type of Capital": "Issued, Subscribed and Paid- up Equity Share Capital",
+            "Pre sub-division/split": "8,47,17,353*",
+            "col_3": "5",
+            "col_4": "42,35,86,765",
+            "Post sub-division/split": "44,75,86,765**",
+            "col_6": "1",
+            "col_7": "44,75,86,765"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "NEWSID": "53d789bd-3b1d-466f-92fe-4717e32dcd4f",
+    "SCRIP_CD": 543997,
+    "XML_NAME": "ANN_543997_53D789BD-3B1D-466F-92FE-4717E32DCD4F",
+    "NEWSSUB": "Organic Recycling Systems Ltd - 543997 - Announcement under Regulation 30 (LODR)-Meeting Updates",
+    "DT_TM": "2027-01-02T00:01:11.457",
+    "NEWS_DT": "2027-01-02T00:01:11.457",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "7aa8f7da-34da-48a1-9cff-f35d2787eaee.pdf",
+    "MORE": "",
+    "HEADLINE": "Pursuant to regulation 30 and Reg 44 of SEBI (LODR), Enclosed is postall ballot result",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/organic-recycling-systems-ltd/organicrec/543997/",
+    "SLONGNAME": "Organic Recycling Systems Ltd",
+    "AGENDA_ID": 133,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2027-01-02T00:01:11",
+    "DissemDT": "2027-01-02T00:01:11.457",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 1463963,
+    "SUBCATNAME": "Meeting Updates",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "- Organic Recycling Systems Ltd submitted the voting results and the Scrutiniser’s Report for its postal ballot (notice dated 12 Nov 2026) on 1 Jan 2027; the ballot’s last receipt date was 31 Dec 2026, and the Scrutiniser (Makarand M. Joshi & Co.) confirmed that all resolutions were",
+    "key_metrics": {},
+    "financial_tables": []
+  },
+  {
+    "NEWSID": "9fbd1741-234f-4961-8ad8-72a4001803b6",
+    "SCRIP_CD": 544243,
+    "XML_NAME": "ANN_544243_9FBD1741-234F-4961-8AD8-72A4001803B6",
+    "NEWSSUB": "Baazar Style Retail Ltd - 544243 - Announcement under Regulation 30 (LODR)-Preferential Issue",
+    "DT_TM": "2027-01-02T00:00:22.65",
+    "NEWS_DT": "2027-01-02T00:00:22.65",
+    "CRITICALNEWS": "0",
+    "ANNOUNCEMENT_TYPE": "A",
+    "QUARTER_ID": null,
+    "FILESTATUS": "N    ",
+    "ATTACHMENTNAME": "a649493b-3dde-4947-8c12-3f2f621a21bb.pdf",
+    "MORE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., Friday, January 01, 2027, has, inter alia, considered and approved the preferential issue of equity shares.",
+    "HEADLINE": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the ....",
+    "CATEGORYNAME": "Company Update",
+    "OLD": 1,
+    "RN": 1,
+    "PDFFLAG": 0,
+    "NSURL": "https://www.bseindia.com/stock-share-price/baazar-style-retail-ltd/stylebaaza/544243/",
+    "SLONGNAME": "Baazar Style Retail Ltd",
+    "AGENDA_ID": 140,
+    "TotalPageCnt": 1,
+    "News_submission_dt": "2027-01-02T00:00:22",
+    "DissemDT": "2027-01-02T00:00:22.65",
+    "TimeDiff": "00:00:00",
+    "Fld_Attachsize": 3578011,
+    "SUBCATNAME": "Preferential Issue",
+    "BSENEWSID": null,
+    "INVESTOR_PRESENTATION": null,
+    "RECORDID": null,
+    "DataInsDate": null,
+    "AUDIO_VIDEO_FILE": null,
+    "summary": "* Summary unavailable (AI API key not configured or failed).",
+    "key_metrics": {
+      "revenue": "355.78 crore",
+      "face_value": "5",
+      "currency_unit": "₹ in Crores"
+    },
+    "financial_tables": [
+      {
+        "page": 5,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Sr. No.": "1",
+            "Financial Year": "2025-26",
+            "Turnover (₹ In Crores)": "355.78"
+          },
+          {
+            "Sr. No.": "2",
+            "Financial Year": "2024-25",
+            "Turnover (₹ In Crores)": "274.86"
+          },
+          {
+            "Sr. No.": "3",
+            "Financial Year": "2023-24",
+            "Turnover (₹ In Crores)": "250.61"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "table_index": 1,
+        "row_count": 8,
+        "rows": [
+          {
+            "Name of Equity Shareholders": "Tushar Jain",
+            "No of equity shares to be allotted": "14,66,557",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "14,66,557",
+            "% Post allotment": "1.64"
+          },
+          {
+            "Name of Equity Shareholders": "Mulchand Jain",
+            "No of equity shares to be allotted": "97,214",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "97,214",
+            "% Post allotment": "0.11"
+          },
+          {
+            "Name of Equity Shareholders": "Rashmi Jain",
+            "No of equity shares to be allotted": "15,65,990",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,65,990",
+            "% Post allotment": "1.75"
+          },
+          {
+            "Name of Equity Shareholders": "Diya Jain",
+            "No of equity shares to be allotted": "15,74,239",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "15,74,239",
+            "% Post allotment": "1.76"
+          },
+          {
+            "Name of Equity Shareholders": "Kavita Vora",
+            "No of equity shares to be allotted": "24,002",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "24,002",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Shailesh Vora",
+            "No of equity shares to be allotted": "23,998",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "23,998",
+            "% Post allotment": "0.03"
+          },
+          {
+            "Name of Equity Shareholders": "Divyansh Vora",
+            "No of equity shares to be allotted": "48,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,000",
+            "% Post allotment": "0.05"
+          },
+          {
+            "Name of Equity Shareholders": "Total",
+            "No of equity shares to be allotted": "48,00,000",
+            "No of shares held prior to the issue": "0",
+            "Post Swap Shareholding in Baazar Style Retail Limited": "48,00,000",
+            "% Post allotment": "5.36"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "table_index": 1,
+        "row_count": 3,
+        "rows": [
+          {
+            "Type of Capital": "",
+            "Pre sub-division/split": "No. of equity share",
+            "col_3": "Face Value (₹)",
+            "col_4": "Total equity share capital (₹)",
+            "Post sub-division/split": "No. of equity share",
+            "col_6": "Face Value (₹)",
+            "col_7": "Total equity share capital (₹)"
+          },
+          {
+            "Type of Capital": "Authorized Equity Share Capital",
+            "Pre sub-division/split": "10,00,00,000",
+            "col_3": "5",
+            "col_4": "50,00,00,000",
+            "Post sub-division/split": "50,00,00,000",
+            "col_6": "1",
+            "col_7": "50,00,00,000"
+          },
+          {
+            "Type of Capital": "Issued, Subscribed and Paid- up Equity Share Capital",
+            "Pre sub-division/split": "8,47,17,353*",
+            "col_3": "5",
+            "col_4": "42,35,86,765",
+            "Post sub-division/split": "44,75,86,765**",
+            "col_6": "1",
+            "col_7": "44,75,86,765"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "NEWSID": "22f9c891-c865-4f3d-a4f4-faecacb222b1",
     "SCRIP_CD": 531578,
     "XML_NAME": "ANN_531578_22F9C891-C865-4F3D-A4F4-FAECACB222B1",
@@ -12058,406 +12894,6 @@
     "DataInsDate": null,
     "AUDIO_VIDEO_FILE": null,
     "summary": "* Attachment contains no selectable text or is a scanned image.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "ed3efe4a-d438-486e-a2f9-824e2a06420e",
-    "SCRIP_CD": 526727,
-    "XML_NAME": "ANN_526727_ED3EFE4A-D438-486E-A2F9-824E2A06420E",
-    "NEWSSUB": "Garnet Construction Ltd - 526727 - Clarification sought from Garnet Construction Ltd",
-    "DT_TM": "2027-01-01T17:56:13.187",
-    "NEWS_DT": "2027-01-01T17:56:13.187",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "",
-    "MORE": "The Exchange has sought clarification from Garnet Construction Ltd on January 01, 2027 with reference to significant movement in price, in order to ensure that investors have latest relevant information about the company and to inform the market so that the interest of the investors is safeguarded.<BR><BR>The reply is awaited.",
-    "HEADLINE": "The Exchange has sought clarification from Garnet Construction Ltd on January 01, 2027 with reference to significant movement in price, in order to ensure that investors have latest relevant ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/garnet-construction-ltd/garnet/526727/",
-    "SLONGNAME": "Garnet Construction Ltd",
-    "AGENDA_ID": 17,
-    "TotalPageCnt": 10,
-    "News_submission_dt": null,
-    "DissemDT": "2027-01-01T17:56:13.187",
-    "TimeDiff": null,
-    "Fld_Attachsize": null,
-    "SUBCATNAME": "Clarification",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Attachment contains no selectable text or is a scanned image.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "9efaef3a-5cf6-4639-b6bb-90152dd6403c",
-    "SCRIP_CD": 545064,
-    "XML_NAME": "ANN_545064_9EFAEF3A-5CF6-4639-B6BB-90152DD6403C",
-    "NEWSSUB": "SOBO Films Holding Ltd - 545064 - Clarification sought from SOBO Films Holding Ltd",
-    "DT_TM": "2027-01-01T17:55:38.783",
-    "NEWS_DT": "2027-01-01T17:55:38.783",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "",
-    "MORE": "The Exchange has sought clarification from SOBO Films Holding Ltd on January 01, 2027 with reference to significant movement in price, in order to ensure that investors have latest relevant information about the company and to inform the market so that the interest of the investors is safeguarded.<BR><BR>The reply is awaited.",
-    "HEADLINE": "The Exchange has sought clarification from SOBO Films Holding Ltd on January 01, 2027 with reference to significant movement in price, in order to ensure that investors have latest relevant ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/sobo-films-holding-ltd/sobo/545064/",
-    "SLONGNAME": "SOBO Films Holding Ltd",
-    "AGENDA_ID": 17,
-    "TotalPageCnt": 10,
-    "News_submission_dt": null,
-    "DissemDT": "2027-01-01T17:55:38.783",
-    "TimeDiff": null,
-    "Fld_Attachsize": null,
-    "SUBCATNAME": "Clarification",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Attachment contains no selectable text or is a scanned image.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "1883c123-24c7-426b-a247-91ab292df26a",
-    "SCRIP_CD": 544506,
-    "XML_NAME": "ANN_544506_1883C123-24C7-426B-A247-91AB292DF26A",
-    "NEWSSUB": "Sharvaya Metals Ltd - 544506 - Clarification sought from Sharvaya Metals Ltd",
-    "DT_TM": "2027-01-01T17:55:09.273",
-    "NEWS_DT": "2027-01-01T17:55:09.273",
-    "CRITICALNEWS": "1",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "",
-    "MORE": "The Exchange has sought clarification from Sharvaya Metals Ltd on January 01, 2027 with reference to significant movement in price, in order to ensure that investors have latest relevant information about the company and to inform the market so that the interest of the investors is safeguarded.<BR><BR>The reply is awaited.",
-    "HEADLINE": "The Exchange has sought clarification from Sharvaya Metals Ltd on January 01, 2027 with reference to significant movement in price, in order to ensure that investors have latest relevant ....",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/sharvaya-metals-ltd/sharvaya/544506/",
-    "SLONGNAME": "Sharvaya Metals Ltd",
-    "AGENDA_ID": 17,
-    "TotalPageCnt": 10,
-    "News_submission_dt": null,
-    "DissemDT": "2027-01-01T17:55:09.273",
-    "TimeDiff": null,
-    "Fld_Attachsize": null,
-    "SUBCATNAME": "Clarification",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Attachment contains no selectable text or is a scanned image.",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "611e796a-0222-40de-8652-f55c208efae8",
-    "SCRIP_CD": 531676,
-    "XML_NAME": "ANN_531676_611E796A-0222-40DE-8652-F55C208EFAE8",
-    "NEWSSUB": "Emrock Corporation Ltd - 531676 - E-Voting Result Of Share Holders Meeting Through Postal Ballot",
-    "DT_TM": "2027-01-01T17:54:40.473",
-    "NEWS_DT": "2027-01-01T17:54:40.473",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "f60838b3-5223-4919-ac3f-2b666bf68fa4.pdf",
-    "MORE": "",
-    "HEADLINE": "E-Voting result of share holders meeting through postal ballot",
-    "CATEGORYNAME": "AGM/EGM",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/emrock-corporation-ltd/emrock/531676/",
-    "SLONGNAME": "Emrock Corporation Ltd",
-    "AGENDA_ID": 34,
-    "TotalPageCnt": 10,
-    "News_submission_dt": "2027-01-01T17:54:40",
-    "DissemDT": "2027-01-01T17:54:40.473",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 1278213,
-    "SUBCATNAME": "Postal Ballot",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": [
-      {
-        "page": 6,
-        "table_index": 0,
-        "row_count": 16,
-        "rows": [
-          {
-            "Resolution(1)": "Resolution required: (Ordinary / Special)",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "Special",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution(1)": "Whether promoter/promoter group are interested in the agenda/resolution?",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "No",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution(1)": "Description of resolution considered",
-            "col_2": "",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "ALTERATION AND ADDITION OF OBJECT NO. 5, 6 and 7 AFTER OBJECT NO. 4 UNDER CLAUSE III(A) OF MAIN OBJECT CLAUSE OF THE MEMORANDUM OF ASSOCIATION (MOA) OF THE COMPANY",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution(1)": "Category",
-            "col_2": "Mode of voting",
-            "col_3": "No. of shares held",
-            "col_4": "No. of votes polled",
-            "col_5": "% of Votes polled on outstanding shares",
-            "col_6": "No. of votes – in favour",
-            "col_7": "No. of votes – against",
-            "col_8": "% of votes in favour on votes polled",
-            "col_9": "% of Votes against on votes polled"
-          },
-          {
-            "Resolution(1)": "",
-            "col_2": "",
-            "col_3": "(1)",
-            "col_4": "(2)",
-            "col_5": "(3)=[(2)/(1)]*100",
-            "col_6": "(4)",
-            "col_7": "(5)",
-            "col_8": "(6)=[(4)/(2)]*100",
-            "col_9": "(7)= [(5)/(2)]*100"
-          },
-          {
-            "Resolution(1)": "Promoter and Promoter Group",
-            "col_2": "E-Voting",
-            "col_3": "7910003",
-            "col_4": "7910003",
-            "col_5": "100",
-            "col_6": "7910003",
-            "col_7": "0",
-            "col_8": "100",
-            "col_9": "0"
-          },
-          {
-            "Resolution(1)": "",
-            "col_2": "Poll",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution(1)": "",
-            "col_2": "Postal Ballot (if applicable)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution(1)": "",
-            "col_2": "Total",
-            "col_3": "7910003",
-            "col_4": "7910003",
-            "col_5": "100",
-            "col_6": "7910003",
-            "col_7": "0",
-            "col_8": "100",
-            "col_9": "0"
-          },
-          {
-            "Resolution(1)": "Public- Institutions",
-            "col_2": "E-Voting",
-            "col_3": "0",
-            "col_4": "0",
-            "col_5": "0",
-            "col_6": "0",
-            "col_7": "0",
-            "col_8": "0",
-            "col_9": "0"
-          },
-          {
-            "Resolution(1)": "",
-            "col_2": "Poll",
-            "col_3": "",
-            "col_4": "0",
-            "col_5": "0",
-            "col_6": "0",
-            "col_7": "0",
-            "col_8": "0",
-            "col_9": "0"
-          },
-          {
-            "Resolution(1)": "",
-            "col_2": "Postal Ballot (if applicable)",
-            "col_3": "",
-            "col_4": "0",
-            "col_5": "0",
-            "col_6": "0",
-            "col_7": "0",
-            "col_8": "0",
-            "col_9": "0"
-          },
-          {
-            "Resolution(1)": "",
-            "col_2": "Total",
-            "col_3": "0",
-            "col_4": "0",
-            "col_5": "0",
-            "col_6": "0",
-            "col_7": "0",
-            "col_8": "0",
-            "col_9": "0"
-          },
-          {
-            "Resolution(1)": "Public- Non Institutions",
-            "col_2": "E-Voting",
-            "col_3": "2481823",
-            "col_4": "2481823",
-            "col_5": "100",
-            "col_6": "2481788",
-            "col_7": "35",
-            "col_8": "99.9986",
-            "col_9": "0.0014"
-          },
-          {
-            "Resolution(1)": "",
-            "col_2": "Poll",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          },
-          {
-            "Resolution(1)": "",
-            "col_2": "Postal Ballot (if applicable)",
-            "col_3": "",
-            "col_4": "",
-            "col_5": "",
-            "col_6": "",
-            "col_7": "",
-            "col_8": "",
-            "col_9": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "NEWSID": "20fd2e02-9554-45e4-bd29-b6c2a12bc7a5",
-    "SCRIP_CD": 508486,
-    "XML_NAME": "ANN_508486_20FD2E02-9554-45E4-BD29-B6C2A12BC7A5",
-    "NEWSSUB": "Hawkins Cookers Ltd-$ - 508486 - Information Under Regulation 30(5) Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-    "DT_TM": "2027-01-01T17:53:05.583",
-    "NEWS_DT": "2027-01-01T17:53:05.583",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "7c273bd8-4566-48f1-9692-ac236d46eaee.pdf",
-    "MORE": "",
-    "HEADLINE": "Information under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/hawkins-cookers-ltd/hawkincook/508486/",
-    "SLONGNAME": "Hawkins Cookers Ltd-$",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 10,
-    "News_submission_dt": "2027-01-01T17:53:05",
-    "DissemDT": "2027-01-01T17:53:05.583",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 130953,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
-    "key_metrics": {},
-    "financial_tables": []
-  },
-  {
-    "NEWSID": "68e5ae90-2cea-4014-bd96-e5d2add1ae07",
-    "SCRIP_CD": 544608,
-    "XML_NAME": "ANN_544608_68E5AE90-2CEA-4014-BD96-E5D2ADD1AE07",
-    "NEWSSUB": "Emmvee Photovoltaic Power Ltd - 544608 - Announcement Under Regulation 30 Of SEBI LODR - Favourable Order Received From Karnataka State GST Department",
-    "DT_TM": "2027-01-01T17:49:28.61",
-    "NEWS_DT": "2027-01-01T17:49:28.61",
-    "CRITICALNEWS": "0",
-    "ANNOUNCEMENT_TYPE": "A",
-    "QUARTER_ID": null,
-    "FILESTATUS": "N    ",
-    "ATTACHMENTNAME": "080974f4-afcd-4ebc-b3a9-f6240b62f7cd.pdf",
-    "MORE": "",
-    "HEADLINE": "Please find the attached intimation under Regulation 30 of SEBI LODR.",
-    "CATEGORYNAME": "Company Update",
-    "OLD": 1,
-    "RN": 1,
-    "PDFFLAG": 0,
-    "NSURL": "https://www.bseindia.com/stock-share-price/emmvee-photovoltaic-power-ltd/emmvee/544608/",
-    "SLONGNAME": "Emmvee Photovoltaic Power Ltd",
-    "AGENDA_ID": 1,
-    "TotalPageCnt": 10,
-    "News_submission_dt": "2027-01-01T17:49:28",
-    "DissemDT": "2027-01-01T17:49:28.61",
-    "TimeDiff": "00:00:00",
-    "Fld_Attachsize": 366489,
-    "SUBCATNAME": "General",
-    "BSENEWSID": null,
-    "INVESTOR_PRESENTATION": null,
-    "RECORDID": null,
-    "DataInsDate": null,
-    "AUDIO_VIDEO_FILE": null,
-    "summary": "* Summary unavailable (AI API key not configured or failed).",
     "key_metrics": {},
     "financial_tables": []
   }
